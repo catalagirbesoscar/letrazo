@@ -146,13 +146,64 @@ footer a{color:inherit}
 .reveal.in{opacity:1;transform:none}
 details[open] p{animation:fade .35s}
 @keyframes fade{from{opacity:0;transform:translateY(-6px)}}
+
+
+/* ---------- VIVO: más color ---------- */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+:root{--vio:light-dark(#6a42ff,#b9a6ff);--pink:light-dark(#e8246b,#ff8fb8);--sky:light-dark(#0a87b8,#7fdcff);--grn:light-dark(#0b8a6b,#6ff0c4);--sun:#ffd23f;
+ --g1:light-dark(#ff6b35,#3a1350);--g2:light-dark(#ff3d7f,#4a1252);--g3:light-dark(#9b7bff,#1c1d4a)}
+body{background:linear-gradient(135deg,var(--g1),var(--g2) 45%,var(--g3)) fixed;background-size:200% 200%;animation:bgmove 18s ease-in-out infinite alternate}
+@keyframes bgmove{from{background-position:0% 0%}to{background-position:100% 100%}}
+.bgfx i{color:#1f1430;opacity:.5;box-shadow:0 4px 0 rgba(31,20,48,.2)}
+.logo{display:flex;gap:4px;font-size:clamp(30px,6vw,44px);line-height:1}
+.logo span{display:grid;place-items:center;width:1.05em;height:1.15em;border-radius:.22em;color:#1f1430;box-shadow:0 4px 0 rgba(31,20,48,.3);animation:wave 2.4s ease-in-out infinite;animation-delay:calc(var(--i)*.12s);margin:0;padding:0}
+.logo span:nth-child(1){background:#fff}.logo span:nth-child(2){background:var(--sun)}.logo span:nth-child(3){background:#7cf29a}.logo span:nth-child(4){background:#7fdcff}.logo span:nth-child(5){background:#c9b8ff}.logo span:nth-child(6){background:#ff9ec4}.logo span:nth-child(7){background:#ffb38a}
+@keyframes wave{0%,60%,100%{transform:none}30%{transform:translateY(-7px) rotate(-6deg)}}
+.tab[aria-pressed=true]{background:#fff;color:#1f1430;border-color:#fff;box-shadow:0 4px 0 rgba(31,20,48,.3)}
+.tab,.snd{border-color:#1f1430;color:#1f1430}
+:root:not([data-theme=light]) .tab,:root:not([data-theme=light]) .snd{color:light-dark(#1f1430,#fff);border-color:light-dark(#1f1430,#fff)}
+:root .tab[aria-pressed=true]{background:#fff;color:#1f1430;border-color:#fff}
+.chip[aria-pressed=true]{color:#fff;border-color:transparent;box-shadow:0 3px 0 rgba(31,20,48,.25)}
+.chip[data-c=general][aria-pressed=true]{background:linear-gradient(135deg,#7c5cff,#b14bff)}
+.chip[data-c=deporte][aria-pressed=true]{background:linear-gradient(135deg,#0a9fd8,#2ec4f1)}
+.chip[data-c=futbol][aria-pressed=true],.chip[data-c=jugadores][aria-pressed=true]{background:linear-gradient(135deg,#0b8a6b,#22c55e)}
+.board,.stats{border:4px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(var(--ang),#ff6b35,#ffd23f,#22c55e,#2ec4f1,#7c5cff,#ff3d7f,#ff6b35) border-box;animation:spin 6s linear infinite}
+@keyframes spin{to{--ang:360deg}}
+.bhead h2{background:linear-gradient(90deg,#ff6b35,#ff3d7f,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.l{background:light-dark(hsl(calc(var(--i)*13.3deg) 95% 88%),hsl(calc(var(--i)*13.3deg) 45% 28%));border-color:light-dark(hsl(calc(var(--i)*13.3deg) 85% 72%),hsl(calc(var(--i)*13.3deg) 50% 42%))}
+.l.ok{background:#11a37f;border-color:#0b8a6b}.l.bad{background:#e0383e;border-color:#b91c1c}.l.cur{background:var(--sun);border-color:#f2a91b}
+.mid{background:radial-gradient(circle at 30% 25%,#ffd0b0,#ff7a45 45%,#ff3d7f);color:#1f1430;box-shadow:inset 0 -8px 0 rgba(31,20,48,.12),0 0 0 6px color-mix(in srgb,var(--card) 70%,transparent)}
+.clue{background:light-dark(linear-gradient(135deg,#fff4ec,#f3eeff),linear-gradient(135deg,#33243f,#262347))}
+.clue .tag{display:inline-block;background:linear-gradient(90deg,#7c5cff,#ff3d7f);color:#fff;border-radius:999px;padding:2px 12px;font-size:14px}
+.b{background:linear-gradient(135deg,#7c5cff,#ff3d7f);color:#fff}
+.b.alt{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px light-dark(#d9ccff,#5a4a80),0 4px 0 color-mix(in srgb,var(--ink) 25%,transparent)}
+#a-start{background:linear-gradient(135deg,#22c55e,#0a9fd8)}
+.ans input:focus{border-color:#7c5cff;outline:none;box-shadow:0 0 0 4px color-mix(in srgb,#7c5cff 25%,transparent)}
+.kr:nth-child(1){--kb:light-dark(#efe9ff,#3a2f5c)}.kr:nth-child(2){--kb:light-dark(#e3f6ff,#21384a)}.kr:nth-child(3){--kb:light-dark(#fff3d1,#4a3a1c)}
+.k{background:var(--kb,var(--soft))}
+.k.ok{background:var(--ok)}.k.near{background:var(--near)}.k.no{background:var(--no)}
+.t.f{border-color:#7c5cff;box-shadow:0 0 0 3px color-mix(in srgb,#7c5cff 20%,transparent)}
+.nums div:nth-child(1) b{color:var(--vio)}.nums div:nth-child(2) b{color:var(--pink)}.nums div:nth-child(3) b{color:var(--sky)}.nums div:nth-child(4) b{color:var(--grn)}
+.stats h3{background:linear-gradient(90deg,#7c5cff,#ff3d7f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.score{background:linear-gradient(135deg,#22c55e,#0a9fd8,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.toast{background:linear-gradient(135deg,#7c5cff,#ff3d7f);color:#fff;box-shadow:0 6px 18px rgba(124,92,255,.4)}
+.info .two>div{border-radius:24px;padding:clamp(18px,3vw,28px)}
+.info .two:first-child>div:nth-child(1){background:light-dark(#f2edff,#2a2440)}.info .two:first-child>div:nth-child(2){background:light-dark(#e6f7ff,#1f3040)}
+.info .two:last-child>div:nth-child(1){background:light-dark(#fff1e6,#3a2830)}.info .two:last-child>div:nth-child(2){background:light-dark(#eafbf2,#1f3a30)}
+.info h2{background:linear-gradient(90deg,#ff6b35,#ff3d7f,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.info h3{color:var(--vio)}
+summary::marker{color:#ff3d7f}
+details{border-top-color:color-mix(in srgb,#7c5cff 25%,transparent)}
+footer{background:linear-gradient(135deg,#1f1430,#3b1f6b)}
+footer,footer a{color:#fff}
+footer b{background:linear-gradient(90deg,#ffd23f,#ff9ec4,#7fdcff);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bgfx{display:none}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <div class="bgfx" id="bgfx" aria-hidden="true"></div>
 <header class="top">
-  <div class="logo" id="logo" aria-label="Letrazo"><span>L</span>etrazo</div>
+  <div class="logo" id="logo" role="img" aria-label="Letrazo"><span style="--i:0">L</span><span style="--i:1">E</span><span style="--i:2">T</span><span style="--i:3">R</span><span style="--i:4">A</span><span style="--i:5">Z</span><span style="--i:6">O</span></div>
   <button class="snd" id="snd" aria-label="Sonido activado" title="Sonido">🔊</button>
   <nav class="tabs" aria-label="Modo de juego">
     <button class="tab" id="m-abc" data-m="abc" aria-pressed="true">Vuelta al abecedario</button>
@@ -273,7 +324,7 @@ function center(el){const r=el.getBoundingClientRect();return[r.left+r.width/2,r
 function shake(el){if(!el||RM)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');setTimeout(()=>el.classList.remove('shake'),450)}
 function countUp(el,to,ms){if(!el)return;if(RM||!to){el.textContent=to;return}const t0=performance.now();const f=now=>{const k=Math.min(1,(now-t0)/ms);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 // letras flotando en el fondo
-{const L='ABCDEFGHIJLMNÑOPRSTUVZ',bg=$('bgfx');let h='';for(let i=0;i<16;i++){const s=26+Math.random()*30,d=16+Math.random()*18;h+='<i style="left:'+(Math.random()*96)+'%;--s:'+s+'px;--d:'+d+'s;--w:-'+(Math.random()*d)+'s;--r:'+((Math.random()-.5)*540)+'deg">'+L[Math.floor(Math.random()*L.length)]+'</i>'}bg.innerHTML=h}
+{const L='ABCDEFGHIJLMNÑOPRSTUVZ',bg=$('bgfx');let h='';for(let i=0;i<16;i++){const s=26+Math.random()*30,d=16+Math.random()*18;const C=['#ffd23f','#2ec4f1','#7cf29a','#ffffff','#c9b8ff','#ff9ec4'];h+='<i style="background:'+C[i%C.length]+';left:'+(Math.random()*96)+'%;--s:'+s+'px;--d:'+d+'s;--w:-'+(Math.random()*d)+'s;--r:'+((Math.random()-.5)*540)+'deg">'+L[Math.floor(Math.random()*L.length)]+'</i>'}bg.innerHTML=h}
 $('logo').addEventListener('click',()=>{const l=$('logo');l.classList.remove('wig');void l.offsetWidth;l.classList.add('wig');const[x,y]=center(l);burst(x,y,26,9);sfx.ok(3)});
 setInterval(()=>document.querySelectorAll('.cd').forEach(e=>e.textContent=untilTomorrow()),1000);
 
