@@ -198,6 +198,66 @@ details{border-top-color:color-mix(in srgb,#7c5cff 25%,transparent)}
 footer{background:linear-gradient(135deg,#1f1430,#3b1f6b)}
 footer,footer a{color:#fff}
 footer b{background:linear-gradient(90deg,#ffd23f,#ff9ec4,#7fdcff);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* ---------- TEMAS por categoría ---------- */
+.temafx{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:0;transition:opacity .6s}
+:root[data-tema] .temafx{opacity:1}
+.temafx div{position:absolute}
+.bgfx.emo i{background:none;box-shadow:none;opacity:.55;font-size:calc(var(--s)*.85);font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+@keyframes temaIn{from{transform:scale(.96);opacity:.4}to{transform:none;opacity:1}}
+.board.retema{animation:spin 6s linear infinite,temaIn .45s ease-out}
+
+/* Historia: pergamino antiguo */
+:root[data-tema=historia]{--g1:light-dark(#f1dfb4,#2a1a0e);--g2:light-dark(#d9b77a,#3b2414);--g3:light-dark(#a8713c,#1a0f08);--card:light-dark(#fffaf0,#2e2218);--ink:light-dark(#3a2210,#f5e6c8);--soft:light-dark(#f8efdc,#3a2a1c)}
+:root[data-tema=historia] .temafx{background:radial-gradient(ellipse at 50% 40%,transparent 45%,light-dark(rgba(90,50,15,.45),rgba(0,0,0,.6))),radial-gradient(circle at 18% 22%,rgba(140,90,40,.18) 0 60px,transparent 61px),radial-gradient(circle at 82% 70%,rgba(140,90,40,.14) 0 90px,transparent 91px),repeating-linear-gradient(0deg,rgba(120,80,30,.05) 0 2px,transparent 2px 5px)}
+:root[data-tema=historia] .temafx .orla{left:0;right:0;height:18px;background:repeating-linear-gradient(90deg,#8a5a24 0 14px,transparent 14px 18px,#8a5a24 18px 22px,transparent 22px 28px);opacity:.55}
+:root[data-tema=historia] .temafx .orla.t{top:0}:root[data-tema=historia] .temafx .orla.b{bottom:0}
+:root[data-tema=historia] .temafx .num{right:4%;bottom:8%;font:800 clamp(60px,14vw,170px) Georgia,serif;color:rgba(110,65,20,.13);letter-spacing:.05em}
+:root[data-tema=historia] .board,:root[data-tema=historia] .stats{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(var(--ang),#8a5a24,#e6b84a,#fff1b8,#b8862f,#6b3e14,#8a5a24) border-box}
+:root[data-tema=historia] .bhead h2,:root[data-tema=historia] .stats h3{background:linear-gradient(90deg,light-dark(#7a3e12,#f0c75a),light-dark(#c08a2a,#fff1b8),light-dark(#7a3e12,#f0c75a));-webkit-background-clip:text;background-clip:text;font-family:Georgia,"Times New Roman",serif;letter-spacing:.02em}
+:root[data-tema=historia] .l{background:light-dark(hsl(calc(28deg + var(--i)*1.4deg) 60% 84%),hsl(calc(28deg + var(--i)*1.4deg) 40% 24%));border-color:light-dark(hsl(32deg 55% 55%),hsl(32deg 45% 40%));font-family:Georgia,serif}
+:root[data-tema=historia] .mid{background:radial-gradient(circle at 32% 28%,#fff6c9,#f0c75a 35%,#b8862f 70%,#7a5418);color:#3a2210;box-shadow:inset 0 0 0 7px rgba(122,84,24,.35),inset 0 -8px 0 rgba(60,30,10,.2),0 0 0 6px color-mix(in srgb,var(--card) 70%,transparent)}
+:root[data-tema=historia] .clue .tag,:root[data-tema=historia] .b:not(.alt),:root[data-tema=historia] .toast{background:linear-gradient(135deg,#7a3e12,#c08a2a)}
+:root[data-tema=historia] #a-start{background:linear-gradient(135deg,#9a4a14,#d9a23a)}
+:root[data-tema=historia] .clue{background:light-dark(linear-gradient(135deg,#fbf1d9,#f3e2bb),linear-gradient(135deg,#3a2a1c,#2a1d12));font-family:Georgia,serif}
+:root[data-tema=historia] .logo span{background:#f3e2bb!important;color:#5a3412;font-family:Georgia,serif;box-shadow:0 4px 0 #8a5a24}
+:root[data-tema=historia] .logo span:nth-child(even){background:#e6b84a!important}
+
+/* Geografía: océano, mapa y relieve */
+:root[data-tema=geografia]{--g1:light-dark(#0b6fa4,#06243d);--g2:light-dark(#18a3c9,#0a3a52);--g3:light-dark(#3cc29a,#0d3b2e)}
+:root[data-tema=geografia] .temafx{background:repeating-radial-gradient(circle at 12% 88%,transparent 0 26px,rgba(255,255,255,.13) 26px 28px),repeating-radial-gradient(circle at 92% 12%,transparent 0 22px,rgba(255,255,255,.1) 22px 24px),repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 1px,transparent 1px 72px),repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 72px)}
+:root[data-tema=geografia] .temafx .rosa{right:3%;bottom:4%;font-size:clamp(90px,18vw,220px);opacity:.18;animation:girar 40s linear infinite}
+:root[data-tema=geografia] .temafx .ruta{left:6%;top:30%;width:60vw;height:30vh;border:3px dashed rgba(255,255,255,.28);border-color:rgba(255,255,255,.28) transparent transparent transparent;border-radius:50%;transform:rotate(-12deg)}
+@keyframes girar{to{transform:rotate(360deg)}}
+:root[data-tema=geografia] .board,:root[data-tema=geografia] .stats{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(var(--ang),#0a87b8,#2ec4f1,#3cc29a,#e9d38c,#2e8b57,#0a87b8) border-box}
+:root[data-tema=geografia] .bhead h2,:root[data-tema=geografia] .stats h3{background:linear-gradient(90deg,#0a6f9a,#16a085,#2e8b57);-webkit-background-clip:text;background-clip:text}
+:root[data-tema=geografia] .l{background:light-dark(hsl(calc(200deg - var(--i)*2.6deg) 75% 86%),hsl(calc(200deg - var(--i)*2.6deg) 45% 26%));border-color:light-dark(hsl(calc(200deg - var(--i)*2.6deg) 60% 62%),hsl(calc(200deg - var(--i)*2.6deg) 45% 40%))}
+:root[data-tema=geografia] .mid{background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.55),transparent 30%),radial-gradient(ellipse 30% 22% at 35% 45%,#4caf50 98%,transparent),radial-gradient(ellipse 22% 30% at 68% 62%,#5cb85c 98%,transparent),radial-gradient(ellipse 18% 12% at 60% 25%,#7bc96f 98%,transparent),radial-gradient(circle,#2ea6e0,#0b5f99);color:#fff;text-shadow:0 2px 3px rgba(0,0,0,.45);box-shadow:inset -10px -12px 0 rgba(0,30,60,.25),0 0 0 6px color-mix(in srgb,var(--card) 70%,transparent),0 0 30px rgba(46,196,241,.5)}
+:root[data-tema=geografia] .mid *{color:#fff}
+:root[data-tema=geografia] .clue .tag,:root[data-tema=geografia] .b:not(.alt),:root[data-tema=geografia] .toast{background:linear-gradient(135deg,#0a87b8,#16a085)}
+:root[data-tema=geografia] #a-start{background:linear-gradient(135deg,#16a085,#0a87b8)}
+:root[data-tema=geografia] .clue{background:light-dark(linear-gradient(135deg,#e6f7ff,#e8fbf2),linear-gradient(135deg,#123349,#123a2f))}
+:root[data-tema=geografia] .logo span:nth-child(odd){background:#7fdcff!important}:root[data-tema=geografia] .logo span:nth-child(even){background:#a8efb0!important}:root[data-tema=geografia] .logo span:nth-child(4){background:#f3e2a0!important}
+
+/* Fútbol: césped y líneas del campo */
+:root[data-tema=futbol]{--g1:light-dark(#1d8f3f,#0b3d1c);--g2:light-dark(#22a04a,#0e4a22);--g3:light-dark(#178036,#082e15)}
+:root[data-tema=futbol] body{animation:none}
+:root[data-tema=futbol] .temafx{background:repeating-linear-gradient(180deg,light-dark(#1e9443,#0d4520) 0 70px,light-dark(#25a64e,#105227) 70px 140px)}
+:root[data-tema=futbol] .temafx .campo{inset:14px;border:3px solid rgba(255,255,255,.6);border-radius:4px}
+:root[data-tema=futbol] .temafx .medio{left:14px;right:14px;top:50%;border-top:3px solid rgba(255,255,255,.6)}
+:root[data-tema=futbol] .temafx .circ{left:50%;top:50%;width:min(36vw,220px);aspect-ratio:1;border:3px solid rgba(255,255,255,.6);border-radius:50%;transform:translate(-50%,-50%)}
+:root[data-tema=futbol] .temafx .area{left:50%;width:min(60vw,420px);height:min(16vh,150px);border:3px solid rgba(255,255,255,.6);transform:translateX(-50%)}
+:root[data-tema=futbol] .temafx .area.t{top:14px;border-top:0}:root[data-tema=futbol] .temafx .area.b{bottom:14px;border-bottom:0}
+:root[data-tema=futbol] .board,:root[data-tema=futbol] .stats{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(var(--ang),#ffffff,#111,#ffffff,#22c55e,#ffd23f,#ffffff) border-box}
+:root[data-tema=futbol] .bhead h2,:root[data-tema=futbol] .stats h3{background:linear-gradient(90deg,#0b6b2e,#16a34a,#0b6b2e);-webkit-background-clip:text;background-clip:text}
+:root[data-tema=futbol] .l{background:light-dark(#ffffff,#1d2a20);border-color:light-dark(#1f1430,#cfe8d5)}
+:root[data-tema=futbol] .l:nth-child(even){background:light-dark(#d7f5df,#16391f)}
+:root[data-tema=futbol] .mid{background:radial-gradient(circle at 32% 28%,#fff,#eef1ee 45%,#c9d0ca);color:#111;box-shadow:inset 0 0 0 5px #111,inset -8px -10px 0 rgba(0,0,0,.12),0 0 0 6px color-mix(in srgb,var(--card) 70%,transparent)}
+:root[data-tema=futbol] .clue .tag,:root[data-tema=futbol] .b:not(.alt),:root[data-tema=futbol] .toast{background:linear-gradient(135deg,#0b6b2e,#22c55e)}
+:root[data-tema=futbol] #a-start{background:linear-gradient(135deg,#111,#16a34a)}
+:root[data-tema=futbol] .clue{background:light-dark(linear-gradient(135deg,#eafbf0,#f4fff7),linear-gradient(135deg,#143a22,#10301c))}
+:root[data-tema=futbol] .logo span{background:#fff!important;color:#111}:root[data-tema=futbol] .logo span:nth-child(even){background:#111!important;color:#fff}
+:root[data-tema] .l.ok{background:#11a37f;border-color:#0b8a6b;color:#fff}:root[data-tema] .l.bad{background:#e0383e;border-color:#b91c1c;color:#fff}:root[data-tema] .l.cur{background:var(--sun);border-color:#f2a91b;color:#1f1430}
+:root[data-tema=historia] .ans input:focus{border-color:#c08a2a;box-shadow:0 0 0 4px rgba(192,138,42,.3)}:root[data-tema=geografia] .ans input:focus{border-color:#0a87b8;box-shadow:0 0 0 4px rgba(10,135,184,.25)}:root[data-tema=futbol] .ans input:focus{border-color:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.25)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bgfx{display:none}.reveal{opacity:1;transform:none}}
 </style>
 <meta name="description" content="Juega gratis cada día a la Vuelta al abecedario (roscos de cultura general, geografía, historia y fútbol) y a Palabra oculta, la palabra secreta de cinco letras. Sin registro.">
@@ -219,6 +279,7 @@ footer b{background:linear-gradient(90deg,#ffd23f,#ff9ec4,#7fdcff);-webkit-backg
 <meta property="og:image:height" content="630">
 </head>
 <body>
+<div class="temafx" id="temafx" aria-hidden="true"></div>
 <div class="bgfx" id="bgfx" aria-hidden="true"></div>
 <header class="top">
   <div class="logo" id="logo" role="img" aria-label="Letrazo"><span style="--i:0">L</span><span style="--i:1">E</span><span style="--i:2">T</span><span style="--i:3">R</span><span style="--i:4">A</span><span style="--i:5">Z</span><span style="--i:6">O</span></div>
@@ -338,7 +399,16 @@ function center(el){const r=el.getBoundingClientRect();return[r.left+r.width/2,r
 function shake(el){if(!el||RM)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');setTimeout(()=>el.classList.remove('shake'),450)}
 function countUp(el,to,ms){if(!el)return;if(RM||!to){el.textContent=to;return}const t0=performance.now();const f=now=>{const k=Math.min(1,(now-t0)/ms);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 // letras flotando en el fondo
-{const L='ABCDEFGHIJLMNÑOPRSTUVZ',bg=$('bgfx');let h='';for(let i=0;i<16;i++){const s=26+Math.random()*30,d=16+Math.random()*18;const C=['#ffd23f','#2ec4f1','#7cf29a','#ffffff','#c9b8ff','#ff9ec4'];h+='<i style="background:'+C[i%C.length]+';left:'+(Math.random()*96)+'%;--s:'+s+'px;--d:'+d+'s;--w:-'+(Math.random()*d)+'s;--r:'+((Math.random()-.5)*540)+'deg">'+L[Math.floor(Math.random()*L.length)]+'</i>'}bg.innerHTML=h}
+const TEMAS={historia:{emo:['🏛️','⚔️','📜','👑','🏺','⏳','🛡️','🏰','🗿','⚓','🪶','XIV','MDC'],fx:'<div class="orla t"></div><div class="orla b"></div><div class="num">MCMXII</div>',cols:['#e6b84a','#8a5a24','#fff1b8','#c08a2a','#7a3e12'],ico:'🏛️'},
+ geografia:{emo:['🌍','🗺️','🏔️','🌋','🧭','🏝️','⛰️','🌊','✈️','🏜️','🌎','🗻'],fx:'<div class="ruta"></div><div class="rosa">🧭</div>',cols:['#2ec4f1','#3cc29a','#e9d38c','#0a87b8','#ffffff'],ico:'🌍'},
+ futbol:{emo:['⚽','🏆','🥅','🧤','👟','⚽','🏟️','🎽','⚽','🥇'],fx:'<div class="campo"></div><div class="medio"></div><div class="circ"></div><div class="area t"></div><div class="area b"></div>',cols:['#ffffff','#111111','#22c55e','#ffd23f'],ico:'⚽'}};
+let temaAct=null;
+function fondo(t){const T=TEMAS[t],bg=$('bgfx'),L='ABCDEFGHIJLMNÑOPRSTUVZ';let h='';for(let i=0;i<16;i++){const s=26+Math.random()*30,d=16+Math.random()*18;const C=['#ffd23f','#2ec4f1','#7cf29a','#ffffff','#c9b8ff','#ff9ec4'];const txt=T?T.emo[Math.floor(Math.random()*T.emo.length)]:L[Math.floor(Math.random()*L.length)];h+='<i style="'+(T?'':'background:'+C[i%C.length]+';')+'left:'+(Math.random()*96)+'%;--s:'+s+'px;--d:'+d+'s;--w:-'+(Math.random()*d)+'s;--r:'+((Math.random()-.5)*(T?120:540))+'deg">'+txt+'</i>'}bg.innerHTML=h;bg.classList.toggle('emo',!!T);$('temafx').innerHTML=T?T.fx:''}
+function aplicarTema(){const t=cat==='jugadores'?'futbol':(TEMAS[cat]?cat:null);if(t===temaAct)return;const prev=temaAct;temaAct=t;
+  if(t)document.documentElement.dataset.tema=t;else delete document.documentElement.dataset.tema;
+  fondo(t);const bd=document.querySelector('.board');if(bd&&prev!==undefined){bd.classList.remove('retema');void bd.offsetWidth;bd.classList.add('retema')}
+  if(t&&prev!==null||t&&prev===null&&document.readyState==='complete'){const c=$('c-'+cat);if(c){const[x,y]=center(c);burst(x,y,30,8,TEMAS[t].cols)}}}
+fondo(null)
 $('logo').addEventListener('click',()=>{const l=$('logo');l.classList.remove('wig');void l.offsetWidth;l.classList.add('wig');const[x,y]=center(l);burst(x,y,26,9);sfx.ok(3)});
 setInterval(()=>document.querySelectorAll('.cd').forEach(e=>e.textContent=untilTomorrow()),1000);
 
@@ -513,7 +583,7 @@ function load(){
   document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
   if(!cats()[cat])cat=cat==='futbol'?'jugadores':cat==='jugadores'?'futbol':'general';
   $('chips').innerHTML=Object.entries(cats()).map(([k,v])=>'<button class="chip" id="c-'+k+'" data-c="'+k+'" aria-pressed="'+(k===cat)+'">'+v+'</button>').join('');
-  renderStats();
+  renderStats();aplicarTema();
   if(mode==='palabra')startWord(false);else startAbc();
 }
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{stopTimer();mode=b.dataset.m;load()}));
