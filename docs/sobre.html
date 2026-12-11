@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sobre Letrazo</title>
+<link rel="preload" href="fuentes-web/Baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes-web/Nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fuentes-web/fuentes.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ff6b35,#1b1424);--ink:light-dark(#1f1430,#f7effc);--card:light-dark(#ffffff,#2b2238);--line:light-dark(#eadfe6,#43385a);--mut:light-dark(#6b5f78,#bfb2cf);--fill:light-dark(#fff1a8,#5a4a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--card);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+.top{background:var(--bg);padding:16px max(5vw,16px);position:relative;overflow:hidden}
+.top>div{position:relative}
+.top i{position:absolute;top:50%;font:800 28px 'Baloo 2',sans-serif;font-style:normal;color:color-mix(in srgb,var(--ink) 22%,transparent);animation:drift 6s ease-in-out infinite}
+@keyframes drift{50%{transform:translateY(-60%) rotate(14deg)}}
+.logo span{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-7deg)}}
+nav a{transition:transform .15s}nav a:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.top div{max-width:860px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.logo{font:800 34px "Baloo 2",sans-serif;color:var(--ink);text-decoration:none}
+.logo span{display:inline-block;background:var(--card);border-radius:9px;padding:0 .18em;margin-right:2px}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:var(--ink);font-weight:800;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;min-height:40px;display:inline-flex;align-items:center}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+main{max-width:860px;margin:auto;padding:28px max(5vw,16px) 56px}
+h1{font-size:clamp(32px,5vw,44px);margin:0 0 6px}
+h2{font-size:24px;margin:32px 0 8px}
+.upd{color:var(--mut);margin:0 0 20px}
+p,li{max-width:70ch}
+a{color:inherit}
+.fill{background:var(--fill);border-radius:4px;padding:0 4px;font-weight:700}
+.todo{border:2px dashed var(--line);border-radius:14px;padding:12px 16px;color:var(--mut);font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+footer{background:var(--ink);color:var(--card);padding:22px max(5vw,16px)}
+footer div{max-width:860px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:var(--card)}
+</style>
+<meta name="description" content="Qué es Letrazo, cómo se preparan los roscos y palabras de cada día y cómo avisar de un error.">
+<meta name="theme-color" content="#ff6b35">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icono-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Letrazo">
+<meta property="og:title" content="Sobre Letrazo">
+<meta property="og:description" content="Qué es Letrazo, cómo se preparan los roscos y palabras de cada día y cómo avisar de un error.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://catalagirbesoscar.github.io/letrazo/sobre.html">
+<meta property="og:url" content="https://catalagirbesoscar.github.io/letrazo/sobre.html">
+<meta property="og:image" content="https://catalagirbesoscar.github.io/letrazo/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+</head>
+<body>
+<header class="top"><i aria-hidden="true" style="left:38%;animation-delay:-0s">Ñ</i><i aria-hidden="true" style="left:52%;animation-delay:-2s">A</i><i aria-hidden="true" style="left:66%;animation-delay:-4s">Z</i><i aria-hidden="true" style="left:84%;animation-delay:-1s">O</i><i aria-hidden="true" style="left:94%;animation-delay:-3s">L</i><div><a class="logo" href="./"><span>L</span>etrazo</a><nav aria-label="Información"><a href="sobre.html" aria-current="page">Sobre Letrazo</a><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Política de privacidad</a><a href="cookies.html">Política de cookies</a></nav></div></header>
+<main>
+<h1>Sobre Letrazo</h1>
+
+<p class="todo">Antes de publicar la web, sustituye los datos resaltados en amarillo por los tuyos.</p>
+
+<p><b>Letrazo</b> es un rincón de internet para los que disfrutan pensando con las palabras. Cada día publicamos retos nuevos y gratuitos en español, pensados para jugar en un par de minutos desde el móvil, con un café o en el autobús.</p>
+<h2>Los juegos</h2>
+<ul>
+<li><b>Vuelta al abecedario:</b> una pista por cada letra, de la A a la Z con la Ñ incluida, y cuatro minutos de reloj. Hay tres roscos nuevos cada día: Cultura general, Deporte y Fútbol.</li>
+<li><b>Palabra oculta:</b> una palabra secreta de cinco letras y seis intentos para dar con ella, en tres categorías: General, Deporte y Futbolistas de las cinco grandes ligas.</li>
+</ul>
+<h2>Cómo preparamos los retos</h2>
+<p>Las pistas de los roscos se escriben y revisan a mano para cada día, con una dificultad pensada para que un adulto medio acierte la mayoría pero tenga que pensar en unas cuantas. Evitamos los datos que caducan, como el club actual de un jugador, y preferimos hechos que no cambian.</p>
+<p>En Palabra oculta solo se aceptan palabras que existen en el diccionario, con sus plurales y formas verbales, a partir de un diccionario ortográfico basado en las normas de la Real Academia Española.</p>
+<h2>¿Has visto un error?</h2>
+<p>Con cientos de pistas nuevas cada mes, alguna se nos puede escapar. Si ves una pista incorrecta o una palabra válida que el juego no acepta, escríbenos a <span class="fill">correo de contacto</span> y la corregiremos.</p>
+<h2>Gratis gracias a la publicidad</h2>
+<p>Letrazo es gratuito y no necesita registro. Se mantiene gracias a los anuncios que ves en la página. Tu progreso se guarda solo en tu navegador: consulta la <a href="privacidad.html">política de privacidad</a> para saber más.</p>
+
+</main>
+<footer><div><span>Letrazo · <a href="./">Volver a jugar</a></span><span><a href="sobre.html">Sobre Letrazo</a> · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="cookies.html">Política de cookies</a></span></div></footer>
+</body>
+</html>

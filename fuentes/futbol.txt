@@ -1,0 +1,588 @@
+## 2026-12-11
+A|E|Apellido del entrenador italiano con cinco Champions como técnico.|ancelotti
+B|E|Club argentino que juega en la Bombonera.|boca;boca juniors
+C|E|Apellido del holandés que dirigió al «Dream Team» del Barça.|cruyff;cruijff
+D|E|Apellido de Alfredo, leyenda argentina del Madrid de las cinco Copas de Europa seguidas.|di stefano
+E|E|Club barcelonés que juega en Cornellà.|espanyol
+F|E|Apellido del uruguayo Diego, mejor jugador del Mundial 2010.|forlan
+G|E|Apellido del extremo cántabro del Madrid apodado «la Galerna del Cantábrico».|gento
+H|E|Apellido de Thierry, máximo goleador de la historia del Arsenal.|henry
+I|E|Nombre de pila de Casillas.|iker
+J|E|Nombre de pila de Cruyff.|johan
+K|E|Apellido de Mario, goleador argentino del Mundial 78.|kempes
+L|E|Club de Roma con un águila en el escudo.|lazio
+M|E|Estadio del Valencia.|mestalla
+N|E|Apellido del checo Pavel, Balón de Oro 2003.|nedved
+Ñ|C|Club uruguayo de Montevideo, gran rival de Nacional.|peñarol
+O|E|Apellido de Michael, delantero inglés Balón de Oro 2001.|owen
+P|E|Trofeo al máximo goleador de LaLiga.|pichichi
+Q|C|Apellido de Gerard, central del Barça campeón del mundo en 2010.|pique
+R|E|Apellido de Wayne, máximo goleador de la historia del Manchester United.|rooney
+S|E|Club andaluz con siete títulos de la Europa League.|sevilla
+T|E|Apellido de Francesco, eterno capitán de la Roma.|totti
+U|E|Club italiano de Údine.|udinese
+V|E|Apellido de David, máximo goleador histórico de la selección española.|villa
+W|E|Apellido de George, único africano que ha ganado el Balón de Oro.|weah
+X|E|Nombre de Alonso, centrocampista campeón del mundo en 2010.|xabi
+Y|C|Selección campeona de los Mundiales de 1930 y 1950.|uruguay
+Z|E|Trofeo al portero menos goleado de LaLiga.|zamora
+## 2026-12-12
+A|E|Estadio del Liverpool.|anfield
+B|E|Apellido de Karim, Balón de Oro 2022.|benzema
+C|E|Club de Vigo.|celta;celta de vigo
+D|E|Club alemán del «Muro Amarillo».|dortmund;borussia dortmund
+E|E|Apellido de Samuel, camerunés que ganó la Champions con el Barça y con el Inter.|etoo
+F|E|Apellido de Alex, mítico entrenador del Manchester United.|ferguson
+G|E|Apellido de Antoine, máximo goleador histórico del Atlético.|griezmann
+H|E|Apellido de Fernando, capitán del Madrid y de España en los 90.|hierro
+I|E|Apellido del sueco Zlatan.|ibrahimovic
+J|E|Club de Turín.|juventus;juve
+K|E|Apellido de Miroslav, máximo goleador de la historia de los Mundiales.|klose
+L|E|Apellido de Michael, danés que jugó en el Barça y en el Madrid.|laudrup
+M|E|Estadio de Río de Janeiro del «Maracanazo».|maracana
+N|E|Dorsal clásico del delantero centro.|nueve
+Ñ|C|Regate en el que el balón pasa entre las piernas del rival.|caño
+O|E|Estadio del Manchester United.|old trafford
+P|E|Apellido del húngaro Ferenc que da nombre al premio al mejor gol del año.|puskas
+Q|E|Apodo de Enrique Castro, goleador del Sporting secuestrado en 1981.|quini
+R|E|Apellido del brasileño apodado «el Fenómeno».|ronaldo
+S|E|Estadio del Athletic Club.|san mames
+T|E|Apellido de Carlos, «el Apache».|tevez
+U|E|Siglas del organismo que rige el fútbol europeo.|uefa
+V|E|Apellido de Marco, autor de una volea legendaria en la final de la Euro 88.|van basten
+W|E|Club londinense de los «Hammers».|west ham
+X|C|Nombre de Ferguson.|alex
+Y|C|Club alemán de Múnich.|bayern;bayern de munich
+Z|E|Apodo del brasileño Arthur Antunes, «el Pelé blanco».|zico
+## 2026-12-13
+A|E|Club londinense de los «Gunners».|arsenal
+B|E|Apellido de Gianluigi, portero italiano campeón del mundo en 2006.|buffon
+C|E|Club londinense de Stamford Bridge.|chelsea
+D|E|Club gallego del «Superdepor».|deportivo;depor
+E|E|Club guipuzcoano de Ipurua.|eibar
+F|E|Apellido del colombiano Radamel, «el Tigre».|falcao
+G|E|Apellido de Steven, capitán del Liverpool campeón en Estambul 2005.|gerrard
+H|E|Apellido de Eden, belga que fichó por el Madrid en 2019.|hazard
+I|E|Selección campeona del Mundial 2006.|italia
+J|E|Nombre de Alba, lateral izquierdo del Barça.|jordi
+K|E|Apodo del brasileño Ricardo Izecson, Balón de Oro 2007.|kaka
+L|E|Club madrileño de Butarque.|leganes
+M|E|Apellido de Luka, Balón de Oro 2018.|modric
+N|E|Apellido de Keylor, portero costarricense con tres Champions en el Madrid.|navas
+Ñ|C|Apellido de Josep Lluís, presidente del Barça durante 22 años.|nuñez
+O|E|Club portugués que ganó la Champions de 2004 con Mourinho.|oporto;porto
+P|E|Apellido de Carles, capitán del Barça del sextete.|puyol
+Q|C|Apellido de Sergio, mediocentro del Barça del sextete.|busquets
+R|E|Apellido de Frank, holandés que fue jugador del Milan y entrenador del Barça.|rijkaard
+S|E|Apellido de Luis, el uruguayo del tridente con Messi y Neymar.|suarez
+T|E|Club canario del Heliodoro Rodríguez López.|tenerife
+U|E|Apellido de Samuel, autor del gol de Francia en la semifinal del Mundial 2018.|umtiti
+V|E|Apellido de Víctor, portero del Barça del sextete.|valdes
+W|E|Club de Bremen.|werder;werder bremen
+X|E|Club de Jerez que jugó en Primera en la temporada 2009-10.|xerez
+Y|C|Club madrileño de Vallecas.|rayo;rayo vallecano
+Z|E|Apellido de Andoni, portero del «Dream Team».|zubizarreta
+## 2026-12-14
+A|E|Apellido de Luis, seleccionador campeón de la Eurocopa 2008.|aragones
+B|E|Apellido de Emilio, «el Buitre».|butragueño
+C|E|Estadio del FC Barcelona.|camp nou
+D|E|Apellido de David, portero del Manchester United y de la selección.|de gea
+E|E|Club ilicitano del Martínez Valero.|elche
+F|E|Apellido de Cesc, que dio el pase del gol de Iniesta en la final de 2010.|fabregas
+G|E|Club catalán de Montilivi.|girona
+H|E|Nombre del mexicano Sánchez, cinco veces pichichi.|hugo
+I|E|Club de Milán de los «nerazzurri».|inter;inter de milan
+J|E|Árbitro asistente que vigila la banda.|juez de linea
+K|E|Apellido de Jürgen, entrenador del Liverpool campeón de Europa en 2019.|klopp
+L|E|Ciudad de la final de Champions de 2014 entre el Madrid y el Atleti.|lisboa
+M|E|Club francés campeón de Europa en 1993.|marsella;olympique de marsella
+N|E|Club inglés apodado «las Urracas».|newcastle
+Ñ|C|Ciudad del Deportivo.|coruña;la coruña;a coruña
+O|E|Apellido de Mesut, mediapunta alemán del Madrid y del Arsenal.|ozil
+P|E|Apellido de Andrea, organizador italiano campeón del mundo en 2006.|pirlo
+Q|C|Apellido de Rafa, central mexicano del Barça del sextete.|marquez
+R|E|Nombre de González Blanco, mito del Real Madrid con el 7.|raul
+S|E|Apellido de Hristo, delantero búlgaro del Dream Team.|stoichkov
+T|E|Ciudad de la Juventus.|turin
+U|E|Nombre de Emery, entrenador con cuatro Europa League.|unai
+V|E|Apellido de Jorge, argentino campeón del mundo en 1986 y después dirigente del Madrid.|valdano
+W|E|Club inglés de Wolverhampton.|wolves;wolverhampton
+X|E|Nombre de Hernández, el 6 del Barça.|xavi
+Y|C|Club alemán de la farmacéutica, de Leverkusen.|bayer;bayer leverkusen
+Z|E|Apellido de Javier, capitán argentino del Inter del triplete.|zanetti
+## 2026-12-15
+A|E|Apellido del «Kun», autor del gol del título del City en 2012.|aguero
+B|E|Apellido de David, centrocampista inglés que jugó en el Madrid.|beckham
+C|E|Apellido de Thibaut, portero belga.|courtois
+D|E|Apellido de Didier, delantero marfileño leyenda del Chelsea.|drogba
+E|E|Resultado en el que ningún equipo gana.|empate
+F|E|Club de Florencia.|fiorentina
+G|E|Apodo del extremo brasileño de las piernas torcidas, bicampeón del mundo.|garrincha
+H|E|Club alicantino del Rico Pérez.|hercules
+I|E|Apodo de Francisco Alarcón, mediapunta malagueño.|isco
+J|E|Nombre de Navas, extremo sevillista campeón del mundo en 2010.|jesus
+K|E|Apellido de Harry, máximo goleador histórico de Inglaterra.|kane
+L|E|Apellido de Gary, delantero inglés del Barça en los 80.|lineker
+M|E|Club balear de Son Moix.|mallorca
+N|E|Apellido de Manuel, portero alemán campeón del mundo en 2014.|neuer
+Ñ|C|Nombre de Williams, el mayor de los hermanos del Athletic.|iñaki
+O|E|Club asturiano del Carlos Tartiere.|oviedo;real oviedo
+P|E|Siglas del club del Parque de los Príncipes.|psg;paris saint germain
+Q|E|Apellido de Ricardo, extremo portugués famoso por golpear con el exterior.|quaresma
+R|E|Apellido de Arjen, zurdo holandés del Bayern.|robben
+S|E|Apellido de Alan, máximo goleador de la historia de la Premier.|shearer
+T|E|Golpeo con el exterior del pie.|trivela
+U|E|Segunda palabra del nombre del Manchester de Old Trafford.|united
+V|E|Club de Mestalla.|valencia
+W|E|Nombre del estadio del Atleti entre 2017 y 2022: ... Metropolitano.|wanda
+X|C|Lo que conlleva una tarjeta roja.|expulsion
+Y|C|Selección cuya capital es Asunción.|paraguay
+Z|E|Apellido de Telmo, autor del gol de España en Maracaná en 1950.|zarra
+## 2026-12-16
+A|E|Club de Ámsterdam.|ajax
+B|E|Club sevillano verdiblanco.|betis;real betis
+C|E|Apellido de José Antonio, jugador del Madrid y seleccionador español.|camacho
+D|E|Selección que ganó la Eurocopa de 1992 sin haberse clasificado.|dinamarca
+E|E|Jugador que ataca por la banda.|extremo
+F|E|Selección campeona del mundo en 1998 y 2018.|francia
+G|E|Club madrileño del Coliseum.|getafe
+H|E|Apellido de Gonzalo, «el Pipita».|higuain
+I|E|Selección campeona del mundo en 1966.|inglaterra
+J|E|Balón oficial del Mundial de Sudáfrica 2010.|jabulani
+K|E|Apellido de Ronald, autor del gol de la primera Copa de Europa del Barça.|koeman
+L|E|Club francés del Olympique de...|lyon
+M|E|Club rossonero de Milán.|milan;ac milan
+N|E|Club soriano de Los Pajaritos.|numancia
+Ñ|C|Club riojano histórico que jugó en Primera en los 90.|logroñes
+O|E|Apellido de Guillermo, «Memo», portero mexicano.|ochoa
+P|E|Tiempo extra de 30 minutos tras un empate.|prorroga
+Q|C|Lugar donde se sientan los suplentes.|banquillo
+R|E|Estadio del Deportivo.|riazor
+S|E|Club gijonés de El Molinón.|sporting;sporting de gijon
+T|E|Apellido del delantero del Espanyol cuyo gol en 2007 dejó al Barça sin Liga.|tamudo
+U|E|Aficionados radicales.|ultras
+V|E|Apellido de Juan Sebastián, «la Brujita».|veron
+W|E|Apellido de Nico, extremo del Athletic campeón de la Eurocopa 2024.|williams
+X|C|Nombre de Sánchez, delantero chileno del Barça y del Arsenal.|alexis
+Y|C|Delantero brasileño del Santos, el Barça y el PSG.|neymar
+Z|C|Apellido de Karim.|benzema
+## 2026-12-17
+A|E|Apellido de Dani, lateral brasileño del Barça del sextete.|alves
+B|E|Trofeo individual que concede la revista France Football.|balon de oro
+C|E|Ciudad andaluza del estadio Nuevo Mirandilla, antes Ramón de Carranza.|cadiz
+D|E|Nombre de Maradona.|diego
+E|E|Persona que dirige al equipo.|entrenador
+F|E|Contratación de un jugador.|fichaje
+G|E|Club andaluz de Los Cármenes.|granada
+H|E|Tres goles de un jugador en un partido.|hat trick
+I|E|Nombre de Martínez, central vasco del Athletic y del Barça.|iñigo
+J|E|Acción del juego.|jugada
+K|E|Apellido de Ladislao, leyenda húngara del Barça de los 50.|kubala
+L|E|Club valenciano del Ciutat de València.|levante
+M|E|Apellido de Gaizka, centrocampista del Valencia de las finales de Champions de 2000 y 2001.|mendieta
+N|E|Club italiano del estadio Diego Armando Maradona.|napoles;napoli
+Ñ|C|Goleada humillante: dar un...|baño
+O|E|Número de jugadores de cada equipo.|once
+P|E|Cada uno de los palos verticales de la portería.|poste;postes
+Q|C|Saque desde la línea lateral.|saque de banda;saque
+R|E|Apellido de Juan Román, «el Torero».|riquelme
+S|E|Apellido de Bernd, alemán que jugó en el Barça, el Madrid y el Atleti.|schuster
+T|E|Estilo de juego de pases cortos del Barça y de España.|tiki taka
+U|E|Forma corta de llamar al Manchester United.|united
+V|E|Golpeo sin que el balón toque el suelo.|volea
+W|E|Estadio nacional de Inglaterra.|wembley
+X|C|País de los Mundiales de 1970 y 1986.|mexico
+Y|C|Apellido de Roberto, central argentino del Valencia campeón de Liga.|ayala
+Z|C|Club laziale de Roma.|lazio
+## 2026-12-18
+A|E|Apellido de Iago, máximo goleador histórico del Celta.|aspas
+B|E|Club bávaro de las camisetas rojas.|bayern
+C|E|Jugador que lleva el brazalete.|capitan
+D|E|Jugador de ataque.|delantero
+E|E|Selección que juega en Hampden Park.|escocia
+F|E|Último partido de un torneo.|final
+G|E|Lo que se grita cuando el balón entra.|gol
+H|E|Selección que perdió las finales de 1974, 1978 y 2010.|holanda
+I|E|Autor del gol de la final de Johannesburgo.|iniesta
+J|E|Club de la «Vecchia Signora».|juventus
+K|E|Apodo de Agüero.|kun
+L|E|Defensa que juega por la banda.|lateral
+M|E|Autor de «la mano de Dios».|maradona
+N|E|Club uruguayo rival de Peñarol.|nacional
+Ñ|C|Campeona del mundo en 2010.|españa
+O|E|Club de El Sadar.|osasuna
+P|E|Pena máxima.|penalti;penalty
+Q|C|Conjunto de jugadores.|equipo
+R|E|Brasileño del Barça, Balón de Oro 2005.|ronaldinho
+S|E|Jugador que empieza en el banquillo.|suplente
+T|E|Puede ser amarilla o roja.|tarjeta
+U|E|Selección de «la Celeste».|uruguay
+V|E|Nombre del brasileño del Madrid que llegó del Flamengo.|vinicius
+W|E|Club alemán de la Volkswagen.|wolfsburgo;wolfsburg
+X|E|Centrocampista del Barça que llevaba el 6.|xavi
+Y|E|Extremo del Barça campeón de la Eurocopa con 17 años.|yamal
+Z|E|Entrenador de las tres Champions seguidas del Madrid.|zidane
+## 2026-12-19
+A|E|Apellido de Jordi, lateral izquierdo del Barça.|alba
+B|E|Estadio de Boca Juniors.|bombonera;la bombonera
+C|E|Torneo del KO del fútbol español.|copa del rey;copa
+D|E|Apellido de Edgar, holandés de las gafas protectoras.|davids
+E|E|Ángulo superior de la portería.|escuadra
+F|E|Apellido de Hansi, entrenador alemán campeón de Liga con el Barça.|flick
+G|E|Lugar donde se sienta la afición.|grada;gradas
+H|E|Aficionados, en Sudamérica.|hinchas;hincha
+I|E|Apellido de Ciro, Bota de Oro en 2020 con la Lazio.|immobile
+J|E|Extremo bromista que es leyenda del Betis.|joaquin
+K|E|Apellido de N'Golo, centrocampista francés campeón del mundo en 2018.|kante
+L|E|Palo horizontal de la portería.|larguero
+M|E|Apellido de Gerd, «el Torpedo» alemán.|muller
+N|E|Autor del gol desde medio campo en la final de la Recopa de 1995.|nayim
+Ñ|C|Delantero de disparo potente.|cañonero
+O|E|Primer nombre del Marsella y del Lyon.|olympique
+P|E|Mediocentro canario del Barça.|pedri
+Q|C|Apellido de Vicente, seleccionador campeón del mundo: del...|bosque;del bosque
+R|E|Club donostiarra.|real sociedad
+S|E|Apellido de Lionel, seleccionador argentino campeón del mundo en 2022.|scaloni
+T|E|Apellido de Lilian, defensa francés campeón del mundo en 1998.|thuram
+U|E|Club de Údine.|udinese
+V|E|Apellido de Patrick, centrocampista francés del Arsenal «invencible».|vieira
+W|E|Club inglés de los «Wolves».|wolverhampton;wolves
+X|C|Apellido de Charly, mítico extremo del Barça.|rexach
+Y|E|Nombre del central colombiano Mina.|yerry
+Z|C|Apellido de Íñigo, central vasco.|martinez
+## 2026-12-20
+A|E|Selección cuatro veces campeona del mundo, la última en 2014.|alemania
+B|E|Selección con cinco Mundiales.|brasil
+C|E|Golpe al balón con la cabeza.|cabezazo
+D|E|Apellido de Ángel, que marcó en la final del Mundial 2022.|di maria
+E|E|Ciudad de la remontada del Liverpool en 2005.|estambul
+F|E|Lo que señala el linier cuando el atacante adelantado recibe el pase.|fuera de juego;offside
+G|E|Gol que terminaba la prórroga en los 90.|gol de oro
+H|E|Aficionado violento inglés.|hooligan;hooligans
+I|E|Apellido de Filippo, delantero del Milan.|inzaghi
+J|E|Selección de los «Samuráis Azules».|japon
+K|E|Capitán y canterano del Atlético.|koke
+L|E|Nombre de la Primera División española.|laliga;liga
+M|E|Apellido de Kylian.|mbappe
+N|E|Defensa canterano del Madrid con seis Champions.|nacho
+Ñ|C|Disparo muy potente.|cañonazo
+O|E|Grito de la grada cuando su equipo toca y toca.|ole
+P|E|Entrega del balón a un compañero.|pase
+Q|E|Nombre de Setién o de Sánchez Flores.|quique
+R|E|Brasileño Balón de Oro 1999.|rivaldo
+S|E|Estadio compartido por el Milan y el Inter.|san siro
+T|E|Larguero.|travesaño
+U|E|Organizador de la Champions.|uefa
+V|E|Club del José Zorrilla.|valladolid
+W|E|Estadio de la final de la Eurocopa 2020.|wembley
+X|C|Salida del campo por roja.|expulsion
+Y|C|Club de Múnich.|bayern
+Z|E|Premio del portero menos goleado.|zamora
+## 2026-12-21
+A|E|Club vitoriano que perdió la final de la UEFA de 2001 por 5-4 ante el Liverpool.|alaves;deportivo alaves
+B|E|Apellido de Gareth, autor de una chilena en la final de Kiev 2018.|bale
+C|E|Apellido de Fabio, defensa italiano Balón de Oro 2006.|cannavaro
+D|E|Apellido de Didier, campeón del mundo como jugador y como seleccionador francés.|deschamps
+E|E|Estadio del Manchester City.|etihad
+F|E|Nombre del capitán del «Superdepor», González.|fran
+G|E|Apellido de Ryan, extremo galés del Manchester United.|giggs
+H|E|Apellido de René, portero colombiano del «escorpión».|higuita
+I|E|Apellido de Ciro, delantero napolitano de la Lazio.|immobile
+J|E|Nombre de Rodríguez, Bota de Oro del Mundial 2014.|james
+K|E|Apellido de Frédéric, delantero malí del Sevilla de las dos UEFA.|kanoute
+L|E|Apellido de Philipp, capitán de Alemania campeón del mundo en 2014.|lahm
+M|E|Apellido de Predrag, autor del gol de la Séptima en 1998.|mijatovic
+N|E|Mascota del Mundial de España 82.|naranjito
+Ñ|C|Apellido de Santiago, portero del Valencia de las finales de Champions.|cañizares
+O|E|Apellido de Marc, extremo holandés del Arsenal y del Barça.|overmars
+P|E|Apellido de Antonín, inventor del penalti picado.|panenka
+Q|C|Nombre castellano del córner.|saque de esquina
+R|E|Club de Huelva, decano del fútbol español.|recreativo;recre
+S|E|Estadio del Sevilla.|sanchez pizjuan
+T|E|Remate con las piernas cruzándose en el aire.|tijera;tijereta
+U|C|Apellido del «Pistolero» uruguayo.|suarez
+V|E|Apellido de Carlos, «el Pibe» colombiano.|valderrama
+W|E|Apellido de Howard, árbitro de la final del Mundial 2010.|webb
+X|C|Parte del pie con la que se da una trivela.|exterior
+Y|C|Nombre de Mbappé.|kylian
+Z|E|Apellido de Iván, «Bam Bam», delantero chileno del Madrid.|zamorano
+## 2026-12-22
+A|E|Estadio del Bayern.|allianz arena;allianz
+B|E|Apellido de Roberto, «il Divin Codino».|baggio
+C|E|Remate acrobático de espaldas.|chilena
+D|E|Apellido de Alessandro, leyenda de la Juventus.|del piero
+E|E|Apellido del danés que se desplomó en la Eurocopa 2020 y volvió a jugar.|eriksen
+F|E|Club brasileño de Río, tricolor.|fluminense
+G|E|Apellido de Ruud, holandés de rastas, Balón de Oro 1987.|gullit
+H|E|Antiguo estadio del Arsenal.|highbury
+I|E|Nacionalidad de Beckham.|ingles
+J|E|Uno de los dos países organizadores del Mundial 2002.|japon;corea
+K|E|Apellido de Oliver, portero alemán finalista del Mundial 2002.|kahn
+L|E|Estadio de la final del Mundial 2022.|lusail
+M|E|Apellido de Paolo, leyenda del Milan.|maldini
+N|E|Apellido de Gary, lateral del United, hermano de Phil.|neville
+Ñ|C|Apellido de Miguel, que ganó la Copa de Europa con el Madrid como jugador y como entrenador.|muñoz
+O|E|Apodo de la selección neerlandesa.|oranje
+P|E|Apellido de Michel, tres Balones de Oro seguidos entre 1983 y 1985.|platini
+Q|C|Uniforme del equipo.|equipacion
+R|E|Apellido de Franck, extremo francés del Bayern.|ribery
+S|E|Apellido de Paul, centrocampista pelirrojo del United.|scholes
+T|E|Apellido de Fernando, «el Niño».|torres
+U|C|Apellido de Thomas, delantero del Bayern campeón del mundo en 2014.|muller
+V|E|Apellido de Christian, delantero italiano del Inter.|vieri
+W|E|Apellido de Arsène, entrenador del Arsenal «invencible».|wenger
+X|C|Centrocampista que va de área a área.|box to box
+Y|C|Delantero brasileño que salió del Santos.|neymar
+Z|C|Apellido de «Superpippo».|inzaghi
+## 2026-12-23
+A|E|Apellido de Pablo, «el Payaso», del Valencia.|aimar
+B|E|Apellido de Gabriel, «Batigol».|batistuta
+C|E|Mediocentro brasileño del Madrid de las cinco Champions.|casemiro
+D|E|Apellido de Marcel, central francés campeón del mundo en 1998.|desailly
+E|E|Parada acrobática de Higuita en Wembley.|escorpion
+F|E|Juego de mesa con muñecos en barras.|futbolin
+G|E|Apellido de Diego, central uruguayo del Atlético.|godin
+H|E|Apellido de Mats, central alemán del Dortmund y del Bayern.|hummels
+I|E|Apellido del presidente de la FIFA desde 2016.|infantino
+J|E|Delantero malagueño del Madrid de los 80, mito del Bernabéu.|juanito
+K|E|Apellido de Patrick, delantero holandés del Barça.|kluivert
+L|E|Apellido de Bixente, lateral francés del Bayern.|lizarazu
+M|E|Apellido de Claude, mediocentro francés que da nombre a una posición.|makelele
+N|E|Apellido de Alessandro, central italiano.|nesta
+Ñ|C|Nombre de Martínez, central del Athletic.|iñigo
+O|E|Estadio de Roma de la Lazio y la Roma.|olimpico
+P|E|Apellido de Robert, francés del Arsenal y del Villarreal.|pires
+Q|C|Apellido de «Busi».|busquets
+R|E|Lateral brasileño de los obuses de falta.|roberto carlos;roberto
+S|E|Apellido de Davor, Bota de Oro del Mundial 98.|suker
+T|E|Golpe con el talón.|taconazo
+U|C|Apellido de «Gigi», el portero.|buffon
+V|E|Apellido de Juan Carlos, mago canario del Dépor.|valeron
+W|E|Estadio de las finales de Champions de 2011 y 2013.|wembley
+X|E|Nombre de Alonso, entrenador del Leverkusen invicto.|xabi
+Y|C|Jugador mítico de un club.|leyenda
+Z|E|Jugador que golpea con la izquierda.|zurdo
+## 2026-12-24
+A|E|Estadio de México con dos finales de Mundial.|azteca;estadio azteca
+B|E|Apellido de Dennis, el holandés que no viajaba en avión.|bergkamp
+C|E|Estadio de Montevideo de la final de 1930.|centenario
+D|E|Brasileño del Dépor famoso por su «lambretta».|djalminha
+E|E|Selección campeona del mundo en 2010.|españa
+F|E|Apodo de Ronaldo Nazário.|fenomeno
+G|E|Apellido de Gennaro, «Ringhio».|gattuso
+H|E|Apellido de Gheorghe, «el Maradona de los Cárpatos».|hagi
+I|E|Selección del «uh» vikingo en la Eurocopa 2016.|islandia
+J|E|Lateral del Atlético que falló un penalti en la final de 2016.|juanfran
+K|E|Apellido de Jürgen, delantero alemán campeón del mundo en 1990.|klinsmann
+L|E|Apellido de Frank, máximo goleador de la historia del Chelsea.|lampard
+M|E|Apellido de Javier, «el Jefecito».|mascherano
+N|E|Selección campeona olímpica en Atlanta 96.|nigeria
+Ñ|C|Pasar el balón entre las piernas.|caño
+O|E|Apellido de Nicolás, central argentino campeón del mundo en 2022.|otamendi
+P|E|Apellido de Mauricio, entrenador argentino del PSG y del Chelsea.|pochettino
+Q|E|Club argentino de fútbol más antiguo en activo.|quilmes
+R|E|Golpeo cruzando la pierna por detrás de la de apoyo.|rabona
+S|E|Apellido de Clarence, que ganó la Champions con tres clubes distintos.|seedorf
+T|E|Apellido de Diego, goleador del Dépor y el Mallorca.|tristan
+U|C|Apellido de Johan.|cruyff
+V|E|Apellido de Ruud, goleador del United y del Madrid.|van nistelrooy
+W|C|Club del St James' Park.|newcastle
+X|E|Club del Chapín.|xerez
+Y|C|Club de Vallecas.|rayo
+Z|C|Apellido de Luis, «el Pistolero».|suarez
+## 2026-12-25
+A|E|Gol en propia puerta.|autogol
+B|E|Fila de jugadores que se coloca ante una falta.|barrera
+C|E|Apellido de Dani, lateral con seis Champions.|carvajal
+D|E|Apellido de Jerzy, portero polaco héroe de Estambul 2005.|dudek
+E|E|Recinto donde se juega un partido.|estadio
+F|E|Infracción que se castiga con tiro libre.|falta
+G|E|Apodo de José María Gutiérrez, mediapunta del Madrid.|guti
+H|E|Central malagueño del Madrid de las Champions de 1998, 2000 y 2002.|hierro
+I|E|Mediapunta malagueño del Madrid de la Décima.|isco
+J|E|Nombre de Félix, delantero portugués que fichó por el Atleti en 2019.|joao
+K|E|Brasileño del Milan, Balón de Oro 2007.|kaka
+L|E|Estadio del Málaga.|la rosaleda;rosaleda
+M|E|Apellido de Fernando, «el Moro».|morientes
+N|E|Héroe zaragocista de la Recopa de 1995.|nayim
+Ñ|C|Entrenador del Madrid de las dos Copas de Europa de los 60.|muñoz
+O|E|Club azul del Tartiere.|oviedo
+P|E|Estadio del PSG.|parc des princes;parque de los principes
+Q|C|Central del Barça del sextete y dueño del FC Andorra.|pique
+R|E|Club de Santander del Sardinero.|racing;racing de santander
+S|E|Apellido de Míchel, lateral gallego del Madrid.|salgado
+T|E|Club chicharrero.|tenerife
+U|E|Club friulano.|udinese
+V|E|Estadio del Betis.|villamarin;benito villamarin
+W|E|Club de los «Hammers».|west ham
+X|E|Entrenador del Barça entre 2021 y 2024.|xavi
+Y|E|Portero soviético de la «Araña Negra».|yashin
+Z|E|Portero vasco del Dream Team.|zubizarreta
+## 2026-12-26
+A|E|Zona rectangular frente a la portería.|area
+B|E|Estadio del Celta.|balaidos
+C|E|Apellido de Santi, centrocampista asturiano del Villarreal y del Arsenal.|cazorla
+D|E|Apellido de Paulo, «la Joya».|dybala
+E|E|Estadio de Osasuna.|el sadar
+F|E|Delantero colombiano del Atleti campeón de la Supercopa de Europa de 2012.|falcao
+G|E|Leyenda del Liverpool con el 8.|gerrard
+H|E|Belga del Chelsea y del Madrid.|hazard
+I|E|Presidente suizo-italiano de la FIFA.|infantino
+J|E|Colombiano del gol de volea contra Uruguay en 2014.|james
+K|E|Argentino del Valencia, goleador del Mundial 78.|kempes
+L|E|Delantero inglés que nunca vio una tarjeta en su carrera.|lineker
+M|E|Estadio del Alavés.|mendizorroza
+N|E|Centrocampista checo de la Juventus.|nedved
+Ñ|C|Club riojano desaparecido en 2009.|logroñes
+O|E|Delantero inglés del Liverpool y del Madrid.|owen
+P|E|Mediocentro italiano del Milan y la Juventus, maestro del pase largo.|pirlo
+Q|C|Lanzamiento que inicia el juego.|saque
+R|E|Estadio del Real Zaragoza.|romareda;la romareda
+S|E|Regate que eleva el balón por encima del rival.|sombrero
+T|E|Capitán de la Roma en toda su carrera.|totti
+U|E|Siglas de la confederación europea.|uefa
+V|E|Argentino del «Miedo escénico».|valdano
+W|E|Club del Weserstadion.|werder
+X|C|Nombre del entrenador escocés del United.|alex
+Y|C|Central argentino apodado «el Ratón».|ayala
+Z|E|Capitán del Inter con más partidos de su historia.|zanetti
+## 2026-12-27
+A|E|Pase que termina en gol.|asistencia
+B|E|Regate pasando las piernas por encima del balón.|bicicleta
+C|E|Saque desde la esquina.|corner
+D|E|Selección de Laudrup y Schmeichel campeona de Europa en 1992.|dinamarca
+E|E|Resultado sin vencedor.|empate
+F|E|Club viola de Italia.|fiorentina
+G|E|Extremo brasileño «Alegría del Pueblo».|garrincha
+H|E|Delantero argentino del Madrid y de la Juventus.|higuain
+I|E|Delantero italiano siempre en fuera de juego.|inzaghi
+J|E|Nombre de Alba, lateral nacido en L'Hospitalet.|jordi
+K|E|Húngaro del Barça que tiene una estatua en el Camp Nou.|kubala
+L|E|Club celeste de Roma.|lazio
+M|E|Nombre del 7-1 de Alemania a Brasil en 2014.|mineirazo
+N|E|Club soriano.|numancia
+Ñ|C|Delantero con un gran disparo.|cañonero
+O|E|Alemán de origen turco del Madrid.|ozil
+P|E|Premio FIFA al gol más bonito del año.|puskas
+Q|E|Portugués de las trivelas.|quaresma
+R|E|Regate de giro sobre el balón que bordaba Zidane.|ruleta
+S|E|Búlgaro del Barça de Cruyff.|stoichkov
+T|E|Pase o tiro con el exterior.|trivela
+U|E|Francés del gol de cabeza contra Bélgica en 2018.|umtiti
+V|E|Capitán francés del Arsenal de Wenger.|vieira
+W|E|Entrenador de Highbury y el Emirates.|wenger
+X|C|Extremo del Barça y luego entrenador ayudante de Cruyff.|rexach
+Y|C|Nombre de pila del delantero del PSG y del Madrid.|kylian
+Z|E|Brasileño del Flamengo de los 80.|zico
+## 2026-12-28
+A|E|Apellido de Luis, portero de la Real que encajó el gol de Platini en la final de la Euro 84.|arconada
+B|E|Delantero francés del Madrid durante catorce temporadas.|benzema
+C|E|Portero belga del Madrid campeón en París 2022.|courtois
+D|E|Portero madrileño que pasó doce temporadas en el Manchester United.|de gea
+E|E|Camerunés que marcó en la final de París 2006 con el Barça.|etoo
+F|E|Centrocampista catalán del Arsenal, el Barça y el Chelsea.|fabregas
+G|E|Central uruguayo del Cholo.|godin
+H|E|Central alemán finalista de Champions con el Dortmund en 2013 y 2024.|hummels
+I|E|Delantero sueco de las chilenas imposibles.|ibrahimovic
+J|E|Mito madridista que murió en 1992 en un accidente de tráfico.|juanito
+K|E|Portero alemán «el Titán».|kahn
+L|E|Lateral y capitán alemán del Bayern.|lahm
+M|E|Defensa del Milan que jugó 25 temporadas en el club.|maldini
+N|E|Lateral derecho inglés del United de los 90.|neville
+Ñ|C|Presidente azulgrana entre 1978 y 2000.|nuñez
+O|E|Apodo de la selección «naranja».|oranje
+P|E|Francés de la Juventus, tres veces Balón de Oro.|platini
+Q|C|Mediocentro catalán de Badía del Vallès.|busquets
+R|E|Francés del Bayern al que llamaban «Scarface».|ribery
+S|E|Centrocampista inglés del United con más de 700 partidos.|scholes
+T|E|Lateral francés de los dos goles en la semifinal de 1998.|thuram
+U|C|Delantero alemán del Bayern y su «Raumdeuter».|muller
+V|E|Pelo rubio rizado y el 10 de Colombia.|valderrama
+W|E|Árbitro inglés de la final de Sudáfrica.|webb
+X|E|Mediocentro vasco del Liverpool, el Madrid y el Bayern.|xabi
+Y|C|Selección guaraní.|paraguay
+Z|E|Chileno del Madrid campeón de Liga en 1995.|zamorano
+## 2026-12-29
+A|E|Club colchonero.|atletico;atletico de madrid
+B|E|Estadio de Boca.|bombonera
+C|E|Club escocés de Glasgow, gran rival del Rangers.|celtic
+D|E|Partido entre rivales de la misma ciudad.|derbi;derby
+E|E|Club franjiverde de Elche.|elche
+F|E|Club brasileño de Río del «Fla-Flu».|fluminense
+G|E|Club azulón de Madrid.|getafe
+H|E|Aficionado violento.|hooligan
+I|E|Selección del «uh» vikingo.|islandia
+J|E|País del Mundial 2002 junto a Corea.|japon
+K|E|Entrenador alemán del «heavy metal football».|klopp
+L|E|Estadio de la final de Catar.|lusail
+M|E|Estadio valencianista.|mestalla
+N|E|Mascota naranja del Mundial 82.|naranjito
+Ñ|C|Goleada humillante.|baño
+O|E|Estadio de Roma.|olimpico
+P|E|Penalti picado.|panenka
+Q|C|Uniforme oficial.|equipacion
+R|E|Estadio de La Coruña.|riazor
+S|E|Estadio de Milán.|san siro
+T|E|Estilo de pases cortos.|tiki taka
+U|E|Hinchas radicales.|ultras
+V|E|Remate al aire.|volea
+W|E|Club de la Volkswagen.|wolfsburgo;wolfsburg
+X|C|Roja directa.|expulsion
+Y|C|Ídolo histórico.|leyenda
+Z|E|Futbolista que usa la izquierda.|zurdo
+## 2026-12-30
+A|E|Estadio del «You'll Never Walk Alone».|anfield
+B|E|Italiano que falló el penalti decisivo en la final de 1994.|baggio
+C|E|Remate acrobático de espaldas que se atribuye a los chilenos.|chilena
+D|E|Marfileño de la final de Múnich 2012.|drogba
+E|E|Parada de Higuita.|escorpion
+F|E|Juego de bar con muñecos.|futbolin
+G|E|Holandés del Milan de Sacchi.|gullit
+H|E|Estadio del Arsenal hasta 2006.|highbury
+I|E|Club de Milán de Zanetti.|inter
+J|E|Lateral del Atleti de la final de Milán 2016.|juanfran
+K|E|Alemán del Inter y del Tottenham, campeón en 1990.|klinsmann
+L|E|Centrocampista inglés del Chelsea.|lampard
+M|E|Mediocentro francés del Madrid de los galácticos.|makelele
+N|E|Central del Milan campeón del mundo en 2006.|nesta
+Ñ|C|Portero valenciano de las finales europeas.|cañizares
+O|E|Central argentino del City y del Benfica.|otamendi
+P|E|Entrenador argentino del Tottenham.|pochettino
+Q|E|Club argentino decano.|quilmes
+R|E|Golpe cruzado por detrás.|rabona
+S|E|Holandés de Ajax, Madrid y Milan.|seedorf
+T|E|Goleador sevillano del Dépor.|tristan
+U|C|Portero de Carrara.|buffon
+V|E|Delantero italiano de Lazio, Inter y Atleti.|vieri
+W|C|Club de las «Urracas».|newcastle
+X|E|Club jerezano.|xerez
+Y|C|Brasileño del PSG y del Al-Hilal.|neymar
+Z|C|Delantero italiano del Milan y la Juventus.|inzaghi
+## 2026-12-31
+A|E|Campeona del mundo en Brasil 2014.|alemania
+B|E|Pentacampeona del mundo.|brasil
+C|E|Nombre del portugués de los cinco Balones de Oro.|cristiano
+D|E|Argentino de la final de Wembley de la Finalissima 2022.|di maria
+E|E|Ciudad de la final de Champions de 2005.|estambul
+F|E|Campeona del mundo en Rusia 2018.|francia
+G|E|Extremo del Madrid de las seis Copas de Europa como jugador.|gento
+H|E|Delantero del Arsenal y del Barça del sextete.|henry
+I|E|Campeona del mundo en Alemania 2006.|italia
+J|E|Colombiano del Madrid y del Bayern.|james
+K|E|Delantero inglés del Tottenham y del Bayern.|kane
+L|E|Danés del 5-0 con el Barça y del 0-5 con el Madrid.|laudrup
+M|E|Francés de dos finales de Mundial.|mbappe
+N|E|Defensa madridista de las seis Champions.|nacho
+Ñ|C|Club «carbonero» de Montevideo.|peñarol
+O|E|«Teatro de los Sueños».|old trafford
+P|E|Brasileño «O Rei».|pele
+Q|E|Asturiano del Sporting y del Barça.|quini
+R|E|Brasileño del Barça de la chilena contra el Valencia en 2001.|rivaldo
+S|E|Seleccionador argentino de Catar 2022.|scaloni
+T|E|Argentino de Boca, el United, el City y la Juventus.|tevez
+U|E|Campeona del primer Mundial.|uruguay
+V|E|Club de Mestalla.|valencia
+W|E|Estadio de la final de la Euro 2020.|wembley
+X|E|Centrocampista de Terrassa del Barça.|xavi
+Y|E|Extremo de Rocafonda.|yamal
+Z|E|Francés del cabezazo a Materazzi.|zidane

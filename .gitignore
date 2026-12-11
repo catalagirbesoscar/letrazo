@@ -1,0 +1,5 @@
+letrazo-web.zip
+__pycache__/
+*.png
+!img/*.png
+!docs/img/*.png

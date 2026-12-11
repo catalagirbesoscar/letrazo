@@ -1,0 +1,588 @@
+## 2026-12-11
+A|E|Río que atraviesa la mayor selva tropical del mundo.|amazonas
+B|E|Capital de Hungría, partida en dos por el Danubio.|budapest
+C|E|Apellido del navegante que llegó a América en 1492.|colon
+D|E|Nombre del poeta florentino autor de «La Divina Comedia».|dante
+E|E|Volcán de Sicilia, el más alto de Europa en actividad.|etna
+F|E|Ave rosada que suele descansar sobre una sola pata.|flamenco
+G|E|Líder de la independencia de la India, defensor de la no violencia.|gandhi
+H|E|Ciudad japonesa sobre la que se lanzó la primera bomba atómica.|hiroshima
+I|E|Personaje mitológico que voló demasiado cerca del sol con alas de cera.|icaro
+J|E|Mes del año que va después de junio.|julio
+K|E|País africano cuya capital es Nairobi.|kenia;kenya
+L|E|Apellido del beatle asesinado en Nueva York en 1980.|lennon
+M|E|Capital de Rusia.|moscu
+N|E|Científico inglés que formuló la ley de la gravitación universal.|newton
+Ñ|C|Animal de ocho patas que teje telas.|araña
+O|E|Cetáceo blanco y negro también llamado ballena asesina.|orca
+P|E|Pintor malagueño cofundador del cubismo.|picasso
+Q|E|Lengua de los incas que aún se habla en los Andes.|quechua
+R|E|Ciudad conocida como la Ciudad Eterna.|roma
+S|E|Desierto más grande de África.|sahara
+T|E|Río que pasa por Toledo y desemboca en Lisboa.|tajo
+U|E|Pequeña guitarra hawaiana de cuatro cuerdas.|ukelele;ukulele
+V|E|Segundo planeta del sistema solar.|venus
+W|E|Capital de Estados Unidos.|washington
+X|E|Instrumento de percusión formado por láminas de madera.|xilofono
+Y|C|Ave tropical de colores capaz de imitar la voz humana.|papagayo
+Z|E|Animal astuto de cola espesa, protagonista de muchas fábulas.|zorro
+## 2026-12-12
+A|E|Capital de los Países Bajos.|amsterdam
+B|E|Ciudad belga sede de las principales instituciones de la Unión Europea.|bruselas
+C|E|Última reina del Egipto de los Ptolomeos, amante de Julio César y Marco Antonio.|cleopatra
+D|E|Conde vampiro de la novela de Bram Stoker.|dracula
+E|E|Montaña más alta del mundo.|everest
+F|E|Ave mitológica que renace de sus propias cenizas.|fenix
+G|E|Ciudad andaluza de la Alhambra.|granada
+H|E|Héroe griego de los doce trabajos.|hercules;heracles
+I|E|Pueblo andino cuya capital fue Cuzco.|incas;inca
+J|E|Heroína francesa de la guerra de los Cien Años, quemada en 1431.|juana de arco;juana
+K|E|Apellido del escritor checo autor de «La metamorfosis».|kafka
+L|E|Capital de Portugal.|lisboa
+M|E|Nombre del artista que pintó la bóveda de la Capilla Sixtina.|miguel angel
+N|E|Planeta más alejado del Sol.|neptuno
+Ñ|C|Periodo de doce meses.|año
+O|E|Metal precioso de símbolo Au.|oro
+P|E|Capital de la República Checa.|praga
+Q|E|Jorobado de Notre Dame en la novela de Victor Hugo.|quasimodo
+R|E|Movimiento cultural de los siglos XV y XVI nacido en Italia.|renacimiento
+S|E|Apellido del pintor valenciano famoso por la luz de sus playas.|sorolla
+T|E|Escritor ruso autor de «Guerra y paz».|tolstoi;tolstoy
+U|E|País cuya capital es Kiev.|ucrania
+V|E|Apellido del autor de «Veinte mil leguas de viaje submarino».|verne;julio verne
+W|E|Compositor alemán de «La cabalgata de las valquirias».|wagner
+X|C|Instrumento de viento metal inventado por Adolphe Sax.|saxofon;saxo
+Y|C|Mes de las flores.|mayo
+Z|E|Ciudad de la basílica del Pilar.|zaragoza
+## 2026-12-13
+A|E|Filósofo griego que fue maestro de Alejandro Magno.|aristoteles
+B|E|País más poblado de Sudamérica.|brasil
+C|E|Ciudad andaluza famosa por su Mezquita.|cordoba
+D|E|Naturalista inglés autor de «El origen de las especies».|darwin
+E|E|Científico de la teoría de la relatividad.|einstein
+F|E|País nórdico cuya capital es Helsinki.|finlandia
+G|E|La isla más grande del mundo.|groenlandia
+H|E|Capital de Cuba.|habana;la habana
+I|E|Isla nórdica de géiseres y volcanes.|islandia
+J|E|Isla caribeña patria del reggae.|jamaica
+K|E|Sable curvo de los samuráis.|katana
+L|E|Capital de Perú.|lima
+M|E|Compositor austriaco de «La flauta mágica».|mozart
+N|E|Emperador francés derrotado en Waterloo.|napoleon
+Ñ|C|Fruta tropical con una corona de hojas.|piña
+O|E|Capital del Principado de Asturias.|oviedo
+P|E|Monumento funerario de los faraones.|piramide;piramides
+Q|E|Provincia canadiense de habla francesa.|quebec
+R|E|Río que marca parte de la frontera entre Francia y Alemania.|rin
+S|E|Ciudad de la Giralda.|sevilla
+T|E|País del sudeste asiático cuya capital es Bangkok.|tailandia
+U|E|Héroe de la Odisea que tardó diez años en volver a Ítaca.|ulises;odiseo
+V|E|Apellido del pintor holandés que se cortó una oreja.|van gogh
+W|E|Nombre de pila de Shakespeare.|william
+X|C|Estado de Estados Unidos cuya capital es Austin.|texas
+Y|C|País cuya capital es Montevideo.|uruguay
+Z|E|Título de los antiguos emperadores de Rusia.|zar
+## 2026-12-14
+A|E|Océano que separa Europa de América.|atlantico
+B|E|Capital de Irak.|bagdad
+C|E|Gran anfiteatro de Roma.|coliseo
+D|E|Escritor inglés de «Oliver Twist».|dickens
+E|E|País de las pirámides de Guiza.|egipto
+F|E|Apellido del padre del psicoanálisis.|freud
+G|E|Inventor alemán de la imprenta de tipos móviles.|gutenberg
+H|E|Escritor estadounidense de «El viejo y el mar».|hemingway
+I|E|Cataratas en la frontera entre Argentina y Brasil.|iguazu
+J|E|Isla indonesia donde está Yakarta.|java
+K|E|Ave de Nueva Zelanda que no vuela.|kiwi
+L|E|Museo de París donde se expone «La Gioconda».|louvre
+M|E|Planeta más cercano al Sol.|mercurio
+N|E|País de los fiordos cuya capital es Oslo.|noruega
+Ñ|C|Ave que, según la tradición, trae a los bebés.|cigüeña
+O|E|Montaña donde vivían los dioses griegos.|olimpo
+P|E|Ciudad romana sepultada por el Vesubio en el año 79.|pompeya
+Q|E|Ave sagrada de los mayas que da nombre a la moneda de Guatemala.|quetzal
+R|E|Pintor holandés de «La ronda de noche».|rembrandt
+S|E|Planeta famoso por sus anillos.|saturno
+T|E|Pico más alto de España.|teide
+U|E|Montes que separan Europa de Asia.|urales
+V|E|El Estado más pequeño del mundo.|vaticano
+W|C|Archipiélago estadounidense del Pacífico famoso por sus volcanes.|hawai;hawaii
+X|C|Libro de la Biblia que narra la salida de Egipto.|exodo
+Y|C|Cánido americano que aúlla en el desierto.|coyote
+Z|E|Dios supremo del Olimpo.|zeus
+## 2026-12-15
+A|E|Colina de Atenas donde se alza el Partenón.|acropolis
+B|E|Compositor alemán de los «Conciertos de Brandeburgo».|bach
+C|E|Astrónomo polaco que situó el Sol en el centro del sistema.|copernico
+D|E|Río que pasa por Viena, Budapest y Belgrado.|danubio
+E|E|País del Reino Unido famoso por el lago Ness.|escocia
+F|E|Entrada estrecha del mar entre montañas, típica de Noruega.|fiordo;fiordos
+G|E|Arquitecto de la Sagrada Familia.|gaudi
+H|E|Cordillera donde está el Everest.|himalaya
+I|E|Isla balear famosa por su vida nocturna.|ibiza
+J|E|País del sol naciente.|japon
+K|E|Fortaleza de Moscú, sede del poder ruso.|kremlin
+L|E|Signo del zodiaco representado por una balanza.|libra
+M|E|Ciudadela inca en lo alto de los Andes peruanos.|machu picchu;machupichu
+N|E|Premios que se entregan cada diciembre en Estocolmo.|nobel
+Ñ|C|Ciudad gallega de la Torre de Hércules.|coruña;la coruña;a coruña
+O|E|Capital de Canadá.|ottawa
+P|E|Cordillera entre España y Francia.|pirineos
+Q|E|Poeta del Siglo de Oro, gran rival de Góngora.|quevedo
+R|E|Apellido del inventor húngaro del famoso cubo de colores.|rubik
+S|E|La estrella más brillante del cielo nocturno.|sirio
+T|E|Río que atraviesa Londres.|tamesis
+U|E|Lugar ideal imaginado por Tomás Moro.|utopia
+V|E|Capital de Austria.|viena
+W|E|Castillo de la familia real británica que da nombre a la dinastía.|windsor
+X|E|Gas noble de símbolo Xe.|xenon
+Y|C|Civilización de Chichén Itzá.|mayas;maya
+Z|C|País alpino famoso por sus relojes y su chocolate.|suiza
+## 2026-12-16
+A|E|Palacio nazarí de Granada.|alhambra
+B|E|Pintor de «El nacimiento de Venus».|botticelli
+C|E|Compositor polaco del Romanticismo, maestro del piano.|chopin
+D|E|País cuya capital es Copenhague.|dinamarca
+E|E|Figura con cuerpo de león y cabeza humana junto a las pirámides.|esfinge
+F|E|Nombre de la pintora mexicana Kahlo.|frida
+G|E|Primer libro de la Biblia.|genesis
+H|E|Príncipe de Dinamarca creado por Shakespeare.|hamlet
+I|E|Religión cuyo libro sagrado es el Corán.|islam
+J|E|País donde está la ciudad de Petra.|jordania
+K|E|Vestido tradicional japonés.|kimono
+L|E|Monje alemán que inició la Reforma protestante.|lutero
+M|E|Región histórica entre el Tigris y el Éufrates.|mesopotamia
+N|E|País centroamericano cuya capital es Managua.|nicaragua
+Ñ|C|Gran barranco como el del Colorado.|cañon
+O|E|Dios principal de la mitología nórdica.|odin
+P|E|Titán que robó el fuego a los dioses.|prometeo
+Q|E|Sala de un hospital donde se opera.|quirofano
+R|E|País de Transilvania.|rumania
+S|E|Inmensa región helada del este de Rusia.|siberia
+T|E|Ciudad sitiada por los griegos y tomada con un caballo de madera.|troya
+U|E|Elemento radiactivo usado en las centrales nucleares.|uranio
+V|E|Navegantes escandinavos de la Edad Media.|vikingos;vikingo
+W|C|Isla cuya capital es Taipéi.|taiwan
+X|C|Apellido del filósofo alemán autor de «El capital».|marx
+Y|C|Ciudad de la Estatua de la Libertad.|nueva york
+Z|E|Conjunto de los doce signos astrológicos.|zodiaco
+## 2026-12-17
+A|E|Capital de Turquía.|ankara
+B|E|Libertador de Venezuela, Colombia y otros países sudamericanos.|bolivar
+C|E|Apellido de Marie, la primera persona en ganar dos premios Nobel.|curie
+D|E|Río que pasa por Zamora y desemboca en Oporto.|duero
+E|E|Inventor estadounidense del fonógrafo.|edison
+F|E|Torre con una luz que guía a los barcos.|faro
+G|E|Comunidad autónoma de Santiago de Compostela.|galicia
+H|E|Dios egipcio con cabeza de halcón.|horus
+I|E|País con más musulmanes del mundo, formado por miles de islas.|indonesia
+J|E|Género musical nacido en Nueva Orleans.|jazz
+K|E|Marsupial australiano que come eucalipto.|koala
+L|E|Felino ibérico en peligro de extinción.|lince
+M|E|Navegante portugués cuya expedición dio la primera vuelta al mundo.|magallanes
+N|E|Patriarca bíblico que construyó un arca.|noe
+Ñ|C|Idioma hablado por más de 500 millones de personas.|español
+O|E|Constelación del cazador.|orion
+P|E|Ciudad nabatea excavada en la roca.|petra
+Q|E|Ciencia que estudia la composición de la materia.|quimica
+R|E|Nombre de varios faraones; el segundo fue llamado «el Grande».|ramses
+S|E|Isla más grande del Mediterráneo.|sicilia
+T|E|Faraón cuya tumba se descubrió casi intacta en 1922.|tutankamon
+U|E|Organismo de la ONU que declara el Patrimonio de la Humanidad.|unesco
+V|E|Ciudad de las Fallas.|valencia
+W|E|Primer nombre de Mozart.|wolfgang
+X|C|Espada legendaria del rey Arturo.|excalibur
+Y|E|Moneda de Japón.|yen
+Z|E|Apellido de Emiliano, revolucionario mexicano.|zapata
+## 2026-12-18
+A|E|Sabio griego que gritó «¡Eureka!».|arquimedes
+B|E|Dinastía de la familia real española.|borbon;borbones
+C|E|Antigua capital del Imperio inca.|cuzco;cusco
+D|E|Filósofo francés del «Pienso, luego existo».|descartes
+E|E|País africano cuya capital es Adís Abeba.|etiopia
+F|E|Escala de temperatura que se usa en Estados Unidos.|fahrenheit
+G|E|Poeta barroco cordobés, maestro del culteranismo.|gongora
+H|E|Médico griego considerado el padre de la medicina.|hipocrates
+I|E|Casa de hielo de los inuit.|iglu
+J|E|Animal con el cuello más largo.|jirafa
+K|E|Antigua capital imperial de Japón.|kioto;kyoto
+L|E|Batalla naval de 1571 en la que Cervantes perdió la movilidad de una mano.|lepanto
+M|E|Gorgona cuya mirada convertía en piedra.|medusa
+N|E|Líneas gigantes trazadas en el desierto de Perú.|nazca;nasca
+Ñ|C|Región del noroeste de Francia que da nombre a la mayor isla británica.|bretaña
+O|E|Monumento de piedra alto y puntiagudo, típico de Egipto.|obelisco
+P|E|Caballo alado de la mitología griega.|pegaso
+Q|E|Unidad que mide la pureza del oro.|quilate;quilates
+R|E|Piedra que permitió descifrar los jeroglíficos.|rosetta;roseta
+S|E|Guerrero del Japón feudal.|samurai
+T|E|Región del Himalaya de la que es líder espiritual el Dalái Lama.|tibet
+U|E|Todo lo que existe, con sus galaxias y estrellas.|universo
+V|E|País sudamericano de las cataratas del Ángel.|venezuela
+W|C|Apellido del cantante británico de «Space Oddity».|bowie
+X|C|Galo de cómic que bebe una poción mágica.|asterix
+Y|C|Ciudad portuaria más importante de Ecuador.|guayaquil
+Z|E|Dirigible alemán de principios del siglo XX.|zeppelin;zepelin
+## 2026-12-19
+A|E|Diosa griega del amor.|afrodita
+B|E|Teoría del origen del universo a partir de una gran explosión.|big bang
+C|E|Reptil que cambia de color.|camaleon
+D|E|Santuario griego del oráculo de Apolo.|delfos
+E|E|Fenómeno en el que la Luna tapa el Sol.|eclipse
+F|E|Archipiélago asiático que fue colonia española hasta 1898.|filipinas
+G|E|Estrecho que separa Europa de África.|gibraltar
+H|E|Dios griego del inframundo.|hades
+I|E|Nombre de la Reina Católica.|isabel
+J|E|Ciudad gaditana famosa por su vino y sus caballos.|jerez
+K|E|Mil metros.|kilometro
+L|E|Roca fundida que expulsa un volcán.|lava
+M|E|Primer presidente negro de Sudáfrica.|mandela
+N|E|Joven mitológico que se enamoró de su propio reflejo.|narciso
+Ñ|C|Antílope africano de las grandes migraciones del Serengueti.|ñu
+O|E|Lugar con agua y vegetación en medio del desierto.|oasis
+P|E|Matemático griego del famoso teorema de los triángulos rectángulos.|pitagoras
+Q|E|Serpiente emplumada de la mitología azteca.|quetzalcoatl
+R|E|Nombre nativo de la Isla de Pascua.|rapa nui
+S|E|Ciudad con la universidad más antigua de España en funcionamiento.|salamanca
+T|E|Ola gigante provocada por un terremoto submarino.|tsunami
+U|E|Ciudad renacentista de Jaén, Patrimonio de la Humanidad junto a Baeza.|ubeda
+V|E|Nuestra galaxia.|via lactea
+W|E|Batalla de 1815 en la que cayó Napoleón.|waterloo
+X|C|Ciudad inglesa de una famosa universidad.|oxford
+Y|E|Abominable hombre de las nieves.|yeti
+Z|C|Ciudad de Galilea donde se crió Jesús.|nazaret
+## 2026-12-20
+A|E|Continente helado del polo sur.|antartida
+B|E|Antiguo nombre de Estambul.|bizancio
+C|E|Apodo de Rodrigo Díaz de Vivar: el...|cid
+D|E|Parque nacional andaluz en la desembocadura del Guadalquivir.|doñana
+E|E|Ciudad griega famosa por sus guerreros.|esparta
+F|E|Resto de un ser vivo convertido en piedra.|fosil
+G|E|Río que pasa por Sevilla.|guadalquivir
+H|E|Director británico de «Psicosis».|hitchcock
+I|E|Parte coloreada del ojo.|iris
+J|E|Signo de la escritura del antiguo Egipto.|jeroglifico;jeroglificos
+K|E|Cantar sobre una música grabada leyendo la letra en una pantalla.|karaoke
+L|E|Región del norte de Escandinavia donde vive Papá Noel según la tradición finlandesa.|laponia
+M|E|Dramaturgo francés de «El avaro».|moliere
+N|E|Comunidad foral de los Sanfermines.|navarra
+Ñ|C|Ave corredora sudamericana parecida al avestruz.|ñandu
+O|E|Capa de la atmósfera que nos protege de los rayos ultravioleta.|ozono
+P|E|Dios griego del mar.|poseidon
+Q|E|Caballero de la triste figura.|quijote;don quijote
+R|E|Náufrago de la novela de Daniel Defoe.|robinson;robinson crusoe
+S|E|Capital de Corea del Sur.|seul
+T|E|Apellido del inventor serbio pionero de la corriente alterna.|tesla
+U|E|Capital de Mongolia.|ulan bator;ulaanbaatar
+V|E|Pintor holandés de «La joven de la perla».|vermeer
+W|C|Pequeño país del golfo Pérsico.|kuwait
+X|C|Punto mínimo de una imagen digital.|pixel;pixeles
+Y|E|Bloque de hierro sobre el que golpea el herrero.|yunque
+Z|E|País africano de las cataratas Victoria, junto a Zambia.|zimbabue;zimbabwe
+## 2026-12-21
+A|E|Héroe griego cuyo único punto débil era el talón.|aquiles
+B|E|Grupo de Liverpool que cantó «Yesterday».|beatles;the beatles
+C|E|País cuya capital es Santiago.|chile
+D|E|Explosivo inventado por Alfred Nobel.|dinamita
+E|E|Capital de Suecia.|estocolmo
+F|E|Monte sagrado de Japón.|fuji
+G|E|Luchador del circo romano.|gladiador
+H|E|Carroñero africano famoso por su risa.|hiena
+I|E|Triángulo con dos lados iguales.|isosceles
+J|E|Apellido del médico inglés que creó la primera vacuna.|jenner
+K|E|Filósofo alemán de la «Crítica de la razón pura».|kant
+L|E|Nombre de varios reyes de Francia; el XIV fue el Rey Sol.|luis
+M|E|Principado de la Costa Azul.|monaco
+N|E|Poeta chileno de «Veinte poemas de amor y una canción desesperada».|neruda
+Ñ|C|Isla italiana situada al sur de Córcega.|cerdeña
+O|E|Moro celoso de la tragedia de Shakespeare.|otelo
+P|E|País de un famoso canal entre dos océanos.|panama
+Q|E|Puesto callejero donde se venden periódicos.|quiosco;kiosco
+R|E|Ciudad malagueña famosa por su tajo y su Puente Nuevo.|ronda
+S|E|Círculo de piedras prehistórico del sur de Inglaterra.|stonehenge
+T|E|Ingrediente principal del gazpacho.|tomate
+U|E|Animal mitológico con un cuerno en la frente.|unicornio
+V|E|Río más largo de Europa.|volga
+W|E|Enciclopedia libre de internet.|wikipedia
+X|C|Parte del cuerpo que protegen las costillas.|torax
+Y|C|Salsa de huevo y aceite.|mayonesa
+Z|C|Sopa fría andaluza.|gazpacho
+## 2026-12-22
+A|E|Capital de Argelia.|argel
+B|E|Ciudad donde nació Jesús según los Evangelios.|belen
+C|E|Astro con cola, como el Halley.|cometa
+D|E|Fruto de la palmera.|datil
+E|E|Línea imaginaria que divide la Tierra en dos hemisferios.|ecuador
+F|E|Canción tradicional portuguesa.|fado
+G|E|Nombre popular del primer premio de la Lotería de Navidad.|gordo;el gordo
+H|E|Detective que vive en el 221B de Baker Street.|holmes;sherlock holmes
+I|E|Diosa egipcia de la magia, esposa de Osiris.|isis
+J|E|Provincia andaluza, la mayor productora de aceite de oliva.|jaen
+K|E|Volcán indonesio de la gran erupción de 1883.|krakatoa
+L|E|Ciudad castellana cuya catedral es llamada «Pulchra Leonina».|leon
+M|E|Gran isla africana de los lémures.|madagascar
+N|E|Noche del 24 de diciembre.|nochebuena
+Ñ|C|Frutos que se asan en otoño e invierno.|castañas;castaña
+O|E|Objeto volador no identificado.|ovni
+P|E|Lugar donde vive Papá Noel según la tradición.|polo norte
+Q|E|Dibujante argentino creador de Mafalda.|quino
+R|E|Melchor, Gaspar y Baltasar.|reyes magos;reyes
+S|E|Río de París.|sena
+T|E|Dulce navideño de almendra y miel.|turron
+U|E|Fruta que se come doce veces en Nochevieja.|uvas;uva
+V|E|Canción navideña.|villancico;villancicos
+W|E|Nombre de pila de Disney.|walt
+X|C|Presidente de Estados Unidos que dimitió por el escándalo Watergate.|nixon
+Y|C|Edificio del gobierno municipal.|ayuntamiento
+Z|C|Dulce navideño típico de Toledo.|mazapan
+## 2026-12-23
+A|E|Gran galaxia espiral vecina de la Vía Láctea.|andromeda
+B|E|Fundador del budismo.|buda
+C|E|Central nuclear ucraniana del accidente de 1986.|chernobil;chernobyl
+D|E|Constructor del laberinto de Creta y padre de Ícaro.|dedalo
+E|E|Dios griego de los vientos.|eolo
+F|E|Rey del antiguo Egipto.|faraon
+G|E|Cáliz de la Última Cena que buscaban los caballeros.|grial;santo grial
+H|E|Gas que hace flotar los globos.|helio
+I|E|Poema de Homero sobre la guerra de Troya.|iliada
+J|E|Piedra verde muy apreciada en China.|jade
+K|E|Apellido del autor de «El libro de la selva».|kipling
+L|E|Construcción de caminos enredados donde vivía el Minotauro.|laberinto
+M|E|Monstruo mitad hombre y mitad toro.|minotauro
+N|E|País de los maoríes.|nueva zelanda
+Ñ|C|Pájaro famoso por su canto nocturno.|ruiseñor
+O|E|Árbol del que se obtiene la aceituna.|olivo
+P|E|Primera mujer de la mitología griega, abrió una caja llena de males.|pandora
+Q|E|Partícula elemental que forma los protones y los neutrones.|quark
+R|E|Fundador legendario de Roma junto a su hermano Remo.|romulo
+S|E|Condenado a subir eternamente una piedra por una montaña.|sisifo
+T|E|Signo del zodiaco del toro.|tauro
+U|E|Radiación solar de la que nos protege la crema.|ultravioleta
+V|E|Dios romano del fuego y de la forja.|vulcano
+W|C|Barrio de Los Ángeles símbolo del cine.|hollywood
+X|C|Hueso de la mandíbula superior.|maxilar
+Y|E|Hembra del caballo.|yegua
+Z|C|Órgano del olfato.|nariz
+## 2026-12-24
+A|E|Árbol que se decora en Navidad.|abeto
+B|E|Rey Mago que, según la tradición, regala mirra.|baltasar
+C|E|Archipiélago español del Teide.|canarias;islas canarias
+D|E|Último mes del año.|diciembre
+E|E|Lo que guió a los Reyes Magos hasta Belén.|estrella
+F|E|Nombre del rey de España desde 2014.|felipe
+G|E|Rey Mago que, según la tradición, regala incienso.|gaspar
+H|E|Rey de Judea que ordenó la matanza de los inocentes.|herodes
+I|E|Resina aromática que se quema en las iglesias.|incienso
+J|E|Esposo de María, carpintero de Nazaret.|jose
+K|E|Falda escocesa.|kilt
+L|E|Protagonista de la novela picaresca de Tormes.|lazarillo
+M|E|Rey Mago que, según la tradición, regala oro.|melchor
+N|E|Lo que cubre los paisajes de las postales navideñas.|nieve
+Ñ|C|Grupo de ovejas.|rebaño
+O|E|Personaje vasco que trae regalos en Navidad.|olentzero
+P|E|Lugar donde fue acostado el niño Jesús.|pesebre
+Q|E|Pieza longitudinal de la base de un barco.|quilla
+R|E|Animal que tira del trineo de Papá Noel.|reno;renos
+S|E|Bebida asturiana de manzana.|sidra
+T|E|Vehículo para deslizarse sobre la nieve.|trineo
+U|E|Pájaro blanco y negro con fama de robar objetos brillantes.|urraca
+V|E|Lo que se enciende cada domingo en la corona de Adviento.|vela;velas
+W|C|Fiesta del 31 de octubre.|halloween
+X|C|Coche con conductor que te lleva a cambio de dinero.|taxi
+Y|C|Título de Melchor, Gaspar y Baltasar.|rey;reyes
+Z|E|Instrumento navideño de fricción hecho con una piel tensada.|zambomba
+## 2026-12-25
+A|E|Tiempo de preparación para la Navidad.|adviento
+B|E|Ciudad francesa famosa por sus vinos.|burdeos
+C|E|Producto que se elabora con cacao.|chocolate
+D|E|Capital de Siria.|damasco
+E|E|Ayudante de Papá Noel.|elfo;elfos
+F|E|Nombre del primer papa argentino.|francisco
+G|E|Personaje verde que odia la Navidad.|grinch
+H|E|Capital de Finlandia.|helsinki
+I|E|Península formada por España y Portugal.|iberica;peninsula iberica
+J|E|Raíz con la que se hacen galletas navideñas en forma de muñeco.|jengibre
+K|E|Capital de Afganistán.|kabul
+L|E|Santuario francés de peregrinación mariana a los pies de los Pirineos.|lourdes
+M|E|Planta bajo la que, según la tradición, se besan las parejas.|muerdago
+N|E|Fruto seco que rompe un cascanueces.|nuez;nueces
+Ñ|C|Figura que se coloca en el pesebre el día 25.|niño;niño jesus
+O|E|Músico mitológico que bajó al inframundo a buscar a Eurídice.|orfeo
+P|E|Bizcocho navideño italiano con frutas confitadas.|panettone;paneton
+Q|E|Apellido real de Don Quijote: Alonso...|quijano
+R|E|Reno de la nariz roja.|rodolfo;rudolph
+S|E|Fiestas romanas de diciembre en honor a Saturno.|saturnales
+T|E|Tronco navideño catalán que «caga» regalos.|tio;tio de nadal
+U|E|Fondo de la ONU para la infancia.|unicef
+V|E|Capital del País Vasco.|vitoria;vitoria gasteiz
+W|E|Personaje de jersey de rayas rojas que hay que encontrar en los libros.|wally
+X|C|Ciudad egipcia del templo de Karnak.|luxor
+Y|E|País situado al sur de Arabia Saudí.|yemen
+Z|C|Adorno que cierra los paquetes de regalo.|lazo
+## 2026-12-26
+A|E|Pueblo que fundó Tenochtitlan.|aztecas;azteca;mexicas
+B|E|Ciudad de los jardines colgantes.|babilonia
+C|E|Mar de las Antillas.|caribe
+D|E|Montaña de arena formada por el viento.|duna
+E|E|Ingeniero de la famosa torre de París.|eiffel
+F|E|Obra de Lope de Vega sobre un pueblo que se rebela contra su comendador.|fuenteovejuna
+G|E|Cuadro de Picasso sobre un bombardeo de 1937.|guernica;gernika
+H|E|Nombre romano de la península ibérica.|hispania
+I|E|Capital de Pakistán.|islamabad
+J|E|Río en el que fue bautizado Jesús.|jordan
+K|E|Concepto hindú según el cual cada acción tiene su consecuencia.|karma
+L|E|Nombre del «Fénix de los ingenios», de apellido Vega.|lope
+M|E|Ciudad portuaria del sur de Francia.|marsella
+N|E|País del Everest, junto a China.|nepal
+Ñ|C|Roca de Gibraltar.|peñon
+O|E|Lugar de Grecia donde nacieron los Juegos Olímpicos.|olimpia
+P|E|Región del sur de Argentina y Chile.|patagonia
+Q|E|Adivinación del futuro leyendo las líneas de la mano.|quiromancia
+R|E|Pintor flamenco de «Las tres Gracias».|rubens
+S|E|Ciudad del acueducto romano.|segovia
+T|E|Ciudad de las tres culturas, capital de Castilla-La Mancha.|toledo
+U|E|Gran roca roja sagrada del centro de Australia.|uluru
+V|E|Palacio de Luis XIV cerca de París.|versalles
+W|C|Bosque de Robin Hood.|sherwood
+X|C|Comunidad autónoma de Mérida y Cáceres.|extremadura
+Y|E|Península mexicana de Chichén Itzá.|yucatan
+Z|C|Cereal base de la paella.|arroz
+## 2026-12-27
+A|E|Titán condenado a sostener el cielo sobre sus hombros.|atlas
+B|E|Ciudad del museo Guggenheim.|bilbao
+C|E|Capital de Venezuela.|caracas
+D|E|Montañas del norte de Italia famosas por sus picos de roca clara.|dolomitas;dolomitas
+E|E|Capital de Escocia.|edimburgo
+F|E|Descubridor de la penicilina.|fleming
+G|E|Pintor aragonés de «La maja desnuda».|goya
+H|E|Tormenta tropical muy violenta.|huracan
+I|E|Reptil verde tropical con una cresta en el lomo.|iguana
+J|E|Reina hija de los Reyes Católicos, llamada «la Loca».|juana;juana la loca
+K|E|Capital de Nepal.|katmandu
+L|E|Antiguo nombre romano de la región de Portugal.|lusitania
+M|E|Mercader veneciano que viajó hasta China.|marco polo
+N|E|Nube de gas y polvo en el espacio.|nebulosa
+Ñ|C|Capital de La Rioja.|logroño
+O|E|Dios egipcio de los muertos.|osiris
+P|E|Héroe griego que cortó la cabeza de Medusa.|perseo
+Q|E|País anfitrión del Mundial de 2022.|qatar
+R|E|Pintor renacentista de «La escuela de Atenas».|rafael
+S|E|Antigua universidad de París.|sorbona
+T|E|Gran pintor veneciano del Renacimiento.|tiziano
+U|E|Ciudad argentina conocida como «el fin del mundo».|ushuaia
+V|E|Doncella guerrera de la mitología nórdica.|valquiria
+W|C|Niño criado por lobos en «El libro de la selva».|mowgli
+X|C|Estado mexicano famoso por su mole.|oaxaca
+Y|E|Río más largo de Asia.|yangtse;yangtze
+Z|C|Endulzante que se obtiene de la caña o la remolacha.|azucar
+## 2026-12-28
+A|E|Ciudad egipcia de una gran biblioteca y un faro legendario.|alejandria
+B|E|Planta de la que se alimenta el panda.|bambu
+C|E|Marsupial que se desplaza a saltos.|canguro
+D|E|Ave extinta de la isla Mauricio.|dodo
+E|E|Monasterio de Felipe II en la sierra de Madrid.|escorial;el escorial
+F|E|Afición a coleccionar sellos.|filatelia
+G|E|Signo del zodiaco de los gemelos.|geminis
+H|E|Mensajero de los dioses griegos.|hermes
+I|E|Santos que dan nombre al día de las bromas, el 28 de diciembre.|inocentes
+J|E|Profeta que pasó tres días en el vientre de un gran pez.|jonas
+K|E|Título de los emperadores alemanes.|kaiser
+L|E|Insecto de alas transparentes que vive cerca del agua.|libelula
+M|E|Código de puntos y rayas.|morse
+N|E|Submarino del capitán Nemo.|nautilus
+Ñ|C|Lo que es, en el fondo, una inocentada.|engaño
+O|E|Flor tropical muy apreciada.|orquidea;orquideas
+P|E|Soporte de escritura del antiguo Egipto.|papiro
+Q|E|Monstruo mitológico con cabeza de león y cola de serpiente.|quimera
+R|E|Capital de Islandia.|reikiavik;reykjavik
+S|E|Cantante colombiana de «Waka Waka».|shakira
+T|E|Héroe que mató al Minotauro.|teseo
+U|E|Planeta que gira prácticamente tumbado.|urano
+V|E|Ciudad castellana donde murió Colón.|valladolid
+W|C|Apellido literario del autor de «Las aventuras de Tom Sawyer».|twain;mark twain
+X|C|Planeta que orbita una estrella distinta del Sol.|exoplaneta
+Y|C|Artista de circo con nariz roja.|payaso
+Z|C|Plato italiano de masa con tomate y queso.|pizza
+## 2026-12-29
+A|E|General cartaginés que cruzó los Alpes con elefantes.|anibal
+B|E|Capital de Argentina.|buenos aires
+C|E|Ciudad donde se aprobó la Constitución de 1812, «la Pepa».|cadiz
+D|E|Filósofo griego que vivía en una tinaja.|diogenes
+E|E|El mayor animal terrestre.|elefante
+F|E|Nombre del Rey Católico de Aragón.|fernando
+G|E|Islas de Ecuador que inspiraron a Darwin.|galapagos
+H|E|Cometa que se ve desde la Tierra cada 75 o 76 años.|halley
+I|E|País de San Patricio.|irlanda
+J|E|Miembros de la orden fundada por san Ignacio de Loyola.|jesuitas;jesuita
+K|E|Astrónomo alemán de las leyes del movimiento de los planetas.|kepler
+L|E|Ciudad del Big Ben.|londres
+M|E|Ciudad marroquí de la plaza Jemaa el Fna.|marrakech;marrakesh
+N|E|Vidente francés del siglo XVI famoso por sus profecías.|nostradamus
+Ñ|C|Gran elevación natural del terreno.|montaña
+O|E|Pariente africano de la jirafa con las patas rayadas.|okapi
+P|E|Capital de China.|pekin
+Q|E|Ángel representado como un niño con alas.|querubin
+R|E|Río que cruzó Julio César diciendo «la suerte está echada».|rubicon
+S|E|Personaje bíblico cuya fuerza estaba en su pelo.|sanson
+T|E|Autor de «El señor de los anillos».|tolkien
+U|E|Tienda de comestibles de toda la vida.|ultramarinos
+V|E|País asiático cuya capital es Hanói.|vietnam
+W|C|Apellido del autor de «Los viajes de Gulliver».|swift
+X|E|Ciudad china de los guerreros de terracota.|xian
+Y|E|Bóvido peludo del Tíbet.|yak
+Z|C|Útil de escritura de grafito.|lapiz
+## 2026-12-30
+A|E|Comunidad autónoma de Covadonga.|asturias
+B|E|Capital de Suiza.|berna
+C|E|Apellido del actor y director que creó a Charlot.|chaplin
+D|E|Reptil prehistórico gigante.|dinosaurio
+E|E|Madera negra muy dura.|ebano
+F|E|Santuario mariano de Portugal.|fatima
+G|E|Viajero que llegó al país de Liliput.|gulliver
+H|E|Dinastía del emperador Carlos V.|habsburgo
+I|E|Objeto que atrae el hierro.|iman
+J|E|Artista medieval que recitaba y cantaba de pueblo en pueblo.|juglar
+K|E|Carne asada en un asador vertical.|kebab;kebap
+L|E|Isla canaria de César Manrique.|lanzarote
+M|E|Isla más grande de las Baleares.|mallorca
+N|E|Región francesa del desembarco aliado de 1944.|normandia
+Ñ|C|Herramienta de hoja curva que porta la muerte en sus representaciones.|guadaña
+O|E|Capital de Noruega.|oslo
+P|E|País de Machu Picchu.|peru
+Q|E|Semilla andina muy nutritiva.|quinoa;quinua
+R|E|Región vinícola española.|rioja;la rioja
+S|E|Ciudad estado del sudeste asiático.|singapur
+T|E|Región italiana de Florencia y Siena.|toscana
+U|E|País africano cuya capital es Kampala.|uganda
+V|E|Volcán que sepultó Pompeya.|vesubio
+W|C|Ciudad más poblada de Escocia.|glasgow
+X|C|Resultado feliz de algo.|exito
+Y|C|El día anterior a hoy.|ayer
+Z|C|Ave más grande del mundo, que no vuela.|avestruz
+## 2026-12-31
+A|E|País donde Sídney recibe el año con grandes fuegos artificiales.|australia
+B|E|Lo que se hace con las copas a medianoche.|brindis
+C|E|Las doce que se toman con uvas.|campanadas
+D|E|Número de uvas de Nochevieja.|doce
+E|E|Primer mes del año.|enero
+F|E|Los artificiales iluminan el cielo a medianoche.|fuegos;fuegos artificiales
+G|E|Calendario que usamos, promulgado por un papa en 1582.|gregoriano
+H|E|Predicción basada en los signos del zodiaco.|horoscopo
+I|E|Estación que empieza en diciembre en el hemisferio norte.|invierno
+J|E|Dios romano de dos caras que da nombre a enero.|jano
+K|E|País del Pacífico que es el primero en recibir el año nuevo.|kiribati
+L|E|Legumbre que en Italia se come en Nochevieja para atraer el dinero.|lentejas
+M|E|Las doce de la noche.|medianoche
+N|E|Noche del 31 de diciembre.|nochevieja
+Ñ|C|Celebración anual del día en que naciste.|cumpleaños
+O|E|Punto cardinal por donde sale el sol.|oriente;este
+P|E|Plaza madrileña del reloj de las campanadas.|puerta del sol
+Q|E|Sustancia contra la malaria extraída de la corteza de un árbol.|quinina
+R|E|Lo que se mira para no perderse las campanadas.|reloj
+S|E|Carrera popular que se corre el 31 de diciembre.|san silvestre
+T|E|Plaza de Nueva York donde cae la bola en Nochevieja.|times square
+U|E|El 31 de diciembre es el ... día del año.|ultimo
+V|E|Baile del concierto de Año Nuevo de Viena.|vals
+W|C|Espectáculo, en inglés.|show
+X|C|Que viene a continuación, como el año que empieza.|proximo
+Y|C|Narración tradicional con elementos fantásticos.|leyenda
+Z|C|Bebida de cebada fermentada.|cerveza

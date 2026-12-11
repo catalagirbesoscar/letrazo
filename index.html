@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letrazo juegos de palabras</title>
+<meta name="claude:search" content="Prototipo de web de juegos de palabras en español con dos modos: una vuelta al abecedario con una pista por letra contra el reloj (cultura general, deporte y fútbol) y adivinar la palabra oculta de cinco letras en seis intentos (general, deporte o apellidos de futbolistas). Incluye teclado en pantalla con Ñ, estadísticas y botón para compartir el resultado. Fondo naranja intenso, fichas blancas y letras redondeadas, con huecos reservados para anuncios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap">
+<style>
+/* VOICE occasion: a lively daily game people get hooked on
+   IDEA a tabletop word-game box: bold lid colour, white tiles, chunky rounded letters
+   PICTURE the live board itself (tile grid or ring of letters) at the top
+   COLOUR tangerine ground, ink plum, white tiles; teal right, amber close, red wrong
+   TYPE Baloo 2 for titles and tiles + Nunito for text
+   LAYOUT title and mode tabs on top, board centred under it; text sections below on white */
+:root{color-scheme:light dark;--bg:light-dark(#ff6b35,#1b1424);--ink:light-dark(#1f1430,#f7effc);--card:light-dark(#ffffff,#2b2238);--line:light-dark(#eadfe6,#43385a);--soft:light-dark(#fff1ea,#231b2e);--mut:light-dark(#6b5f78,#bfb2cf);--ok:#11a37f;--near:#f2b41b;--no:light-dark(#8a8299,#4b4160);--bad:#e0383e;--btn:light-dark(#1f1430,#ff7d4a);--btnInk:light-dark(#fff,#1b1424)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.top{padding:18px max(5vw,16px) 10px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;max-width:1240px;margin:auto}
+.logo{font-size:clamp(34px,6vw,48px);font-weight:800;color:var(--ink)}
+.logo span{display:inline-block;background:var(--card);border-radius:10px;padding:0 .18em;margin-right:2px;box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 25%,transparent)}
+.tabs,.chips{display:flex;flex-wrap:wrap;gap:8px}
+.tab,.chip{font:800 16px Nunito,sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.tab[aria-pressed=true],.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tab:focus-visible,.chip:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--card);outline-offset:2px}
+.stage{max-width:1240px;margin:auto;padding:4px max(5vw,16px) 28px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.board{background:var(--card);border-radius:24px;padding:clamp(16px,3vw,28px);box-shadow:0 8px 0 color-mix(in srgb,var(--ink) 22%,transparent)}
+.bhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;margin-bottom:16px}
+.bhead h2{font-size:clamp(26px,4vw,34px)}
+.sub{color:var(--mut);font-size:15px;margin:2px 0 0}
+.ad{border:2px dashed color-mix(in srgb,var(--ink) 40%,transparent);border-radius:16px;display:grid;place-items:center;text-align:center;color:var(--ink);font-size:14px;padding:16px;min-height:250px}
+.side{display:grid;gap:16px}
+.stats{background:var(--card);border-radius:20px;padding:18px}
+.stats h3{font-size:22px;margin-bottom:10px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center}
+.nums b{display:block;font:800 26px "Baloo 2",sans-serif}
+.nums small{font-size:13px;color:var(--mut)}
+/* palabra */
+.grid{display:grid;gap:7px;width:min(100%,340px);margin:0 auto}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.t{aspect-ratio:1;display:grid;place-items:center;border:2px solid var(--line);border-radius:10px;font:800 clamp(24px,7vw,32px) "Baloo 2",sans-serif;text-transform:uppercase;background:var(--card)}
+.t.f{border-color:var(--ink)}
+.t.ok,.k.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.t.near,.k.near{background:var(--near);border-color:var(--near);color:#1f1430}
+.t.no,.k.no{background:var(--no);border-color:var(--no);color:#fff}
+.t.rev{animation:flip .45s ease both}
+@keyframes flip{0%{transform:rotateX(90deg)}100%{transform:none}}
+.kb{display:grid;gap:6px;margin:18px auto 0;width:min(100%,520px)}
+.kr{display:flex;gap:5px;justify-content:center}
+.k{flex:1 1 0;max-width:46px;height:52px;border:0;border-radius:8px;background:var(--soft);color:var(--ink);font:800 17px Nunito,sans-serif;cursor:pointer;padding:0}
+.k.w{max-width:72px;flex:1.6 1 0;font-size:13px}
+.msg{min-height:28px;text-align:center;font-weight:800;margin:14px 0 0}
+.endbox{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.b{font:800 16px Nunito,sans-serif;border:0;border-radius:12px;padding:11px 18px;min-height:44px;cursor:pointer;background:var(--btn);color:var(--btnInk)}
+.b.alt{background:var(--soft);color:var(--ink)}
+/* abecedario */
+.ring{position:relative;width:min(100%,420px);aspect-ratio:1;margin:0 auto}
+.l{position:absolute;width:clamp(26px,8vw,38px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;font:800 clamp(14px,3.6vw,18px) "Baloo 2",sans-serif;background:var(--soft);border:2px solid var(--line)}
+.l.cur{background:var(--near);border-color:var(--near);color:#1f1430;transform:translate(-50%,-50%) scale(1.22)}
+.l.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.l.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+.mid{position:absolute;inset:22%;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--bg);color:var(--ink)}
+.mid b{font:800 clamp(38px,11vw,60px)/1 "Baloo 2",sans-serif;font-variant-numeric:tabular-nums}
+.mid small{font-size:14px;font-weight:800}
+.clue{background:var(--soft);border-radius:16px;padding:16px;margin-top:16px}
+.clue .tag{font-weight:800;color:var(--mut);font-size:15px}
+.clue p{font-size:18px;margin:4px 0 12px;font-weight:600}
+.ans{display:flex;flex-wrap:wrap;gap:8px}
+.ans input{flex:1 1 180px;font:600 16px Nunito,sans-serif;padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:44px}
+.back{text-align:center;font-weight:800;font-size:18px;margin:16px 0 0}
+.back small{display:block;font-size:14px;font-weight:600;color:var(--mut)}
+.sol{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:4px;font-size:15px}
+.sol b{color:var(--bad)}
+.toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);font-weight:800;padding:10px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+/* contenido */
+.info{background:var(--card);color:var(--ink)}
+.wrap{max-width:1240px;margin:auto;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.info h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}
+.info h3{font-size:24px;margin:0 0 6px}
+.info p,.info li{max-width:62ch}
+.ex{display:flex;gap:6px;margin:10px 0}
+.ex .t{width:44px;font-size:22px}
+details{border-top:2px solid var(--line);padding:12px 0}
+summary{font-weight:800;cursor:pointer;font-size:17px}
+.note{font-size:14px;color:var(--mut)}
+footer{background:var(--ink);color:var(--bg)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding-block:28px}
+footer b{font:800 26px "Baloo 2",sans-serif}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.ad{min-height:120px}}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.k{height:48px;font-size:15px}.top{padding-top:12px}}
+@media(prefers-reduced-motion:reduce){.t.rev{animation:none}.l{transition:none}}
+footer a{color:inherit}
+
+/* ---------- vida y movimiento ---------- */
+.bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bgfx i{position:absolute;bottom:-70px;width:var(--s);aspect-ratio:1;display:grid;place-items:center;font:800 calc(var(--s)*.55) "Baloo 2",sans-serif;font-style:normal;background:color-mix(in srgb,var(--card) 20%,transparent);color:color-mix(in srgb,var(--ink) 28%,transparent);border-radius:22%;animation:rise var(--d) linear infinite;animation-delay:var(--w)}
+@keyframes rise{to{transform:translateY(-120vh) rotate(var(--r))}}
+.logo{cursor:pointer;user-select:none}
+.logo span{animation:bob 2.6s ease-in-out infinite}
+.logo.wig{animation:wig .6s}
+@keyframes bob{50%{transform:translateY(-5px) rotate(-7deg)}}
+@keyframes wig{25%{transform:rotate(-6deg) scale(1.08)}50%{transform:rotate(5deg) scale(1.08)}75%{transform:rotate(-3deg)}}
+.tab,.chip,.snd{transition:transform .15s}
+.tab:hover,.chip:hover,.snd:hover{transform:translateY(-2px)}
+.tab:active,.chip:active{transform:scale(.95)}
+.snd{margin-left:auto;font-size:20px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:50%;width:44px;height:44px;cursor:pointer;padding:0}
+.b{box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 35%,transparent);transition:transform .12s,box-shadow .12s}
+.b:hover{transform:translateY(-2px);box-shadow:0 6px 0 color-mix(in srgb,var(--ink) 35%,transparent)}
+.b:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 35%,transparent)}
+#a-start{font-size:20px;padding:14px 34px;animation:breathe 1.6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.06)}}
+.k{transition:transform .08s}.k:active{transform:scale(.88)}
+.shake{animation:shake .42s}
+@keyframes shake{20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
+.l{transition:background .25s,border-color .25s,color .25s}
+.l.cur{animation:pulse 1s ease-in-out infinite;box-shadow:0 0 0 0 transparent}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.4);box-shadow:0 0 0 7px color-mix(in srgb,var(--near) 40%,transparent)}}
+.l.pop{animation:lpop .55s cubic-bezier(.3,1.8,.5,1)}
+@keyframes lpop{40%{transform:translate(-50%,-50%) scale(1.8) rotate(12deg)}}
+.l.shk{animation:lshk .45s}
+@keyframes lshk{20%{transform:translate(-80%,-50%)}40%{transform:translate(-20%,-50%)}60%{transform:translate(-70%,-50%)}80%{transform:translate(-35%,-50%)}}
+.ring.intro .l{animation:lin .55s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*30ms)}
+@keyframes lin{from{transform:translate(-50%,-50%) scale(0) rotate(-200deg);opacity:0}}
+.mid b.low{color:var(--bad);animation:beat 1s ease-in-out infinite}
+@keyframes beat{15%{transform:scale(1.18)}30%{transform:none}}
+.combo{display:inline-block;margin:4px auto 0;background:var(--bad);color:#fff;border-radius:999px;padding:1px 10px;font-weight:800;font-size:14px;animation:cpop .4s cubic-bezier(.3,1.8,.5,1)}
+@keyframes cpop{from{transform:scale(0)}}
+.float{position:fixed;z-index:70;pointer-events:none;font:800 30px "Baloo 2",sans-serif;color:#fff;-webkit-text-stroke:1.5px #1f1430;transform:translate(-50%,-50%);animation:up .95s ease-out forwards}
+@keyframes up{to{transform:translate(-50%,-160%) scale(1.5);opacity:0}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+.t.pop{animation:tpop .14s}
+@keyframes tpop{50%{transform:scale(1.14)}}
+.t.jump{animation:jump .55s ease both}
+@keyframes jump{35%{transform:translateY(-22px) rotate(-6deg)}70%{transform:translateY(4px)}}
+.score{display:block;text-align:center;font:800 clamp(64px,16vw,96px)/1 "Baloo 2",sans-serif;font-variant-numeric:tabular-nums;color:var(--ok)}
+.rank{text-align:center;font:800 26px/1.1 "Baloo 2",sans-serif;margin:6px 0 2px;animation:cpop .5s .2s cubic-bezier(.3,1.8,.5,1) both}
+.of{text-align:center;color:var(--mut);margin:0 0 6px;font-weight:700}
+.nums b.up{animation:cpop .5s cubic-bezier(.3,1.8,.5,1)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+details[open] p{animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bgfx{display:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bgfx" id="bgfx" aria-hidden="true"></div>
+<header class="top">
+  <div class="logo" id="logo" aria-label="Letrazo"><span>L</span>etrazo</div>
+  <button class="snd" id="snd" aria-label="Sonido activado" title="Sonido">🔊</button>
+  <nav class="tabs" aria-label="Modo de juego">
+    <button class="tab" id="m-abc" data-m="abc" aria-pressed="true">Vuelta al abecedario</button>
+    <button class="tab" id="m-palabra" data-m="palabra" aria-pressed="false">Palabra oculta</button>
+  </nav>
+</header>
+
+<main class="stage">
+  <section class="board" aria-live="polite">
+    <div class="bhead">
+      <div><h2 id="btitle">Vuelta al abecedario</h2><p class="sub" id="bsub"></p></div>
+      <div class="chips" role="group" aria-label="Categoría" id="chips"></div>
+    </div>
+    <div id="game"></div>
+  </section>
+  <aside class="side">
+    <div class="stats"><h3 id="sttl">Tus estadísticas</h3><div class="nums" id="nums"></div></div>
+    <div class="ad">Espacio reservado para un anuncio<br>(aquí irá el bloque de AdSense)</div>
+  </aside>
+</main>
+
+<section class="info">
+  <div class="wrap two">
+    <div>
+      <h2>Cómo se juega a la Vuelta al abecedario</h2>
+      <p>Tienes cuatro minutos para acertar una palabra por cada letra del abecedario, Ñ incluida. Cada pista te dice si la respuesta <b>empieza por</b> esa letra o la <b>contiene</b>.</p>
+      <p>Hay un rosco nuevo cada día y solo un intento. Si no la sabes, pulsa <b>Pasar</b> y volverás a ella al final de la vuelta. Los acentos y las mayúsculas no cuentan: escribe «atletismo» o «Atletismo», como prefieras.</p>
+    </div>
+    <div>
+      <h2>Cómo se juega a Palabra oculta</h2>
+      <p>Cada día hay una palabra secreta de cinco letras en cada categoría: <b>General</b> (cualquier palabra), <b>Deporte</b> y <b>Futbolistas</b> (el apellido de un jugador de las cinco grandes ligas europeas; al tercer fallo te damos su nacionalidad como pista). Solo valen palabras que existan en el diccionario de la RAE, incluidos plurales y formas verbales; en Futbolistas también valen los apellidos de la lista. Tienes seis intentos y, tras cada uno, las fichas cambian de color:</p>
+      <div class="ex" aria-hidden="true"><div class="t ok">G</div><div class="t near">O</div><div class="t no">L</div><div class="t no">E</div><div class="t no">S</div></div>
+      <ul>
+        <li><b>Verde:</b> la letra está en la palabra y en su sitio.</li>
+        <li><b>Amarillo:</b> la letra está, pero en otra posición.</li>
+        <li><b>Gris:</b> la letra no está en la palabra.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="ad" style="min-height:100px">Espacio reservado para un anuncio horizontal</div>
+  </div>
+  <div class="wrap two">
+    <div>
+      <h2>Preguntas frecuentes</h2>
+      <details><summary>¿Cada cuánto cambia la palabra?</summary><p>Todos los días a medianoche, hora de tu dispositivo. Hay un único reto al día en cada modo y categoría, el mismo para todos los jugadores, así que podéis comparar resultados.</p></details>
+      <details><summary>¿Se guarda mi progreso?</summary><p>Sí, tus partidas y estadísticas se guardan en este navegador. No hace falta registrarse.</p></details>
+      <details><summary>¿Puedo compartir mi resultado?</summary><p>Al terminar, pulsa «Copiar resultado» y pégalo en WhatsApp o en tus redes. Se comparten los colores, nunca la solución.</p></details>
+    </div>
+    <div>
+      <h2>Trucos para ganar</h2>
+      <h3>Empieza con vocales</h3>
+      <p>Palabras como «AUDIO» o «OREJA» descartan muchas vocales de golpe.</p>
+      <h3>Usa las letras frecuentes</h3>
+      <p>En español, la E, la A, la O, la S y la R aparecen en muchísimas palabras.</p>
+      <h3>En el abecedario, no te atasques</h3>
+      <p>Pasa rápido las que dudes: el reloj corre y en la segunda vuelta muchas salen solas.</p>
+      <p class="note">Prototipo: las listas de soluciones y pistas son de ejemplo y los recuadros de anuncio son marcadores de posición.</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><b>Letrazo</b><span><a href="sobre.html">Sobre Letrazo</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="aviso-legal.html">Aviso legal</a> · <a href="aviso-legal.html#contacto">Contacto</a></span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const CATS_W={general:'General',deporte:'Deporte',jugadores:'Futbolistas'};
+const CATS_A={general:'Cultura general',deporte:'Deporte',futbol:'Fútbol'};
+const cats=()=>mode==='palabra'?CATS_W:CATS_A;
+const cn=()=>cats()[cat];
+const WORDS={
+ general:['ABETO','ACERO','AGUJA','ALDEA','ALTAR','AMIGO','ANCHO','ANTES','ARBOL','ARENA','ARROZ','ASTRO','ATAJO','AVION','AYUDA','BAILE','BANCO','BARRO','BLUSA','BOLSA','BRAZO','BRISA','BURRO','CABRA','CALLE','CAMPO','CANTO','CARNE','CARTA','CEBRA','CERCA','CHICO','CIELO','CLAVO','COCHE','COLOR','CREMA','CUERO','DEDOS','DULCE','ENERO','ERIZO','FALDA','FIRMA','FLACO','FRUTA','FUEGO','GAFAS','GALLO','GENTE','GORRA','GOTAS','GRANO','GRUPO','GUAPO','HIELO','HOJAS','HUEVO','HUMOR','IGUAL','JABON','JAULA','JOVEN','JUEGO','LAPIZ','LECHE','LEJOS','LENTO','LIBRO','LIMON','LLAVE','LUCES','MADRE','MANGO','MANTA','MARCO','MELON','MENTE','METAL','MIEDO','MONTE','MOTOR','MUNDO','MUSEO','NARIZ','NEGRO','NIEVE','NIÑOS','NOCHE','NOVIO','NUBES','OLIVO','ORUGA','PADRE','PAPEL','PARED','PATIO','PECES','PERRO','PIANO','PLATO','PLAYA','PLAZA','POLLO','PUNTO','QUESO','RADIO','RATON','RELOJ','RISAS','RUEDA','SALSA','SELVA','SIGLO','SILLA','SUELO','SUEÑO','TARDE','TECHO','TIGRE','TORRE','TRAJE','TRIGO','VELAS','VERDE','VIAJE','VIEJO','ZORRO'],
+ deporte:['TENIS','PODIO','PISTA','SALTO','BOXEO','BALON','DARDO','CESTA','REMAR','RUGBY','PADEL','PESAS','ESQUI','VALLA','MARCA'],
+ jugadores:['SALAH','RODRI','PEDRI','YAMAL','OLISE','FODEN','NEVES','WIRTZ','GAKPO','OBLAK','GULER','MOUNT','BAENA','DALOT','BALDE','DAVID','XHAKA','KOBEL','SESKO','LOPEZ']
+};
+const PLAYERS={SALAH:['Mohamed Salah','Egipto'],RODRI:['Rodri Hernández','España'],PEDRI:['Pedri González','España'],YAMAL:['Lamine Yamal','España'],OLISE:['Michael Olise','Francia'],FODEN:['Phil Foden','Inglaterra'],NEVES:['João Neves','Portugal'],WIRTZ:['Florian Wirtz','Alemania'],GAKPO:['Cody Gakpo','Países Bajos'],OBLAK:['Jan Oblak','Eslovenia'],GULER:['Arda Güler','Turquía'],MOUNT:['Mason Mount','Inglaterra'],BAENA:['Álex Baena','España'],DALOT:['Diogo Dalot','Portugal'],BALDE:['Alejandro Balde','España'],DAVID:['Jonathan David','Canadá'],XHAKA:['Granit Xhaka','Suiza'],KOBEL:['Gregor Kobel','Suiza'],SESKO:['Benjamin Šeško','Eslovenia'],LOPEZ:['Fermín López','España']}
+// [letra, E=empieza / C=contiene, pista, respuestas válidas]
+const ROSCO={
+ general:[["A", "E", "Cordillera más larga del mundo, en Sudamérica.", ["andes", "los andes"]],["B", "E", "Compositor alemán que se quedó sordo y compuso la Novena Sinfonía.", ["beethoven"]],["C", "E", "Capital de Australia.", ["canberra"]],["D", "E", "Capital de Irlanda, ciudad natal de James Joyce.", ["dublin"]],["E", "E", "Matemático griego considerado el padre de la geometría.", ["euclides"]],["F", "E", "Ciudad italiana cuna del Renacimiento, donde se expone el David de Miguel Ángel.", ["florencia"]],["G", "E", "Nombre del científico italiano juzgado por la Inquisición por defender que la Tierra gira alrededor del Sol.", ["galileo"]],["H", "E", "Poeta griego al que se atribuyen la Ilíada y la Odisea.", ["homero"]],["I", "E", "País cuya capital es Teherán.", ["iran"]],["J", "E", "Ciudad santa para judíos, cristianos y musulmanes.", ["jerusalen"]],["K", "E", "Montaña más alta de África.", ["kilimanjaro"]],["L", "E", "Nombre del genio florentino que pintó «La Gioconda».", ["leonardo"]],["M", "E", "Apellido del pintor francés de la serie «Los nenúfares».", ["monet"]],["N", "E", "Gas noble que se usa en los letreros luminosos.", ["neon"]],["Ñ", "C", "Animal sudamericano pariente de la llama, de lana finísima.", ["vicuña"]],["O", "E", "Ciudad portuguesa a orillas del Duero, famosa por su vino.", ["oporto"]],["P", "E", "Filósofo griego autor de «La República» y del mito de la caverna.", ["platon"]],["Q", "E", "Capital de Ecuador.", ["quito"]],["R", "E", "Escultor francés autor de «El pensador».", ["rodin"]],["S", "E", "Filósofo griego condenado a beber cicuta.", ["socrates"]],["T", "E", "Transatlántico que se hundió en 1912 tras chocar con un iceberg.", ["titanic"]],["U", "E", "Apellido del escritor de la Generación del 98 autor de «Niebla».", ["unamuno"]],["V", "E", "Compositor italiano de «Las cuatro estaciones».", ["vivaldi"]],["W", "C", "Apellido del físico británico autor de «Breve historia del tiempo».", ["hawking"]],["X", "C", "País europeo que comparte nombre con su capital y limita con Bélgica, Francia y Alemania.", ["luxemburgo"]],["Y", "C", "País sudamericano cuya capital es Asunción.", ["paraguay"]],["Z", "C", "Ciudad boliviana que es sede del Gobierno.", ["la paz", "paz"]]],
+ deporte:[["A", "E", "Ciudad que organizó los Juegos Olímpicos de 2004.", ["atenas"]],["B", "E", "Deporte de raqueta y volante en el que Carolina Marín fue campeona olímpica.", ["badminton", "badmington"]],["C", "E", "Deporte de bate muy popular en India e Inglaterra.", ["criquet", "cricket"]],["D", "E", "Prueba de atletismo que reúne diez disciplinas en dos días.", ["decatlon"]],["E", "E", "Deporte olímpico a caballo con pruebas de doma y salto.", ["equitacion", "hipica"]],["F", "E", "Nombre del piloto asturiano bicampeón del mundo de Fórmula 1 en 2005 y 2006.", ["fernando", "fernando alonso"]],["G", "E", "Nombre que reciben los cuatro grandes torneos del tenis.", ["grand slam"]],["H", "E", "Deporte olímpico de levantamiento de pesas.", ["halterofilia"]],["I", "C", "Prueba de atletismo en la que se lanza una bola atada a un cable.", ["martillo", "lanzamiento de martillo"]],["J", "E", "Prueba de atletismo en la que se lanza una especie de lanza.", ["jabalina"]],["K", "E", "Pequeño vehículo de carreras en el que empiezan casi todos los pilotos de Fórmula 1.", ["kart", "karting"]],["L", "E", "Prueba de atletismo: salto de...", ["longitud"]],["M", "E", "Apellido del piloto de MotoGP de Cervera apodado «el Hormiguero».", ["marquez"]],["N", "E", "Tenista que ganó su primer Roland Garros en 2005, con 19 años.", ["nadal"]],["Ñ", "C", "Deporte que consiste en subir montañas.", ["montañismo"]],["O", "E", "Apellido del atleta estadounidense que ganó cuatro oros en los Juegos de Berlín 1936.", ["owens"]],["P", "E", "Deporte vasco que se juega en un frontón con mano, pala o cesta.", ["pelota", "pelota vasca"]],["Q", "C", "Apellido de Jacques, el primer ciclista que ganó cinco Tours de Francia.", ["anquetil"]],["R", "E", "Carrera por equipos en la que los atletas se pasan un testigo.", ["relevos", "relevo"]],["S", "E", "Deporte de nieve que se practica con una sola tabla.", ["snowboard", "snow"]],["T", "E", "Carrera ciclista francesa de tres semanas que termina en París.", ["tour", "tour de francia"]],["U", "E", "Nombre del atleta jamaicano Bolt.", ["usain"]],["V", "E", "Deporte de red en el que no se puede retener el balón.", ["voleibol", "voley", "balonvolea"]],["W", "E", "Torneo de tenis sobre hierba que se juega en Londres.", ["wimbledon"]],["X", "C", "Deporte de combate con guantes en un cuadrilátero.", ["boxeo"]],["Y", "C", "Embarcación estrecha que se impulsa con un remo de doble pala.", ["kayak"]],["Z", "C", "Juego de tablero con rey, reina y caballos, considerado un deporte.", ["ajedrez"]]],
+ futbol:[["A", "E", "Club bilbaíno que solo alinea jugadores vascos o formados en su cantera.", ["athletic", "athletic club", "athletic de bilbao"]],["B", "E", "Club de Lisboa conocido como «las águilas».", ["benfica"]],["C", "E", "Club escocés de Glasgow, el primer británico en ganar la Copa de Europa (1967).", ["celtic"]],["D", "E", "Apellido de Vicente, seleccionador de España campeón del mundo en 2010.", ["del bosque", "bosque"]],["E", "E", "Mito portugués del Benfica de los años 60 apodado «la Pantera Negra».", ["eusebio"]],["F", "E", "Apellido del portugués que pasó del Barça al Real Madrid y al que lanzaron una cabeza de cochinillo en el Camp Nou.", ["figo"]],["G", "E", "Apellido del entrenador catalán que ganó el sextete con el Barça en 2009.", ["guardiola"]],["H", "E", "Delantero noruego que batió el récord de goles en una temporada de Premier League en 2022-23.", ["haaland"]],["I", "E", "Club de Milán cuyos jugadores visten de negro y azul («nerazzurri»).", ["inter", "inter de milan"]],["J", "E", "Club italiano conocido como la «Vecchia Signora».", ["juventus", "juve"]],["K", "E", "Centrocampista alemán que se retiró en 2024 tras ganarlo todo con el Real Madrid.", ["kroos"]],["L", "E", "Apellido del delantero polaco, máximo goleador histórico de su selección.", ["lewandowski"]],["M", "E", "Apellido del entrenador portugués apodado «The Special One».", ["mourinho"]],["N", "E", "Ciudad italiana donde Maradona es venerado como un dios.", ["napoles", "napoli"]],["Ñ", "C", "Regate en el que el balón pasa entre las piernas del rival.", ["caño"]],["O", "E", "Apellido de Jan, portero esloveno del Atlético de Madrid.", ["oblak"]],["P", "E", "Apodo del brasileño que ganó tres Mundiales, conocido como «O Rei».", ["pele"]],["Q", "C", "Nombre del extremo bromista que es leyenda del Real Betis.", ["joaquin"]],["R", "E", "Apellido de Sergio, que empató en el minuto 93 de la final de Lisboa 2014.", ["ramos"]],["S", "E", "Apellido del «Cholo», entrenador argentino ídolo del Atlético de Madrid.", ["simeone"]],["T", "E", "Club del norte de Londres apodado «Spurs».", ["tottenham", "tottenham hotspur"]],["U", "E", "Selección que ganó el primer Mundial, en 1930.", ["uruguay"]],["V", "E", "Club castellonense conocido como el «Submarino Amarillo».", ["villarreal"]],["W", "E", "Estadio de Londres donde juega la selección inglesa.", ["wembley"]],["X", "E", "Nombre del centrocampista que llevaba el 6 en el Barça del sextete y después lo entrenó.", ["xavi"]],["Y", "E", "Apellido del portero soviético, el único guardameta con Balón de Oro (1963).", ["yashin", "yasin"]],["Z", "E", "Apellido del entrenador francés que ganó tres Champions seguidas con el Real Madrid.", ["zidane"]]]
+};
+// Cada categoría puede tener varios roscos: se juega uno distinto cada día.
+for(const k in ROSCO)if(typeof ROSCO[k][0][0]==='string')ROSCO[k]=[ROSCO[k]];
+const TIME=240;
+const SITE=''; // la rellena fuentes/preparar.py con la dirección de tu dominio
+const BACK='¡Vuelve mañana para encontrar nuevos roscos y palabras!';
+const untilTomorrow=()=>{const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1);const z=Math.max(0,Math.floor((t-n)/1e3));return [Math.floor(z/3600),Math.floor(z/60)%60,z%60].map(v=>String(v).padStart(2,'0')).join(':')};
+const backHtml=()=>'<p class="back">'+BACK+'<br><small>Nuevos retos en <span class="cd">'+untilTomorrow()+'</span></small></p>';
+const $=id=>document.getElementById(id);
+const game=$('game');
+let mode='abc',cat='general',W=null,R=null,timer=null;
+
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const norm=s=>s.toLowerCase().replace(/ñ/g,'\u0001').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\u0001/g,'ñ').replace(/[^a-zñ]/g,'');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const dayNum=()=>{const d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,0,1))/864e5)};
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),1800)};
+const copy=t=>{navigator.clipboard.writeText(t).then(()=>{toast('Resultado copiado. ¡Pégalo en WhatsApp!');rain(40)},()=>toast('No se pudo copiar'))};
+
+/* ---------- efectos: sonido, confeti, partículas ---------- */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let AC=null,SND=localStorage.getItem('lz-sound')!=='0';
+function beep(fs,type,dur,vol){if(!SND)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();let t=AC.currentTime;for(const f of fs){const o=AC.createOscillator(),g=AC.createGain();o.type=type||'triangle';o.frequency.value=f;g.gain.setValueAtTime(vol||.08,t);g.gain.exponentialRampToValueAtTime(.0001,t+(dur||.09)*2);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+(dur||.09)*2.2);t+=dur||.09}}catch(e){}}
+const sfx={ok:n=>beep([660,880,1320].map(f=>f*Math.pow(1.06,Math.min(n||0,8))),'triangle',.07,.08),bad:()=>beep([233,175],'sawtooth',.13,.045),key:()=>beep([540+Math.random()*80],'sine',.03,.035),pass:()=>beep([440,392],'sine',.06,.04),tick:()=>beep([1050],'square',.02,.025),win:()=>beep([523,659,784,1047,784,1047,1319],'triangle',.1,.09),start:()=>beep([392,523,659,784],'triangle',.08,.07)};
+const sndBtn=$('snd');const paintSnd=()=>{sndBtn.textContent=SND?'🔊':'🔇';sndBtn.setAttribute('aria-label',SND?'Sonido activado':'Sonido desactivado')};paintSnd();
+sndBtn.addEventListener('click',()=>{SND=!SND;localStorage.setItem('lz-sound',SND?'1':'0');paintSnd();sfx.key()});
+const cv=document.createElement('canvas');cv.id='fx';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);const cx=cv.getContext('2d');let parts=[],raf=0;
+const fit=()=>{const d=devicePixelRatio||1;cv.width=innerWidth*d;cv.height=innerHeight*d;cx.setTransform(d,0,0,d,0,0)};fit();addEventListener('resize',fit);
+const COLS=['#11a37f','#f2b41b','#ff6b35','#e0383e','#7c5cff','#ffffff','#2ec4f1'];
+function go(){if(!raf)raf=requestAnimationFrame(step)}
+function burst(x,y,n,sp,cols){if(RM)return;cols=cols||COLS;for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=sp*(.35+Math.random());parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-sp*.5,g:.28,s:5+Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.5,c:cols[i%cols.length],l:45+Math.random()*35})}go()}
+function rain(n){if(RM)return;for(let i=0;i<n;i++)parts.push({x:Math.random()*innerWidth,y:-20-Math.random()*innerHeight*.6,vx:(Math.random()-.5)*3,vy:2+Math.random()*3,g:.06,s:7+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:COLS[i%COLS.length],l:260});go()}
+function step(){cx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(p=>p.l-->0&&p.y<innerHeight+30);for(const p of parts){p.vy+=p.g;p.vx*=.985;p.x+=p.vx+Math.sin(p.r)*.6;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.globalAlpha=Math.min(1,p.l/25);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()}raf=parts.length?requestAnimationFrame(step):0}
+function floatTxt(el,t,c){if(RM||!el)return;const r=el.getBoundingClientRect(),e=document.createElement('div');e.className='float';e.textContent=t;e.style.left=r.left+r.width/2+'px';e.style.top=r.top+'px';if(c)e.style.color=c;document.body.appendChild(e);setTimeout(()=>e.remove(),1000)}
+function center(el){const r=el.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]}
+function shake(el){if(!el||RM)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');setTimeout(()=>el.classList.remove('shake'),450)}
+function countUp(el,to,ms){if(!el)return;if(RM||!to){el.textContent=to;return}const t0=performance.now();const f=now=>{const k=Math.min(1,(now-t0)/ms);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+// letras flotando en el fondo
+{const L='ABCDEFGHIJLMNÑOPRSTUVZ',bg=$('bgfx');let h='';for(let i=0;i<16;i++){const s=26+Math.random()*30,d=16+Math.random()*18;h+='<i style="left:'+(Math.random()*96)+'%;--s:'+s+'px;--d:'+d+'s;--w:-'+(Math.random()*d)+'s;--r:'+((Math.random()-.5)*540)+'deg">'+L[Math.floor(Math.random()*L.length)]+'</i>'}bg.innerHTML=h}
+$('logo').addEventListener('click',()=>{const l=$('logo');l.classList.remove('wig');void l.offsetWidth;l.classList.add('wig');const[x,y]=center(l);burst(x,y,26,9);sfx.ok(3)});
+setInterval(()=>document.querySelectorAll('.cd').forEach(e=>e.textContent=untilTomorrow()),1000);
+
+/* ---------- estadísticas ---------- */
+function statKey(){return 'lz-stats-'+mode+'-'+cat}
+function renderStats(anim){
+  const s=store.get(statKey())||{p:0,w:0,st:0,best:0};
+  $('sttl').textContent='Tus estadísticas · '+cn();
+  const pct=s.p?Math.round(s.w/s.p*100):0;
+  const cells=mode==='palabra'?[[s.p,'Jugadas'],[pct+'%','Ganadas'],[s.st,'Racha'],[s.best,'Mejor racha']]:[[s.p,'Jugadas'],[s.best,'Récord'],[s.p?Math.round(s.w/s.p):0,'Media'],[s.last??'–','Última']];
+  $('nums').innerHTML=cells.map(c=>'<div><b'+(anim?' class="up"':'')+'>'+c[0]+'</b><small>'+c[1]+'</small></div>').join('');
+  if(anim)$('nums').querySelectorAll('b').forEach(b=>{const m=/^(\d+)(%?)$/.exec(b.textContent);if(m){const suf=m[2];countUp(b,+m[1],900);if(suf)setTimeout(()=>b.textContent=m[1]+suf,950)}});
+}
+function addStat(win,score){
+  const s=store.get(statKey())||{p:0,w:0,st:0,best:0};
+  s.p++;
+  if(mode==='palabra'){if(win){s.w++;s.st++;s.best=Math.max(s.best,s.st)}else s.st=0}
+  else{s.w+=score;s.best=Math.max(s.best,score);s.last=score}
+  store.set(statKey(),s);renderStats(true);
+}
+
+/* ---------- palabra oculta ---------- */
+function scoreWord(g,sol){
+  const r=Array(5).fill('no'),left={};
+  for(let i=0;i<5;i++){if(g[i]===sol[i])r[i]='ok';else left[sol[i]]=(left[sol[i]]||0)+1}
+  for(let i=0;i<5;i++){if(r[i]!=='ok'&&left[g[i]]>0){r[i]='near';left[g[i]]--}}
+  return r;
+}
+let DICT=null;
+fetch('palabras.json').then(r=>r.json()).then(a=>{DICT=new Set(a)}).catch(()=>{DICT=false});
+function isValid(w){
+  if(DICT===false)return true;
+  if(!DICT)return false;
+  return DICT.has(w)||WORDS[cat].includes(w)||(cat==='jugadores'&&!!PLAYERS[w]);
+}
+function wKey(){return 'lz-w-'+cat+'-'+today()}
+function startWord(practice){
+  const list=WORDS[cat];
+  if(practice){W={sol:list[Math.floor(Math.random()*list.length)],g:[],cur:'',done:false,won:false,daily:false}}
+  else{const off={general:0,deporte:5,jugadores:11}[cat];const sv=store.get(wKey())||{};W={sol:list[((dayNum()*7+off)%list.length+list.length)%list.length],g:sv.g||[],cur:'',done:!!sv.done,won:!!sv.won,daily:true}}
+  $('bsub').textContent='Reto del día · '+cn();
+  renderWord(false);
+}
+function renderWord(reveal){
+  let h='<div class="grid">';
+  for(let r=0;r<6;r++){
+    h+='<div class="row">';
+    const g=W.g[r],sc=g?scoreWord(g,W.sol):null;
+    for(let i=0;i<5;i++){
+      if(g)h+='<div class="t '+sc[i]+(reveal&&r===W.g.length-1?' rev" style="animation-delay:'+i*90+'ms':'')+'">'+g[i]+'</div>';
+      else if(r===W.g.length&&!W.done&&W.cur[i])h+='<div class="t f'+(W.pop&&i===W.cur.length-1?' pop':'')+'">'+W.cur[i]+'</div>';
+      else h+='<div class="t"></div>';
+    }
+    h+='</div>';
+  }
+  h+='</div>';
+  const best={};const rank={no:1,near:2,ok:3};
+  W.g.forEach(g=>scoreWord(g,W.sol).forEach((s,i)=>{if(!best[g[i]]||rank[s]>rank[best[g[i]]])best[g[i]]=s}));
+  if(W.done){
+    const pi=PLAYERS[W.sol];
+    h+='<p class="msg">'+(W.won?'¡Bien hecho! La has sacado en '+W.g.length+(W.g.length===1?' intento.':' intentos.'):(pi?'El jugador era ':'La palabra era ')+W.sol+'.')+(pi?'<br>'+pi[0]+' ('+pi[1]+')':'')+'</p><div class="endbox">';
+    if(W.daily)h+='<button class="b" id="w-share">Copiar resultado</button>';
+    h+='</div>'+backHtml();
+  }else{
+    const rows=['QWERTYUIOP','ASDFGHJKLÑ','>ZXCVBNM<'];
+    h+='<p class="msg" id="wmsg">'+(PLAYERS[W.sol]&&W.g.length>=3?'Pista: jugador de '+PLAYERS[W.sol][1]:'')+'</p><div class="kb">'+rows.map(r=>'<div class="kr">'+[...r].map(k=>k==='>'?'<button class="k w" data-k="ENTER">Enviar</button>':k==='<'?'<button class="k w" data-k="DEL" aria-label="Borrar">Borrar</button>':'<button class="k '+(best[k]||'')+'" data-k="'+k+'">'+k+'</button>').join('')+'</div>').join('')+'</div>';
+  }
+  game.innerHTML=h;
+}
+function wKeyPress(k){
+  if(!W||W.done)return;
+  if(k==='ENTER'){
+    const row=()=>{shake(document.querySelectorAll('.grid .row')[W.g.length]);sfx.bad()};
+    if(W.cur.length<5){$('wmsg').textContent='Faltan letras';row();return}
+    if(!isValid(W.cur)){$('wmsg').textContent=DICT?'Esa palabra no está en el diccionario':'Cargando el diccionario, prueba en un segundo';row();return}
+    W.g.push(W.cur);
+    if(W.cur===W.sol){W.done=true;W.won=true}else if(W.g.length===6)W.done=true;
+    W.cur='';
+    if(W.daily){store.set(wKey(),{g:W.g,done:W.done,won:W.won});if(W.done)addStat(W.won)}
+    renderWord(true);wFx();
+  }else if(k==='DEL'){W.cur=W.cur.slice(0,-1);renderWord(false);sfx.key()}
+  else if(W.cur.length<5){W.cur+=k;W.pop=true;renderWord(false);W.pop=false;sfx.key()}
+}
+function wFx(){
+  const n=W.g.length,sc=scoreWord(W.g[n-1],W.sol);
+  sc.forEach((s,i)=>setTimeout(()=>beep([s==='ok'?784:s==='near'?587:330],'triangle',.05,.05),i*90+200));
+  setTimeout(()=>{
+    const tiles=document.querySelectorAll('.grid .row')[n-1]?.querySelectorAll('.t')||[];
+    if(W.won){tiles.forEach((t,i)=>{t.classList.remove('rev');t.style.animationDelay=i*80+'ms';t.classList.add('jump')});sfx.win();rain(160);const[x,y]=center(document.querySelector('.grid'));burst(x,y,50,12);floatTxt(document.querySelector('.grid'),['¡Genio!','¡Brutal!','¡Crack!','¡Muy bien!','¡Bien!','¡Por los pelos!'][n-1])}
+    else if(W.done){shake(document.querySelector('.board'));sfx.bad()}
+    else if(sc.filter(s=>s==='ok').length>=3)floatTxt(tiles[2],'¡Caliente! 🔥')
+  },5*90+420);
+}
+function shareWord(){
+  const em={ok:'🟩',near:'🟨',no:'⬜'};
+  copy('Letrazo · Palabra oculta ('+cn()+') '+today()+' '+(W.won?W.g.length:'X')+'/6\n'+W.g.map(g=>scoreWord(g,W.sol).map(s=>em[s]).join('')).join('\n')+(SITE?'\n'+SITE:''));
+}
+
+/* ---------- vuelta al abecedario ---------- */
+function startAbc(){
+  stopTimer();
+  if(RD===null){game.innerHTML='<p class="msg">Cargando el rosco de hoy…</p>';return}
+  const set=ROSCO[cat],rosco=(RD[today()]&&RD[today()][cat])||set[((dayNum()%set.length)+set.length)%set.length];
+  const sig=rosco.map(x=>x[3][0]).join(',');
+  R={it:rosco.map(([l,t,c,a])=>({l,t,c,a:a.map(norm),d:a[0],st:'p'})),cur:0,time:TIME,run:false,done:false,started:false,sig};
+  const sv=store.get(aKey());
+  if(sv&&sv.st&&sv.st.length===R.it.length&&(!sv.sig||sv.sig===sig)){sv.st.forEach((v,i)=>R.it[i].st=v);R.cur=sv.cur||0;R.time=sv.time??TIME;R.done=!!sv.done;R.started=!!sv.started;if(R.time<=0)R.done=true}
+  $('bsub').textContent='Rosco del día · '+cn();
+  renderAbc();
+}
+// Roscos de cada día (roscos.json): {"AAAA-MM-DD":{"general":[...],"deporte":[...],"futbol":[...]}}
+let RD=null;
+fetch('roscos.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{RD=j||{};if(mode==='abc'&&(!R||!R.run))startAbc()});
+function aKey(){return 'lz-a-'+cat+'-'+today()}
+function saveAbc(){store.set(aKey(),{st:R.it.map(x=>x.st),cur:R.cur,time:R.time,done:R.done,started:R.started,sig:R.sig})}
+function ringHtml(){
+  const n=R.it.length;
+  return R.it.map((x,i)=>{const a=i/n*2*Math.PI-Math.PI/2;const cls=x.st==='ok'?'ok':x.st==='bad'?'bad':(R.run&&i===R.cur?'cur':'');const fl=R.flash&&R.flash.i===i?(R.flash.st==='ok'?' pop':' shk'):'';return '<div class="l '+cls+fl+'" style="--i:'+i+';left:'+(50+44*Math.cos(a))+'%;top:'+(50+44*Math.sin(a))+'%">'+x.l+'</div>'}).join('');
+}
+function renderAbc(){
+  const ok=R.it.filter(x=>x.st==='ok').length,bad=R.it.filter(x=>x.st==='bad').length;
+  let h='<div class="ring'+(R.intro?' intro':'')+'">'+ringHtml()+'<div class="mid"><b id="clock"'+(R.run&&R.time<=30?' class="low"':'')+'>'+R.time+'</b><small>segundos</small><small>'+ok+' aciertos · '+bad+' fallos</small>'+(R.run&&R.combo>=2?'<small class="combo">🔥 Racha x'+R.combo+'</small>':'')+'</div></div><div class="clue">';
+  if(R.done){
+    const miss=R.it.filter(x=>x.st!=='ok');
+    const rk=ok>=25?'¡Leyenda del abecedario! 🏆':ok>=20?'¡Eres un crack! 🔥':ok>=15?'¡Muy bien jugado! 💪':ok>=10?'¡Nada mal! 👏':'¡Mañana, la revancha! 💥';
+    h+='<b class="score" id="a-score">'+(R.just?0:ok)+'</b><p class="rank">'+rk+'</p><p class="of">Has terminado con '+ok+' aciertos de '+R.it.length+'.</p><div class="endbox"><button class="b" id="a-share">Copiar resultado</button></div>'+backHtml();
+    if(miss.length)h+='<ul class="sol">'+miss.map(x=>'<li><b>'+x.l+'</b> · '+x.c+' → '+x.d.toUpperCase()+'</li>').join('')+'</ul>';
+  }else if(!R.run){
+    h+=R.started?'<span class="tag">Partida a medias</span><p>Te quedan '+R.time+' segundos. Las letras que ya respondiste se mantienen.</p><button class="b" id="a-start">Continuar</button>':'<span class="tag">Rosco de hoy</span><p>Tienes '+TIME/60+' minutos para completar las '+R.it.length+' letras. Solo hay un intento al día y el reloj empieza al pulsar.</p><button class="b" id="a-start">Empezar</button>';
+  }else{
+    const x=R.it[R.cur];
+    h+='<span class="tag">'+(x.t==='E'?'Empieza por ':'Contiene la ')+x.l+'</span><p>'+x.c+'</p><form class="ans" id="a-form"><input id="a-in" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tu respuesta" aria-label="Tu respuesta"><button class="b" type="submit">Responder</button><button class="b alt" type="button" id="a-pass">Pasar</button><button class="b alt" type="button" id="a-stop">Plantarse</button></form>';
+  }
+  game.innerHTML=h+'</div>';
+  const inp=$('a-in');if(inp)inp.focus({preventScroll:true});
+  R.flash=null;R.intro=false;
+  if(R.just){R.just=false;const ok2=R.it.filter(x=>x.st==='ok').length;countUp($('a-score'),ok2,1400);setTimeout(()=>{rain(Math.min(220,ok2*8));if(ok2>=10)sfx.win();else sfx.pass()},300)}
+}
+function nextPending(from,skipSelf){
+  const n=R.it.length;
+  for(let k=skipSelf?1:0;k<=n;k++){const i=(from+k)%n;if(R.it[i].st==='p')return i}
+  return -1;
+}
+function advance(){const i=nextPending(R.cur,true);if(i<0)finishAbc();else{R.cur=i;saveAbc();renderAbc()}}
+function answerAbc(v){
+  const x=R.it[R.cur];const g=norm(v);if(!g)return;
+  const i=R.cur;
+  x.st=x.a.includes(g)?'ok':'bad';
+  R.combo=x.st==='ok'?(R.combo||0)+1:0;R.flash={i,st:x.st};
+  if(x.st==='ok'){sfx.ok(R.combo)}else{sfx.bad();toast('Era '+x.d.toUpperCase())}
+  advance();
+  const el=document.querySelectorAll('.ring .l')[i];
+  if(el&&x.st==='ok'){const[cx0,cy0]=center(el);burst(cx0,cy0,14+Math.min(R.combo,8)*4,5+Math.min(R.combo,8),['#11a37f','#f2b41b','#ffffff']);floatTxt(el,R.combo>=3?'+1 x'+R.combo:'+1')}
+  else if(x.st==='bad')shake(document.querySelector('.board'));
+}
+function stopTimer(){if(timer&&R&&!R.done){R.run=false;saveAbc()}clearInterval(timer);timer=null}
+function finishAbc(){
+  if(!R||R.done)return;
+  stopTimer();R.run=false;R.done=true;R.just=true;saveAbc();
+  addStat(true,R.it.filter(x=>x.st==='ok').length);
+  renderAbc();
+}
+function shareAbc(){
+  const em={ok:'🟢',bad:'🔴',p:'⚪'};
+  copy('Letrazo · Vuelta al abecedario ('+cn()+')\n'+R.it.filter(x=>x.st==='ok').length+'/'+R.it.length+' en '+(TIME-R.time)+' s\n'+R.it.map(x=>em[x.st]).join('')+(SITE?'\n'+SITE:''));
+}
+
+/* ---------- navegación y eventos ---------- */
+function load(){
+  stopTimer();
+  $('btitle').textContent=mode==='palabra'?'Palabra oculta':'Vuelta al abecedario';
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
+  if(!cats()[cat])cat=cat==='futbol'?'jugadores':cat==='jugadores'?'futbol':'general';
+  $('chips').innerHTML=Object.entries(cats()).map(([k,v])=>'<button class="chip" id="c-'+k+'" data-c="'+k+'" aria-pressed="'+(k===cat)+'">'+v+'</button>').join('');
+  renderStats();
+  if(mode==='palabra')startWord(false);else startAbc();
+}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{stopTimer();mode=b.dataset.m;load()}));
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){stopTimer();cat=b.dataset.c;load()}});
+game.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.k)wKeyPress(t.dataset.k);
+  else if(t.id==='w-share')shareWord();
+  else if(t.id==='a-start'){R.run=true;R.started=true;R.intro=true;R.combo=0;sfx.start();const i=nextPending(R.cur,false);if(i<0){finishAbc();return}R.cur=i;saveAbc();renderAbc();timer=setInterval(()=>{R.time--;const c=$('clock');if(c){c.textContent=R.time;c.classList.toggle('low',R.time<=30)}if(R.time<=10&&R.time>0)sfx.tick();if(R.time%5===0)saveAbc();if(R.time<=0)finishAbc()},1000)}
+  else if(t.id==='a-pass'){sfx.pass();advance()}
+  else if(t.id==='a-stop')finishAbc();
+  else if(t.id==='a-share')shareAbc();
+});
+game.addEventListener('submit',e=>{e.preventDefault();const i=$('a-in');if(i)answerAbc(i.value)});
+document.addEventListener('keydown',e=>{
+  if(mode!=='palabra'||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='INPUT')return;
+  if(e.key==='Enter'){e.preventDefault();wKeyPress('ENTER')}
+  else if(e.key==='Backspace')wKeyPress('DEL');
+  else if(/^[a-zñ]$/i.test(e.key))wKeyPress(e.key.toUpperCase());
+});
+addEventListener('pagehide',()=>{if(timer)saveAbc()});
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.info .wrap > div').forEach((d,i)=>{d.classList.add('reveal');d.style.transitionDelay=(i%2)*120+'ms';io.observe(d)})}
+load();
+}
+</script>
+</body>
+</html>

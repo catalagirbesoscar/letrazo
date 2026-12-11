@@ -1,0 +1,588 @@
+## 2026-12-11
+A|E|Apellido del boxeador que «flotaba como una mariposa y picaba como una abeja».|ali;muhammad ali
+B|E|Atleta jamaicano que tiene el récord mundial de 100 metros con 9,58 segundos.|bolt;usain bolt
+C|E|Apellido de Alberto, ciclista español que ganó el Tour, el Giro y la Vuelta.|contador
+D|E|Rally que durante años terminaba en la capital de Senegal.|dakar
+E|E|Jugada del rugby que vale cinco puntos.|ensayo
+F|E|Apellido del tenista suizo que ganó 20 títulos de Grand Slam.|federer
+G|E|Apellido de Pau, pívot español campeón de la NBA con los Lakers.|gasol
+H|E|Apellido de Lewis, piloto británico que igualó los siete títulos de Schumacher.|hamilton
+I|E|Apellido de Miguel, ciclista navarro que ganó cinco Tours seguidos.|indurain
+J|E|Apellido de Michael, leyenda de los Chicago Bulls.|jordan
+K|E|Arte marcial japonesa cuyo nombre significa «mano vacía».|karate
+L|E|Carrera francesa de resistencia de 24 horas.|le mans
+M|E|Carrera de 42,195 kilómetros.|maraton
+N|E|Deporte que se practica en una piscina.|natacion
+Ñ|C|Mano cerrada con la que se golpea en el boxeo.|puño
+O|E|Apellido de José María, golfista vasco que ganó dos Masters de Augusta.|olazabal
+P|E|Apellido del nadador estadounidense con 23 oros olímpicos.|phelps
+Q|C|Deporte de raqueta que se juega en una sala cerrada contra una pared.|squash
+R|E|Torneo de tenis sobre tierra batida que se juega en París.|roland garros
+S|E|Lucha tradicional japonesa entre luchadores muy corpulentos.|sumo
+T|E|Arte marcial coreana basada en las patadas.|taekwondo
+U|E|Nombre de pila de Bolt.|usain
+V|E|Deporte náutico de embarcaciones impulsadas por el viento.|vela
+W|E|Deporte de equipo que se juega en una piscina con porterías.|waterpolo
+X|C|Modalidad de ciclismo acrobático con bicicletas pequeñas.|bmx
+Y|C|Deporte de balón ovalado con melés.|rugby
+Z|C|Apellido de Carlos, tenista murciano que fue número 1 del mundo con 19 años.|alcaraz
+## 2026-12-12
+A|E|Ciudad que organizó los Juegos Olímpicos de 1996.|atlanta
+B|E|Apellido de Simone, gimnasta estadounidense considerada la mejor de la historia.|biles
+C|E|Apellido de Nadia, la primera gimnasta que logró un 10 olímpico.|comaneci
+D|E|Prueba de atletismo en la que se lanza un objeto plano y circular.|disco
+E|E|Prueba de esquí alpino en la que hay que pasar entre puertas.|eslalon
+F|E|Escudería italiana del caballito rampante.|ferrari
+G|E|Gran vuelta ciclista que se disputa en Italia.|giro;giro de italia
+H|E|Tres goles de un mismo jugador en un partido.|hat trick
+I|E|Puntuación máxima en judo.|ippon
+J|E|Situación del ajedrez en la que el rey está amenazado.|jaque
+K|E|Siglas inglesas del golpe que deja fuera de combate.|ko;knockout
+L|E|Nombre de James, estrella de la NBA.|lebron
+M|E|Apellido del piloto de MotoGP apodado «el Hormiguero».|marquez
+N|E|Siglas de la liga de baloncesto profesional de Estados Unidos.|nba
+Ñ|C|Selección campeona del mundo de baloncesto en 2006 y 2019.|españa
+O|E|Metal de la medalla del campeón olímpico.|oro
+P|E|Prueba de salto que se hace con un palo largo y flexible.|pertiga;salto con pertiga
+Q|C|Objeto con el que se golpea la pelota en el tenis.|raqueta
+R|E|Apellido de Valentino, «il Dottore» del motociclismo.|rossi
+S|E|Gran final de la liga de fútbol americano.|super bowl
+T|E|Desempate de un set de tenis.|tie break;tiebreak
+U|E|Siglas de la gran liga de artes marciales mixtas.|ufc
+V|E|Gran vuelta ciclista que se disputa en España.|vuelta;vuelta a españa
+W|E|Apellido del golfista Tiger.|woods
+X|C|Zona del circuito donde los coches cambian neumáticos.|boxes;box
+Y|E|Unidad de medida del campo de fútbol americano.|yarda;yardas
+Z|E|Apellido de Emil, atleta checo apodado «la locomotora humana».|zatopek
+## 2026-12-13
+A|E|Apellido de Andre, tenista estadounidense casado con Steffi Graf.|agassi
+B|E|Deporte que se juega con un bate y cuatro bases.|beisbol
+C|E|Deporte sobre hielo en el que se deslizan piedras de granito y se barre la pista.|curling
+D|E|Apellido de Novak, el tenista con más Grand Slams masculinos de la historia.|djokovic
+E|E|Deporte olímpico de combate con espada, florete o sable.|esgrima
+F|E|Apellido del saltador que revolucionó el salto de altura pasando de espaldas.|fosbury
+G|E|Zona de hierba muy corta que rodea el hoyo en el golf.|green
+H|E|Deporte que se juega con un stick y una bola o un disco.|hockey
+I|E|Triatlón de 3,8 km nadando, 180 km en bici y un maratón.|ironman
+J|E|Jinete profesional de las carreras de caballos.|jockey;yoquei
+K|E|Apellido de Eliud, el keniano que corrió un maratón en menos de dos horas en 2019.|kipchoge
+L|E|Jugador de voleibol especialista en defensa que viste de otro color.|libero
+M|E|Ciudad que organizó los Juegos Olímpicos de 1976.|montreal
+N|E|Apellido de Martina, tenista con nueve títulos de Wimbledon.|navratilova
+Ñ|C|Persona con la que juegas en el mismo equipo.|compañero
+O|E|Competición que se celebra cada cuatro años con deportistas de todo el mundo.|olimpiadas;olimpiada
+P|E|Apellido de Tadej, ciclista esloveno ganador de varios Tours.|pogacar
+Q|C|Deporte olímpico a caballo.|equitacion
+R|E|Deporte de embarcaciones impulsadas con palas.|remo
+S|E|Deporte de nieve que se practica con una sola tabla.|snowboard
+T|E|Apellido de Mike, campeón de los pesos pesados con solo 20 años.|tyson
+U|C|Deporte que consiste en cabalgar olas.|surf
+V|E|Obstáculo que se salta en algunas carreras de atletismo.|valla;vallas
+W|E|Apellido de las hermanas Venus y Serena.|williams
+X|C|Nombre de pila de Verstappen.|max
+Y|C|Nombre de pila de Senna.|ayrton
+Z|C|Apellido de Sergio, «Checo», piloto mexicano de Fórmula 1.|perez
+## 2026-12-14
+A|E|Club de golf de Georgia donde se juega el Masters.|augusta
+B|E|Deporte de raqueta que se juega con volante.|badminton
+C|E|Competición de tenis por países.|copa davis
+D|E|Prueba de atletismo que reúne diez disciplinas en dos días.|decatlon
+E|E|Deporte de nieve que se practica con dos tablas.|esqui
+F|E|Expresión inglesa que significa «juego limpio».|fair play
+G|E|Nombre de los cuatro grandes torneos de tenis.|grand slam
+H|E|Deporte olímpico de levantamiento de pesas.|halterofilia
+I|E|Circuito de Estados Unidos de la famosa carrera de las 500 millas.|indianapolis
+J|E|Prueba de atletismo en la que se lanza una especie de lanza.|jabalina
+K|E|Embarcación estrecha que se impulsa con un remo de doble pala.|kayak
+L|E|Apellido de Carl, atleta estadounidense con nueve oros olímpicos.|lewis
+M|E|Lo que se cuelga al cuello en el podio.|medalla
+N|E|Apellido del tenista con 14 Roland Garros.|nadal
+Ñ|C|Prenda que se usa para nadar.|bañador
+O|E|Apellido de Jesse, que ganó cuatro oros en Berlín 1936.|owens
+P|E|Deporte vasco que se juega en un frontón con mano, pala o cesta.|pelota;pelota vasca
+Q|C|Golpe con el que empieza cada punto en el tenis.|saque
+R|E|Carrera por equipos en la que se pasan un testigo.|relevos;relevo
+S|E|Nombre de pila de la menor de las hermanas Williams.|serena
+T|E|Colchoneta sobre la que se practica judo.|tatami
+U|C|Arte marcial japonesa cuyo nombre significa «camino de la suavidad».|judo;yudo
+V|E|Apellido de Sebastian, piloto alemán cuatro veces campeón de Fórmula 1.|vettel
+W|E|Torneo de tenis que se juega sobre hierba en Londres.|wimbledon
+X|C|Deporte de combate con guantes en un cuadrilátero.|boxeo
+Y|E|Nombre del pívot chino de 2,29 metros que triunfó en los Houston Rockets.|yao;yao ming
+Z|C|Juego de tablero considerado un deporte.|ajedrez
+## 2026-12-15
+A|E|Deporte que reúne carreras, saltos y lanzamientos.|atletismo
+B|E|Deporte de siete jugadores por equipo que se juega con las manos y porterías.|balonmano
+C|E|Deporte de bate muy popular en la India.|criquet;cricket
+D|E|Juego que consiste en lanzar pequeñas flechas a una diana.|dardos
+E|E|Deporte que consiste en subir paredes de roca.|escalada
+F|E|Categoría reina del automovilismo.|formula 1;formula uno
+G|E|Deporte de anillas, barra fija y potro.|gimnasia
+H|E|Deporte ecuestre de saltos y carreras.|hipica
+I|C|Deporte de raqueta con red.|tenis
+J|E|País del equipo de bobsleigh que inspiró «Elegidos para la gloria».|jamaica
+K|E|Pequeño vehículo de carreras con el que empiezan casi todos los pilotos.|kart;karting
+L|E|Deporte de combate en el que los rivales intentan derribarse.|lucha
+M|E|Prueba de atletismo en la que se lanza una bola atada a un cable.|martillo
+N|E|Apellido de Dirk, jugador alemán leyenda de los Dallas Mavericks.|nowitzki
+Ñ|C|Deporte que consiste en subir montañas.|montañismo
+O|E|Apellido de Paquito Fernández, primer español campeón olímpico de invierno.|ochoa;fernandez ochoa
+P|E|Deporte de raqueta con paredes muy popular en España.|padel
+Q|C|Apellido de Jacques, primer ciclista que ganó cinco Tours.|anquetil
+R|E|Ciudad que organizó los Juegos Olímpicos de 2016.|rio;rio de janeiro
+S|E|Carrera corta a la máxima velocidad.|sprint
+T|E|Prueba que combina natación, ciclismo y carrera a pie.|triatlon
+U|C|Prueba de atletismo: salto de...|longitud
+V|E|Deporte de red en el que no se puede retener el balón.|voleibol;voley;balonvolea
+W|E|Deporte acuático que se practica sobre una tabla con vela.|windsurf
+X|C|Modalidad de dobles con un hombre y una mujer.|mixto;dobles mixtos
+Y|C|Apellido de Kobe, leyenda de los Lakers.|bryant
+Z|E|Calzado deportivo.|zapatillas;zapatilla
+## 2026-12-16
+A|E|Deporte de inmersión en el que se aguanta la respiración.|apnea
+B|E|Deporte de invierno que combina esquí de fondo y tiro.|biatlon
+C|E|Deporte que se practica pedaleando.|ciclismo
+D|E|Número que llevan los atletas en el pecho o la espalda.|dorsal
+E|E|Deporte olímpico que se practica a caballo.|equitacion
+F|E|Instalación donde se juega a la pelota vasca.|fronton
+G|E|Apellido de Wayne, «The Great One» del hockey sobre hielo.|gretzky
+H|E|Ventaja que se da en el golf según el nivel del jugador.|handicap
+I|C|Deporte de bate y bases.|beisbol
+J|E|Nombre de Lorenzo, piloto mallorquín tres veces campeón de MotoGP.|jorge
+K|E|Deporte de combate que mezcla puñetazos y patadas.|kickboxing
+L|E|Equipo de la NBA de Los Ángeles.|lakers
+M|E|Deporte de motor sobre dos ruedas.|motociclismo
+N|E|Ciudad que organiza el maratón más multitudinario del mundo.|nueva york
+Ñ|C|Banda de tela que se lleva en la muñeca para el sudor.|muñequera
+O|E|Deporte en el que se recorre el monte con mapa y brújula.|orientacion
+P|E|Lugar al que suben los tres primeros clasificados.|podio
+Q|C|Deporte de nieve con dos tablas.|esqui
+R|E|Cuadrilátero de boxeo.|ring
+S|E|Deporte de raqueta en una sala cerrada.|squash
+T|E|Ping-pong: tenis de...|tenis de mesa
+U|C|Lucha japonesa de luchadores muy corpulentos.|sumo
+V|E|Pista para carreras de ciclismo.|velodromo
+W|E|Deporte de tabla arrastrado por una lancha.|wakeboard
+X|C|Deporte que consiste en caminar por la naturaleza.|excursionismo
+Y|C|Lugar del vóley que se juega sobre arena.|playa
+Z|E|Defensa en baloncesto en la que cada jugador cubre un espacio.|zona
+## 2026-12-17
+A|E|Apellido de Fernando, piloto asturiano campeón de Fórmula 1 en 2005 y 2006.|alonso
+B|E|Deporte de canasta.|baloncesto
+C|E|Embarcación que se impulsa con una pala de una sola hoja.|canoa
+D|E|Apellido del tenista serbio Novak.|djokovic
+E|E|Persona que prepara y dirige a los deportistas.|entrenador
+F|E|Último partido de un torneo.|final
+G|E|Deporte de palos y hoyos.|golf
+H|E|Deporte que se juega con stick.|hockey
+I|C|Instalación con agua donde se practica natación.|piscina
+J|E|Persona que practica judo.|judoka;judoca
+K|E|Serie de movimientos encadenados del kárate.|kata
+L|E|Apellido de Rod, único tenista con dos Grand Slams de calendario.|laver
+M|E|Campeonato del mundo.|mundial
+N|E|Apellido de Paavo, «el finlandés volador» del atletismo.|nurmi
+Ñ|C|Disparo muy potente.|cañonazo
+O|E|Llama que se enciende durante los Juegos.|olimpica
+P|E|Prueba en la que se lanza una bola de metal.|peso;lanzamiento de peso
+Q|E|Jugador que lanza en el fútbol americano.|quarterback
+R|E|La mejor marca de la historia en una prueba.|record
+S|E|Apellido de Ayrton, piloto brasileño tricampeón de Fórmula 1.|senna
+T|E|Carrera ciclista que termina en los Campos Elíseos.|tour;tour de francia
+U|C|Deporte que consiste en nadar bajo el agua.|buceo
+V|E|Nombre de Rossi.|valentino
+W|E|Deporte de piscina con porterías.|waterpolo
+X|C|Persona que practica boxeo.|boxeador
+Y|C|Embarcación de doble pala.|kayak
+Z|E|Paso largo al correr.|zancada
+## 2026-12-18
+A|E|Persona que dirige un partido.|arbitro
+B|E|Trineo de competición para dos o cuatro personas.|bobsleigh;bobsled
+C|E|Aro con red del baloncesto.|canasta
+D|E|Uso de sustancias prohibidas para mejorar el rendimiento.|dopaje;doping
+E|E|Cada jornada de una vuelta ciclista.|etapa
+F|E|Esquí de largas distancias por terreno llano: esquí de...|fondo
+G|E|Lugar donde se sientan los espectadores.|grada;gradas
+H|E|Superficie de Wimbledon.|hierba
+I|E|País donde nació el rugby.|inglaterra
+J|E|Persona que puntúa en gimnasia.|juez;jueces
+K|E|Nombre de Bryant.|kobe
+L|E|Competición en la que todos juegan contra todos.|liga
+M|E|Jugada que gana la partida de ajedrez.|mate;jaque mate
+N|E|País de los All Blacks.|nueva zelanda
+Ñ|C|Grupo de aficionados de un equipo.|peña
+O|E|Carrera de 3.000 metros con vallas y una ría.|obstaculos
+P|E|Deporte que se practica sobre hielo con cuchillas.|patinaje
+Q|C|Lugar donde se sientan los suplentes.|banquillo
+R|E|Carrera de coches por tramos cronometrados.|rally
+S|E|Apellido de Michael, piloto alemán con siete títulos de Fórmula 1.|schumacher
+T|E|Deporte que consiste en lanzar flechas a una diana.|tiro con arco
+U|E|Árbitro de béisbol, en inglés.|umpire
+V|E|Objeto que se golpea en el bádminton.|volante
+W|E|Torneo de tenis del All England Club.|wimbledon
+X|C|Jugador que ataca por la banda.|extremo
+Y|C|Eliminatorias finales de una liga.|playoff;playoffs
+Z|E|Deportista que usa la izquierda.|zurdo
+## 2026-12-19
+A|E|Ciudad de los primeros Juegos Olímpicos modernos, en 1896.|atenas
+B|E|Hoyo de golf hecho con un golpe menos del par.|birdie
+C|E|Modalidad muy rápida de pelota vasca.|cesta punta;cesta
+D|E|Palo de golf para los golpes más largos.|driver
+E|E|Recinto con gradas para competir.|estadio
+F|E|Arma más ligera de la esgrima.|florete
+G|E|Lo que llevan los boxeadores en las manos.|guantes;guante
+H|E|Meter la bola de golf de un solo golpe.|hoyo en uno
+I|E|Apellido de Yelena, la pertiguista rusa que superó por primera vez los cinco metros.|isinbayeva
+J|E|Miembro de un equipo.|jugador
+K|E|Traje de judo o kárate.|kimono;judogi
+L|E|Nombre de las pruebas de peso, disco, martillo y jabalina.|lanzamiento;lanzamientos
+M|E|Circuito italiano conocido como el Templo de la Velocidad.|monza
+N|E|Siglas de la liga de fútbol americano.|nfl
+Ñ|C|Nacionalidad de Nadal.|español
+O|E|Fuera de juego, en inglés.|offside
+P|E|Primer puesto en la parrilla de salida.|pole position;pole
+Q|C|Persona que practica esquí.|esquiador
+R|E|Dar la vuelta a un resultado adverso.|remontada
+S|E|Parte de un partido de tenis.|set
+T|E|Plataforma de los saltos de natación.|trampolin
+U|C|El deporte rey.|futbol
+V|E|Triunfo en una competición.|victoria
+W|E|Equipo de la NBA de Golden State.|warriors
+X|C|Partido o actuación sin carácter oficial.|exhibicion
+Y|E|Disciplina de posturas y respiración de origen indio.|yoga
+Z|C|Golpe al balón con la cabeza.|cabezazo
+## 2026-12-20
+A|E|Apellido del ciclista al que retiraron siete Tours por dopaje.|armstrong
+B|E|Apellido de Tom, quarterback con siete Super Bowls.|brady
+C|E|Ganador de una competición.|campeon
+D|E|Lo contrario de la victoria.|derrota
+E|E|Conjunto de jugadores.|equipo
+F|E|Corredor de largas distancias.|fondista
+G|E|Estilo de lucha en el que no se pueden agarrar las piernas.|grecorromana
+H|E|Batazo que permite recorrer todas las bases.|home run;jonron
+I|E|Estación de los Juegos de esquí y patinaje.|invierno
+J|E|Lanza del atletismo.|jabalina
+K|E|País de grandes fondistas como Kipchoge.|kenia;kenya
+L|E|Daño físico que aparta a un deportista.|lesion
+M|E|Panel donde se ve el resultado.|marcador
+N|E|Deportista de natación.|nadador
+Ñ|C|Rueda dentada de la bicicleta.|piñon;piñones
+O|E|Ronda de dieciséis equipos.|octavos;octavos de final
+P|E|Grupo principal de ciclistas en carrera.|peloton
+Q|E|Apuesta sobre los resultados del fútbol.|quiniela
+R|E|Gimnasia con cinta, aro y pelota.|ritmica
+S|E|Atleta que salta.|saltador
+T|E|Objeto que se pasan los relevistas.|testigo
+U|C|Habilidad para acertar en el blanco.|punteria
+V|E|Corredor de distancias cortas.|velocista
+W|E|Siglas de la asociación del tenis femenino.|wta
+X|C|Salida obligada de un jugador por una falta grave.|expulsion
+Y|C|Deportista histórico convertido en mito.|leyenda
+Z|C|Tablero donde el entrenador dibuja la táctica.|pizarra
+## 2026-12-21
+A|E|Apellido del tenista de El Palmar que ganó Wimbledon con 20 años.|alcaraz
+B|E|Apellido de Federico, «el Águila de Toledo», primer español que ganó el Tour (1959).|bahamontes
+C|E|Nombre de Marín, campeona olímpica de bádminton.|carolina
+D|E|Apellido de Luka, base esloveno de la NBA.|doncic
+E|E|País del fondista Haile Gebrselassie.|etiopia
+F|E|Apellido de Juan Manuel, piloto argentino con cinco títulos de F1 en los años 50.|fangio
+G|E|Apellido de Javier, triatleta gallego cinco veces campeón del mundo.|gomez;gomez noya
+H|E|Apellido de Martina, tenista suiza número 1 del mundo con 16 años.|hingis
+I|E|Ciclista conocido como «Miguelón».|indurain
+J|E|Circuito andaluz de MotoGP.|jerez
+K|E|Apellido del campeón de ajedrez que perdió contra la máquina Deep Blue.|kasparov
+L|E|Apellido de Jorge, tres veces campeón de MotoGP.|lorenzo
+M|E|Nombre de Belmonte, nadadora campeona olímpica en Río 2016.|mireia
+N|E|Apellido de Juan Carlos, leyenda del baloncesto español.|navarro
+Ñ|C|Disciplina de los que suben ochomiles.|montañismo
+O|E|Apellido de Naomi, tenista japonesa con cuatro Grand Slams.|osaka
+P|E|Apellido de Dani, piloto catalán de MotoGP.|pedrosa
+Q|C|Lo que usa un tenista para golpear.|raqueta
+R|E|Nombre de Fernández, alero balear del Real Madrid.|rudy
+S|E|Apellido de Carlos, piloto madrileño de rallies y del Dakar.|sainz
+T|E|Ciudad de los Juegos de 2020, celebrados en 2021.|tokio
+U|C|Apellido de Garbiñe, campeona de Roland Garros y Wimbledon.|muguruza
+V|E|Apellido de Alejandro, ciclista murciano apodado «el Bala».|valverde
+W|E|Apellido de Stan, tenista suizo ganador de tres Grand Slams.|wawrinka
+X|C|Nombre de Verstappen.|max
+Y|C|Nombre de Gretzky.|wayne
+Z|C|Apellido de Pepu, seleccionador campeón del mundo de baloncesto en 2006.|hernandez
+## 2026-12-22
+A|E|Aparato de la gimnasia rítmica.|aro
+B|E|Vehículo del ciclismo.|bicicleta;bici
+C|E|Apellido de Saúl, piragüista con varias medallas olímpicas.|craviotto
+D|E|Selección de baloncesto de Estados Unidos en Barcelona 92.|dream team
+E|E|Resultado igualado.|empate
+F|E|Nombre de Alonso.|fernando
+G|E|Apellido de los hermanos Pau y Marc.|gasol
+H|E|Recinto para carreras de caballos.|hipodromo
+I|E|Primer partido de una eliminatoria a dos partidos.|ida
+J|E|Persona que monta a caballo en competición.|jinete
+K|E|Persona que practica kárate.|karateka
+L|E|Lo que se rompe en muchas lesiones de rodilla, como el cruzado.|ligamento
+M|E|Camiseta del líder del Tour, de color amarillo.|maillot
+N|E|Nombre de Comaneci.|nadia
+Ñ|C|Tiempo extra que el árbitro suma al final de cada parte.|añadido
+O|E|Relativo a los Juegos.|olimpico
+P|E|Juegos para deportistas con discapacidad.|paralimpicos;paralimpico
+Q|C|Ropa oficial de un equipo.|equipacion
+R|E|Nombre de Beitia, campeona olímpica de salto de altura.|ruth
+S|E|Penúltima ronda de un torneo.|semifinal;semifinales
+T|E|Pausa que pide el entrenador.|tiempo muerto
+U|E|Nombre del jamaicano más rápido de la historia.|usain
+V|E|Lugar donde se cambian los jugadores.|vestuario
+W|E|Apellido de Tiger, ganador de 15 grandes del golf.|woods
+X|C|Deporte de Tyson.|boxeo
+Y|E|Barco de recreo.|yate
+Z|C|Jugador que lanza en el béisbol.|lanzador
+## 2026-12-23
+A|E|Escalada de altas montañas.|alpinismo
+B|E|Apellido de Ruth, saltadora de altura campeona olímpica en Río 2016.|beitia
+C|E|Aparato que mide el tiempo.|cronometro
+D|E|Jugador de ataque.|delantero
+E|E|Equipo de Fórmula 1.|escuderia
+F|E|Infracción.|falta
+G|E|Lo que se marca en fútbol o balonmano.|gol
+H|E|Apellido de Justine, tenista belga con siete Grand Slams.|henin
+I|E|Que no ha perdido ningún partido.|invicto
+J|E|Apellido de Michael, seis anillos con los Bulls.|jordan
+K|E|Apellido de los hermanos ucranianos campeones de los pesos pesados.|klitschko
+L|E|Nombre de James, el «Rey» de la NBA.|lebron
+M|E|Apellido de Eddy, ciclista belga apodado «el Caníbal».|merckx
+N|E|Deporte de Phelps.|natacion
+Ñ|C|Selección de la «ÑBA».|españa
+O|E|Metal de la primera medalla.|oro
+P|E|Nadador de Baltimore, el más laureado de la historia olímpica.|phelps
+Q|C|Deporte de raqueta y frontón cerrado.|squash
+R|E|Carrera de embarcaciones.|regata
+S|E|Apellido de Mark, nadador con siete oros en Múnich 72.|spitz
+T|E|Apellido de Ian, nadador australiano apodado «el Torpedo».|thorpe
+U|E|Siglas de la liga del octógono.|ufc
+V|E|Deporte de red con seis jugadores por equipo.|voleibol;voley
+W|E|Apellido de Bradley, primer británico que ganó el Tour.|wiggins
+X|C|Ciclismo acrobático con bicis pequeñas.|bmx
+Y|C|Deporte con stick sobre hielo.|hockey
+Z|C|Deporte de Kasparov.|ajedrez
+## 2026-12-24
+A|E|Nombre de Bikila, que ganó el maratón de Roma 1960 descalzo.|abebe
+B|E|Apellido del tenista sueco que ganó cinco Wimbledon seguidos.|borg
+C|E|Ciudad francesa que organizó los primeros Juegos de Invierno, en 1924.|chamonix
+D|E|Blanco al que se dispara en el tiro con arco.|diana
+E|E|Deporte de espada, florete y sable.|esgrima
+F|E|Apellido de Joe, primer boxeador que derrotó a Muhammad Ali como profesional.|frazier
+G|E|Apellido de Steffi, que ganó los cuatro Grand Slams y el oro olímpico en 1988.|graf
+H|E|Boxeador al que Tyson mordió una oreja en 1997.|holyfield
+I|E|Apellido de Goran, que ganó Wimbledon en 2001 gracias a una invitación.|ivanisevic
+J|E|Apellido de Ben, velocista descalificado por dopaje en Seúl 88.|johnson
+K|E|Nombre de Räikkönen, campeón de Fórmula 1 en 2007.|kimi
+L|E|Apellido de Niki, piloto austriaco que volvió a correr semanas después de quemarse en 1976.|lauda
+M|E|Apellido de John, tenista famoso por sus enfados con los jueces.|mcenroe
+N|E|Apellido de Jack, «el Oso Dorado», con 18 grandes de golf.|nicklaus
+Ñ|C|País de los Juegos de Barcelona 92.|españa
+O|E|Apellido de Shaquille, pívot de los Lakers.|oneal;o neal
+P|E|Apellido de Alain, piloto francés con cuatro títulos, gran rival de Senna.|prost
+Q|C|Nombre de Villeneuve, campeón de Fórmula 1 en 1997.|jacques
+R|E|Apellido de Dennis, el excéntrico reboteador de los Bulls.|rodman
+S|E|Apellido de Pete, tenista con siete Wimbledon.|sampras
+T|E|Apellido de Alberto, esquiador italiano apodado «la Bomba».|tomba
+U|E|Apellido de Jan, ciclista alemán que ganó el Tour de 1997.|ullrich
+V|E|Apellido de Lindsey, esquiadora campeona olímpica de descenso.|vonn
+W|E|Apellido de Mats, tenista sueco con siete Grand Slams.|wilander
+X|C|Nombre de Crivillé, primer español campeón del mundo de 500 cc.|alex
+Y|C|Copa de golf que enfrenta a Europa y Estados Unidos.|ryder;ryder cup
+Z|E|Apellido de Alexander, tenista alemán con dos Copas de Maestros.|zverev
+## 2026-12-25
+A|E|País que acoge el primer Grand Slam de cada temporada.|australia
+B|E|Apellido de Serguéi, pertiguista ucraniano que batió 35 récords del mundo.|bubka
+C|E|Equipo de baloncesto de Boston.|celtics
+D|E|Circuito de Florida de las 500 millas de la NASCAR.|daytona
+E|E|Apellido de Chris, tenista estadounidense con 18 Grand Slams.|evert
+F|E|Apellido de David, tenista valenciano finalista de Roland Garros en 2013.|ferrer
+G|E|Apellido de Haile, fondista etíope.|gebrselassie
+H|E|Apellido de Mika, piloto finlandés bicampeón de Fórmula 1 con McLaren.|hakkinen
+I|E|Ciudad de la carrera de las 500 millas.|indianapolis
+J|E|Jinete de carreras de caballos.|jockey;yoquei
+K|E|Apellido del primer hombre en bajar de dos horas en un maratón.|kipchoge
+L|E|Apellido de Greg, primer estadounidense que ganó el Tour.|lemond
+M|E|Apellido de Nigel, campeón de Fórmula 1 en 1992.|mansell
+N|E|Apellido de Yannick, último francés que ganó Roland Garros (1983).|noah
+Ñ|C|Nombre de Muguruza.|garbiñe
+O|E|Número de Wimbledon que ganó Federer.|ocho
+P|E|Apellido de Nelson, tricampeón brasileño de Fórmula 1.|piquet
+Q|E|Apellido de Nairo, ciclista colombiano ganador del Giro y la Vuelta.|quintana
+R|E|Apellido de Teddy, judoka francés multicampeón olímpico.|riner
+S|E|Apellido de Monica, tenista apuñalada durante un partido en 1993.|seles
+T|E|Nombre de Perales, nadadora paralímpica que igualó las 28 medallas de Phelps.|teresa
+U|C|Apellido de Ronda, luchadora estrella de la UFC.|rousey
+V|E|Apellido de Gilles y de su hijo Jacques, pilotos canadienses.|villeneuve
+W|E|Apellido de Caroline, tenista danesa que fue número 1.|wozniacki
+X|C|Nombre de Corretja, campeón de la Copa de Maestros de 1998.|alex
+Y|E|Nombre de Isinbáyeva.|yelena
+Z|E|Apellido del atleta checo que ganó 5.000, 10.000 y maratón en 1952.|zatopek
+## 2026-12-26
+A|E|Juez de un partido.|arbitro
+B|E|Apellido de Boris, que ganó Wimbledon con 17 años.|becker
+C|E|Apellido de Sebastian, mediofondista británico que después presidió el atletismo mundial.|coe
+D|E|Copa de tenis por naciones.|davis;copa davis
+E|E|Apellido de Stefan, tenista sueco con seis Grand Slams.|edberg
+F|E|Apellido de Emerson, campeón brasileño de Fórmula 1 en los años 70.|fittipaldi
+G|E|Persona que practica gimnasia.|gimnasta
+H|E|Nombre de Gebrselassie.|haile
+I|E|Circuito italiano donde murió Ayrton Senna.|imola
+J|E|Lanzamiento de atletismo con una lanza.|jabalina
+K|E|Carreras de pequeños vehículos de motor.|karting;kart
+L|E|Deporte de combate con derribos.|lucha
+M|E|Apellido de Pietro, velocista italiano que tuvo el récord de 200 m durante 17 años.|mennea
+N|E|Deporte acuático de estilos libre, braza, espalda y mariposa.|natacion
+Ñ|C|Lo que se pone un tenista en la muñeca.|muñequera
+O|E|Carrera por el monte con mapa y brújula.|orientacion
+P|E|Grupo de ciclistas que ruedan juntos.|peloton
+Q|C|Ciclista francés de los cinco Tours.|anquetil
+R|E|Apellido de Kimi, campeón finlandés de Fórmula 1.|raikkonen
+S|E|Apellido de Javier, saltador cubano que tiene el récord mundial de altura (2,45).|sotomayor
+T|E|Colchoneta de judo.|tatami
+U|C|Deporte de Riner.|judo;yudo
+V|E|Deporte de regatas a vela.|vela
+W|E|Tabla con vela.|windsurf
+X|C|Dobles de un hombre y una mujer.|mixto;dobles mixtos
+Y|C|Vóley sobre arena.|playa
+Z|E|Defensa sin marcaje al hombre.|zona
+## 2026-12-27
+A|E|Escudería británica en la que corre Fernando Alonso desde 2023.|aston martin
+B|E|Apellido de Larry, leyenda de los Boston Celtics.|bird
+C|E|Apellido original de Muhammad Ali: Cassius...|clay
+D|E|Partido entre rivales de la misma ciudad.|derbi;derby
+E|E|Campeonato europeo de baloncesto de selecciones.|eurobasket
+F|E|Variante del fútbol con cinco jugadores por equipo en pista.|futbol sala;futsal
+G|E|Gran Premio, en inglés.|grand prix
+H|E|Apellido de Edmund, primero en coronar el Everest junto a Tenzing.|hillary
+I|E|Carrera de trineos tirados por perros en Alaska.|iditarod
+J|E|Nacionalidad de Bolt.|jamaicano
+K|E|Nombre de Jornet, corredor de montaña catalán.|kilian
+L|E|Apellido de Jonah, gigante de los All Blacks.|lomu
+M|E|Apellido de Fernando, primer español que jugó en la NBA.|martin
+N|E|Competición estadounidense de coches en circuitos ovalados.|nascar
+Ñ|C|Instrumento de la pesca deportiva.|caña
+O|E|Salto básico del monopatín.|ollie
+P|E|Nombre de Gasol.|pau
+Q|E|Apellido del ciclista colombiano Nairo.|quintana
+R|E|Apellido de Ricky, base que debutó en la ACB con 14 años.|rubio
+S|E|Monopatín, deporte olímpico desde Tokio.|skate;skateboard
+T|E|Nombre del sherpa que coronó el Everest con Hillary.|tenzing
+U|E|Estado del equipo Jazz de la NBA.|utah
+V|E|Apellido de Jonas, ciclista danés ganador del Tour.|vingegaard
+W|E|Apellido de Victor, pívot francés de los Spurs de más de 2,20 metros.|wembanyama
+X|C|Bicicletas acrobáticas.|bmx
+Y|C|Copa de golf entre continentes.|ryder;ryder cup
+Z|C|Apellido compuesto del triatleta Javier.|gomez noya
+## 2026-12-28
+A|E|Aparato de gimnasia masculina formado por dos aros colgantes.|anillas
+B|E|Palo del béisbol.|bate
+C|E|Ciudad de los Bulls.|chicago
+D|E|Prueba más rápida del esquí alpino.|descenso
+E|E|Ronda a eliminación directa.|eliminatoria
+F|E|Fase final de la Euroliga.|final four
+G|E|Golpe de boxeo de abajo arriba.|gancho
+H|E|Lo que suena en el podio en honor al campeón.|himno
+I|E|Prueba en la que compite un solo deportista.|individual
+J|E|Acción de juego.|jugada
+K|E|Unidad de las carreras de fondo.|kilometro;kilometros
+L|E|Línea de meta.|llegada
+M|E|Estilo de natación.|mariposa
+N|E|Fuera de combate.|nocaut
+Ñ|C|Etapa dura del Tour con puertos.|montaña
+O|E|Rival.|oponente
+P|E|Calzado de ruedas o cuchillas.|patines;patin
+Q|C|Pieza metálica de la escalada.|mosqueton
+R|E|Pala del tenis.|raqueta
+S|E|Momento en que arranca la carrera.|salida
+T|E|Copa que recibe el ganador.|trofeo
+U|C|Campeonato del mundo.|mundial
+V|E|Pruebas de 100 y 200 metros.|velocidad
+W|E|Invitación para jugar un torneo.|wild card;wildcard
+X|C|Deporte de guantes y cuadrilátero.|boxeo
+Y|E|Otra forma de escribir judo según la RAE.|yudo
+Z|C|Cualidad física de los halterófilos.|fuerza
+## 2026-12-29
+A|E|Acción para intentar marcar.|ataque
+B|E|Posición del baloncesto que organiza el juego.|base
+C|E|Etapa individual contra el cronómetro.|contrarreloj;crono
+D|E|Lo contrario de ataque.|defensa
+E|E|Prueba de esquí entre puertas.|eslalon
+F|E|Contratación de un deportista.|fichaje
+G|E|Lugar para entrenar.|gimnasio
+H|E|Tres goles en un partido.|hat trick
+I|E|Prueba extrema de triatlón.|ironman
+J|E|Cada parte de un set de tenis.|juego
+K|E|Traje de artes marciales.|kimono
+L|E|Competición regular.|liga
+M|E|Premio del podio.|medalla
+N|E|Liga de LeBron.|nba
+Ñ|C|Persona del mismo equipo.|compañero
+O|E|Ronda previa a cuartos.|octavos
+P|E|Jugador alto que juega cerca de la canasta.|pivot
+Q|C|Lugar de los suplentes.|banquillo
+R|E|Balón que se recoge tras un tiro fallado.|rebote
+S|E|Jugador del banquillo.|suplente
+T|E|Canasta de tres puntos.|triple
+U|C|Precisión al disparar.|punteria
+V|E|Golpe sin que la pelota bote.|volea
+W|E|Polo acuático.|waterpolo
+X|C|Salida obligada por una falta grave.|expulsion
+Y|C|Fase final de la NBA.|playoff;playoffs
+Z|C|Donde se dibuja la táctica.|pizarra
+## 2026-12-30
+A|E|Apellido de Arthur, primer tenista negro que ganó Wimbledon.|ashe
+B|E|Apellido de Mireia, nadadora campeona olímpica.|belmonte
+C|E|Apellido de Mark, esprínter británico con 35 victorias de etapa en el Tour.|cavendish
+D|E|Apellido de Kevin, alero de la NBA conocido como «KD».|durant
+E|E|País de Bekele y Gebrselassie.|etiopia
+F|E|Apellido de Rudy.|fernandez
+G|E|Los cuatro grandes del tenis.|grand slam
+H|E|Apellido del seleccionador campeón del mundo de baloncesto en 2006.|hernandez
+I|E|Tenista croata que ganó Wimbledon con una invitación.|ivanisevic
+J|E|País de Bolt y del bobsleigh de película.|jamaica
+K|E|Fondista keniano del maratón por debajo de dos horas.|kipchoge
+L|E|Apellido del «Hijo del Viento», el atleta Carl.|lewis
+M|E|Piloto británico campeón en 1992 con Williams.|mansell
+N|E|Leyenda de la ÑBA apodada «la Bomba».|navarro
+Ñ|C|Tenista hispano-venezolana campeona de Wimbledon en 2017.|garbiñe
+O|E|Tenista japonesa campeona del US Open en 2018 y 2020.|osaka
+P|E|Piloto de Sabadell de MotoGP.|pedrosa
+Q|C|Nombre del canadiense campeón de Fórmula 1 en 1997.|jacques
+R|E|Reboteador de los Bulls con el pelo de colores.|rodman
+S|E|Tenista con 14 Grand Slams que se retiró en 2002.|sampras
+T|E|Nadadora paralímpica española.|teresa
+U|E|Ciclista alemán del Tour de 1997.|ullrich
+V|E|Ciclista español campeón del mundo en ruta en 2018.|valverde
+W|E|Ciclista británico, campeón olímpico y del Tour de 2012.|wiggins
+X|C|Piloto español del título de 500 cc de 1999.|alex
+Y|E|Pívot chino de los Rockets.|yao
+Z|E|Tenista alemán campeón olímpico en Tokio.|zverev
+## 2026-12-31
+A|E|Especial leyendas, di su apellido: Muhammad...|ali
+B|E|Kobe...|bryant
+C|E|Nadia...|comaneci
+D|E|Novak...|djokovic
+E|E|Chris...|evert
+F|E|Roger...|federer
+G|E|Steffi...|graf
+H|E|Lewis...|hamilton
+I|E|Miguel...|indurain
+J|E|Michael (el de los Bulls)...|jordan
+K|E|Eliud...|kipchoge
+L|E|Carl...|lewis
+M|E|Marc...|marquez
+N|E|Rafa...|nadal
+Ñ|C|País de Rafa Nadal y Pau Gasol.|españa
+O|E|Jesse...|owens
+P|E|Michael (el nadador)...|phelps
+Q|C|Jacques (el ciclista)...|anquetil
+R|E|Valentino...|rossi
+S|E|Ayrton...|senna
+T|E|Mike...|tyson
+U|E|Nombre de Bolt.|usain
+V|E|Sebastian...|vettel
+W|E|Tiger...|woods
+X|C|Nombre de Verstappen.|max
+Y|C|Nombre de Senna.|ayrton
+Z|C|Carlos (el tenista murciano)...|alcaraz

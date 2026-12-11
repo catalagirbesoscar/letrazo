@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://catalagirbesoscar.github.io/letrazo/sitemap.xml
