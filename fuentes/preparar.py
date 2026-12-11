@@ -79,7 +79,7 @@ assert 'Espacio reservado' not in s
 s = s.replace("const SITE='';", f"const SITE={json.dumps(SITE)};", 1)
 s = s.replace('<title>Letrazo juegos de palabras</title>', '<title>Letrazo · Rosco diario y palabra oculta en español</title>')
 s = fix('index.html', s, 'Letrazo · Rosco diario y palabra oculta en español',
-        'Juega gratis cada día a la Vuelta al abecedario (rosco de cultura general, deporte y fútbol) y a Palabra oculta, la palabra secreta de cinco letras. Sin registro.')
+        'Juega gratis cada día a la Vuelta al abecedario (roscos de cultura general, geografía, historia y fútbol) y a Palabra oculta, la palabra secreta de cinco letras. Sin registro.')
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
 
 DESC = {'sobre.html': 'Qué es Letrazo, cómo se preparan los roscos y palabras de cada día y cómo avisar de un error.',

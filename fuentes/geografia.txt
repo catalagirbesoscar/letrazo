@@ -1,0 +1,588 @@
+## 2026-12-11
+A|E|Cordillera europea del Mont Blanc y el Cervino.|alpes
+B|E|Capital de Bélgica y sede principal de la Comisión Europea.|bruselas
+C|E|Capital de Egipto, a orillas del Nilo.|cairo;el cairo
+D|E|Río que pasa por Viena, Budapest y Belgrado.|danubio
+E|E|Monte más alto del mundo.|everest
+F|E|País nórdico cuya capital es Helsinki.|finlandia
+G|E|Isla más grande del mundo, que pertenece al Reino de Dinamarca.|groenlandia
+H|E|País centroamericano cuya capital es Tegucigalpa.|honduras
+I|E|País más poblado del mundo desde 2023.|india
+J|E|País asiático de cuatro grandes islas con capital en Tokio.|japon
+K|E|Capital de Ucrania.|kiev;kyiv
+L|E|Capital de Perú.|lima
+M|E|Mar casi cerrado entre Europa, África y Asia.|mediterraneo;mar mediterraneo
+N|E|País de los fiordos cuya capital es Oslo.|noruega
+Ñ|C|Comunidad autónoma cuya capital es Barcelona.|cataluña
+O|E|Capital de Canadá.|ottawa
+P|E|Cordillera que separa España de Francia.|pirineos
+Q|E|Capital de Ecuador.|quito
+R|E|Río que pasa por Colonia y desemboca en el mar del Norte.|rin
+S|E|País africano cuya capital es Jartum.|sudan
+T|E|Capital de Albania.|tirana
+U|E|Capital de Burkina Faso.|uagadugu
+V|E|Volcán que domina la bahía de Nápoles.|vesubio
+W|E|Región alemana de Münster y Dortmund.|westfalia
+X|C|País cuya capital está a más de 2.000 metros de altitud y se llama igual que el país.|mexico
+Y|C|País sudamericano cuya capital es Asunción.|paraguay
+Z|C|País alpino cuya capital es Berna.|suiza
+## 2026-12-12
+A|E|País más extenso de África.|argelia
+B|E|País sudamericano con dos capitales, La Paz y Sucre.|bolivia
+C|E|Capital de Venezuela.|caracas
+D|E|País escandinavo cuya capital es Copenhague.|dinamarca
+E|E|País africano de las pirámides de Guiza.|egipto
+F|E|País del Pacífico Sur cuya capital es Suva.|fiyi;fiji
+G|E|Peñón británico en el sur de la península ibérica.|gibraltar
+H|E|Archipiélago estadounidense del Pacífico cuya capital es Honolulu.|hawai;hawaii
+I|E|País insular cuya capital es Reikiavik.|islandia
+J|E|Isla de Indonesia donde está Yakarta.|java
+K|E|Montaña más alta de África.|kilimanjaro
+L|E|Río más largo de Francia.|loira
+M|E|Capital de Rusia.|moscu
+N|E|Río más largo de África según la medición más extendida.|nilo
+Ñ|C|Isla italiana del Mediterráneo, al sur de Córcega.|cerdeña
+O|E|Río que forma frontera entre Alemania y Polonia.|oder
+P|E|País europeo cuya capital es Lisboa.|portugal
+Q|C|País atravesado por el Tigris y el Éufrates, con capital en Bagdad.|iraq;irak
+R|E|País más extenso del mundo.|rusia
+S|E|Capital de Chile.|santiago;santiago de chile
+T|E|Río que atraviesa Roma.|tiber
+U|E|Cordillera rusa que se considera la frontera entre Europa y Asia.|urales;montes urales
+V|E|Ciudad italiana construida sobre canales.|venecia
+W|E|Capital de Nueva Zelanda.|wellington
+X|E|Ciudad china famosa por los guerreros de terracota.|xian;xi an
+Y|E|Península mexicana donde está Cancún.|yucatan
+Z|E|Provincia neerlandesa que dio nombre a Nueva Zelanda.|zelanda
+## 2026-12-13
+A|E|Capital de Turquía.|ankara
+B|E|Capital de Hungría.|budapest
+C|E|Isla caribeña cuya capital es La Habana.|cuba
+D|E|Capital de Senegal.|dakar
+E|E|Río que pasa por Zaragoza.|ebro
+F|E|Capital de la Toscana, cuna del Renacimiento.|florencia
+G|E|Ciudad andaluza de la Alhambra.|granada
+H|E|Cordillera con los picos más altos del mundo.|himalaya
+I|E|Isla balear famosa por su vida nocturna.|ibiza
+J|E|País de Oriente Próximo cuya capital es Ammán.|jordania
+K|E|País de África oriental cuya capital es Nairobi.|kenia;kenya
+L|E|País báltico cuya capital es Vilna.|lituania
+M|E|Gran isla africana del océano Índico, famosa por los lémures.|madagascar
+N|E|Lago de Escocia famoso por su supuesto monstruo.|ness;lago ness
+Ñ|C|Ciudad gallega donde está la torre de Hércules.|coruña;a coruña;la coruña
+O|E|Isla japonesa del sur, escenario de una gran batalla en 1945.|okinawa
+P|E|País centroamericano de un famoso canal entre dos océanos.|panama
+Q|C|País africano de habla portuguesa cuya capital es Maputo.|mozambique
+R|E|Capital de Marruecos.|rabat
+S|E|Isla más grande del Mediterráneo.|sicilia
+T|E|Pico más alto de España.|teide
+U|E|País africano cuya capital es Kampala.|uganda
+V|E|País sudamericano del salto Ángel.|venezuela
+W|C|Isla asiática cuya capital es Taipéi.|taiwan
+X|C|Comunidad autónoma cuya capital es Mérida.|extremadura
+Y|C|Ciudad francesa en la confluencia del Ródano y el Saona.|lyon;lion
+Z|E|Capital de Croacia.|zagreb
+## 2026-12-14
+A|E|Capital de los Países Bajos.|amsterdam
+B|E|Capital de Alemania.|berlin
+C|E|País más extenso de América.|canada
+D|E|Río que desemboca en Oporto.|duero
+E|E|Capital de Escocia.|edimburgo
+F|E|Península de Estados Unidos donde está Miami.|florida
+G|E|Río sagrado de la India.|ganges
+H|E|Capital de Cuba.|habana;la habana
+I|E|País cuya capital es Teherán.|iran
+J|E|Isla caribeña cuya capital es Kingston.|jamaica
+K|E|Capital de Afganistán.|kabul
+L|E|Ciudad gallega con una muralla romana Patrimonio de la Humanidad.|lugo
+M|E|País asiático cuya capital es Kuala Lumpur.|malasia
+N|E|País más poblado de África.|nigeria
+Ñ|C|Capital de La Rioja.|logroño
+O|E|País de la península arábiga cuya capital es Mascate.|oman
+P|E|Capital de Francia.|paris
+Q|E|Provincia canadiense de habla francesa.|quebec
+R|E|País europeo cuya capital es Bucarest.|rumania
+S|E|Capital de Bulgaria.|sofia
+T|E|Lago navegable más alto del mundo, entre Perú y Bolivia.|titicaca
+U|E|País de Asia central donde está Samarcanda.|uzbekistan
+V|E|Capital de Austria.|viena
+W|E|Estado del noroeste de EE. UU. cuya ciudad más grande es Seattle.|washington
+X|C|Estado de EE. UU. cuya capital es Austin.|texas
+Y|C|Ciudad estadounidense de la Estatua de la Libertad.|nueva york
+Z|E|País africano cuya capital es Lusaka.|zambia
+## 2026-12-15
+A|E|Desierto chileno, uno de los más secos del mundo.|atacama
+B|E|Mar que baña Lituania, Letonia y Estonia.|baltico;mar baltico
+C|E|Ciudad colombiana amurallada del Caribe.|cartagena;cartagena de indias
+D|E|Ciudad emiratí del rascacielos Burj Khalifa.|dubai
+E|E|País báltico cuya capital es Tallin.|estonia
+F|E|Islas del Atlántico Norte que pertenecen a Dinamarca, entre Escocia e Islandia.|feroe;islas feroe
+G|E|País africano cuya capital es Acra.|ghana
+H|E|Cabo del extremo sur de América.|hornos;cabo de hornos
+I|E|País europeo con forma de bota.|italia
+J|E|Ciudad andaluza considerada la capital mundial del aceite de oliva.|jaen
+K|E|Desierto del sur de África, entre Botsuana y Namibia.|kalahari
+L|E|Capital de Portugal.|lisboa
+M|E|Río que desemboca cerca de Nueva Orleans.|misisipi;mississippi
+N|E|País de Oceanía cuya capital es Wellington.|nueva zelanda
+Ñ|C|Parque nacional andaluz de marismas entre Huelva y Sevilla.|doñana
+O|E|Ciudad gerundense de la zona volcánica de la Garrotxa.|olot
+P|E|Región del sur de Argentina y Chile.|patagonia
+Q|C|Ciudad peruana de la Amazonia a la que no se puede llegar por carretera.|iquitos
+R|E|Capital de Italia.|roma
+S|E|Río que pasa por París.|sena
+T|E|País cuya capital es Ankara.|turquia
+U|E|País cuya capital es Kiev.|ucrania
+V|E|Isla canadiense del Pacífico donde está la ciudad de Victoria.|vancouver;isla de vancouver
+W|C|País del golfo Pérsico con una capital del mismo nombre.|kuwait
+X|C|Gran ducado entre Bélgica, Francia y Alemania.|luxemburgo
+Y|E|Capital de Camerún.|yaunde
+Z|E|Isla de Tanzania famosa por sus especias.|zanzibar
+## 2026-12-16
+A|E|Comunidad autónoma más poblada de España.|andalucia
+B|E|País más extenso de Sudamérica.|brasil
+C|E|Isla francesa del Mediterráneo donde nació Napoleón.|corcega
+D|E|Capital de Bangladés.|daca
+E|E|País africano cuya capital es Adís Abeba.|etiopia
+F|E|Ciudad imperial marroquí famosa por sus curtidurías.|fez
+G|E|Isla canaria cuya capital es Las Palmas.|gran canaria
+H|E|Capital de Vietnam.|hanoi
+I|E|Océano que baña la costa oriental de África.|indico;oceano indico
+J|E|Río que desemboca cerca de Cullera, en Valencia.|jucar
+K|E|Capital de Nepal.|katmandu
+L|E|Capital de Inglaterra.|londres
+M|E|Monte más alto de los Alpes.|mont blanc;montblanc
+N|E|Capital de Kenia.|nairobi
+Ñ|C|Fenómeno climático del Pacífico que calienta las aguas frente a Perú.|niño;el niño
+O|E|Ciudad gallega de aguas termales a orillas del Miño.|ourense;orense
+P|E|Capital de Chequia.|praga
+Q|E|Emirato del golfo Pérsico que organizó el Mundial de fútbol de 2022.|qatar;catar
+R|E|Capital de Letonia.|riga
+S|E|Capital de Corea del Sur.|seul
+T|E|Isla canaria del Teide.|tenerife
+U|E|Gran monolito rojo del centro de Australia.|uluru
+V|E|País asiático cuya capital es Hanói.|vietnam
+W|C|Ciudad más poblada de Escocia.|glasgow
+X|C|Estado del sur de México famoso por su gastronomía y el mezcal.|oaxaca
+Y|C|Ciudad australiana de la famosa Ópera junto al puerto.|sydney;sidney
+Z|E|Ciudad castellana a orillas del Duero, conocida como «la bien cercada».|zamora
+## 2026-12-17
+A|E|Capital de Paraguay.|asuncion
+B|E|Capital de Colombia.|bogota
+C|E|Mar interior entre Europa y Asia, el lago más grande del mundo.|caspio;mar caspio
+D|E|Capital de Siria.|damasco
+E|E|Volcán activo de Sicilia.|etna
+F|E|Ciudad alemana sede del Banco Central Europeo.|francfort;frankfurt
+G|E|Ciudad suiza sede de la ONU en Europa.|ginebra
+H|E|Capital de Finlandia.|helsinki
+I|E|País cuya capital es Dublín.|irlanda
+J|E|Ciudad sagrada para judíos, cristianos y musulmanes.|jerusalen
+K|E|Antigua capital imperial de Japón, famosa por sus templos.|kioto;kyoto
+L|E|País de Oriente Próximo cuya capital es Beirut.|libano
+M|E|País africano cuya capital es Rabat.|marruecos
+N|E|Región histórica entre Egipto y Sudán.|nubia
+Ñ|C|Gran cordillera del oeste de Norteamérica.|montañas rocosas;rocosas
+O|E|Ciudad argelina que fue española durante buena parte de los siglos XVI al XVIII.|oran
+P|E|Capital de Mallorca.|palma;palma de mallorca
+Q|C|País cuya ciudad más poblada es Estambul.|turquia
+R|E|Ciudad brasileña del Cristo Redentor.|rio de janeiro;rio
+S|E|País cuya capital es Estocolmo.|suecia
+T|E|Capital de Japón.|tokio
+U|E|Ciudad renacentista de Jaén, Patrimonio de la Humanidad junto a Baeza.|ubeda
+V|E|Ciudad portuaria del Pacífico chileno, famosa por sus cerros y ascensores.|valparaiso
+W|C|Ciudad del norte de Australia que lleva el nombre de un célebre naturalista.|darwin
+X|C|Estado de EE. UU. cuya capital es Santa Fe.|nuevo mexico
+Y|C|Ciudad portuaria más importante de Ecuador.|guayaquil
+Z|E|Ciudad más poblada de Suiza.|zurich
+## 2026-12-18
+A|E|País sudamericano cuya capital es Buenos Aires.|argentina
+B|E|Capital de Serbia.|belgrado
+C|E|País asiático de la Gran Muralla.|china
+D|E|Capital oficial de Tanzania.|dodoma
+E|E|País sudamericano atravesado por la línea ecuatorial que le da nombre.|ecuador
+F|E|Isla canaria más cercana a África.|fuerteventura
+G|E|Comunidad autónoma de las Rías Baixas.|galicia
+H|E|Isla más septentrional de Japón.|hokkaido
+I|E|País asiático formado por más de 17.000 islas.|indonesia
+J|E|Ciudad gaditana famosa por su vino fino y sus caballos.|jerez;jerez de la frontera
+K|E|Noveno país más extenso del mundo, sin salida al mar.|kazajistan
+L|E|Isla canaria del parque nacional de Timanfaya.|lanzarote
+M|E|Isla balear cuya capital es Mahón.|menorca
+N|E|País africano que da nombre a un desierto costero.|namibia
+Ñ|C|Villa vallisoletana de un castillo con forma de barco, en la Ribera del Duero.|peñafiel
+O|E|Río venezolano que desemboca en un gran delta en el Atlántico.|orinoco
+P|E|Capital de China.|pekin;beijing
+Q|C|Ciudad malagueña con dólmenes Patrimonio de la Humanidad.|antequera
+R|E|Río que pasa por Lyon y desemboca en el Mediterráneo.|rodano
+S|E|Capital de Cantabria.|santander
+T|E|País cuya capital es Bangkok.|tailandia
+U|E|Ciudad argentina considerada la más austral del mundo.|ushuaia
+V|E|Ciudad más poblada de Galicia.|vigo
+W|C|País africano que comparte nombre con un gran lago.|malawi;malaui
+X|C|Capital de la provincia canadiense de Nueva Escocia.|halifax
+Y|E|País del sur de la península arábiga cuya capital es Saná.|yemen
+Z|E|País africano de las cataratas Victoria, compartidas con Zambia.|zimbabue;zimbabwe
+## 2026-12-19
+A|E|Capital de Argelia.|argel
+B|E|Ciudad vasca del Museo Guggenheim.|bilbao
+C|E|Capital de Dinamarca.|copenhague
+D|E|Montañas del norte de Italia, Patrimonio de la Humanidad.|dolomitas
+E|E|Ciudad turca a caballo entre Europa y Asia.|estambul
+F|E|Ciudad gallega de astilleros militares.|ferrol
+G|E|País centroamericano de las ruinas mayas de Tikal.|guatemala
+H|E|Provincia andaluza desde cuyo puerto de Palos partió Colón en 1492.|huelva
+I|E|Cataratas entre Argentina y Brasil.|iguazu
+J|E|Ciudad más poblada de Sudáfrica.|johannesburgo
+K|E|Capital de Malasia.|kuala lumpur
+L|E|Ciudad egipcia levantada sobre la antigua Tebas.|luxor
+M|E|Capital de Uruguay.|montevideo
+N|E|País del Everest cuya capital es Katmandú.|nepal
+Ñ|C|Ciudad castellonense del castillo del Papa Luna.|peñiscola
+O|E|Capital de Noruega.|oslo
+P|E|País cuya capital es Varsovia.|polonia
+Q|C|Ciudad peruana conocida como la Ciudad Blanca.|arequipa
+R|E|Capital de Islandia.|reikiavik;reykjavik
+S|E|Ciudad de la Giralda.|sevilla
+T|E|Ciudad de las tres culturas, rodeada por el Tajo.|toledo
+U|E|Estado de EE. UU. del Gran Lago Salado.|utah
+V|E|Ciudad de las Artes y las Ciencias.|valencia
+W|C|Estado del Medio Oeste de EE. UU. famoso por su maíz.|iowa
+X|C|Condado inglés de Brighton.|sussex
+Y|C|Archipiélago del Índico cuya capital es Victoria.|seychelles
+Z|C|Ciudad andaluza conocida como la Tacita de Plata.|cadiz
+## 2026-12-20
+A|E|Ciudad del castillo de Santa Bárbara y de la Explanada.|alicante
+B|E|Capital de Tailandia.|bangkok
+C|E|País sudamericano estrecho y alargado entre los Andes y el Pacífico.|chile
+D|E|Ciudad inglesa de los acantilados blancos, frente a Calais.|dover
+E|E|Nación británica de las Highlands.|escocia
+F|E|Cabo gallego que los romanos creían el fin del mundo.|finisterre;fisterra
+G|E|País de la Acrópolis.|grecia
+H|E|Antigua colonia británica devuelta a China en 1997.|hong kong
+I|E|Isla chilena de los moáis.|isla de pascua;pascua
+J|E|Ciudad oscense de la ciudadela, en el Pirineo.|jaca
+K|E|Península volcánica del extremo oriental de Rusia.|kamchatka
+L|E|Ciudad castellana de la catedral de las vidrieras.|leon
+M|E|Isla balear más grande.|mallorca
+N|E|Cataratas entre Estados Unidos y Canadá.|niagara
+Ñ|C|Isla de Inglaterra, Escocia y Gales.|gran bretaña
+O|E|Continente de Australia y las islas del Pacífico.|oceania
+P|E|Ciudad de los Sanfermines.|pamplona;iruña
+Q|C|Ciudad de Nuevo México famosa por su festival de globos aerostáticos.|albuquerque
+R|E|Comunidad autónoma más famosa por su vino.|rioja;la rioja
+S|E|Ciudad-estado del extremo sur de la península malaya.|singapur
+T|E|País africano donde estaban las ruinas de Cartago.|tunez
+U|E|Río peruano que forma el Amazonas junto al Marañón.|ucayali
+V|E|Estado más pequeño del mundo.|vaticano
+W|E|Estado de EE. UU. donde está la mayor parte de Yellowstone.|wyoming
+X|C|Capital de Arizona.|phoenix
+Y|C|Ciudad vascofrancesa famosa por su jamón.|bayona
+Z|C|Ciudad más poblada de Extremadura.|badajoz
+## 2026-12-21
+A|E|Ciudad belga del diamante.|amberes
+B|E|Ciudad castellana de la gran catedral gótica y del Cid.|burgos
+C|E|Ciudad andaluza de la Mezquita.|cordoba
+D|E|Ciudad de EE. UU. conocida como la capital del motor.|detroit
+E|E|País cuya capital es Liubliana.|eslovenia
+F|E|Localidad malagueña de la Costa del Sol.|fuengirola
+G|E|País del Cáucaso cuya capital es Tiflis.|georgia
+H|E|Segunda ciudad más poblada de Alemania, gran puerto del Elba.|hamburgo
+I|E|Ciudad guipuzcoana fronteriza con Francia.|irun
+J|E|Río que desemboca en el mar Muerto.|jordan
+K|E|Territorio balcánico cuya capital es Pristina.|kosovo
+L|E|País africano cuya capital es Trípoli.|libia
+M|E|Isla mediterránea cuya capital es La Valeta.|malta
+N|E|Región francesa del Mont Saint-Michel.|normandia
+Ñ|C|Pico más alto de la Comunidad de Madrid.|peñalara
+O|E|Ciudad de Florida famosa por sus parques temáticos.|orlando
+P|E|País de Machu Picchu.|peru
+Q|C|País cuya capital es Praga.|chequia
+R|E|Ciudad tarraconense natal de Gaudí.|reus
+S|E|Ciudad de la universidad más antigua de España en funcionamiento.|salamanca
+T|E|Ciudad marroquí frente a Tarifa.|tanger
+U|E|Región italiana de Perugia y Asís.|umbria
+V|E|Ciudad atravesada por el Pisuerga.|valladolid
+W|C|Ciudad del norte de Inglaterra a orillas del río Tyne.|newcastle
+X|C|País de Cancún y la Riviera Maya.|mexico
+Y|C|País sudamericano de habla inglesa cuya capital es Georgetown.|guyana
+Z|C|Canal egipcio que une el Mediterráneo y el mar Rojo.|suez
+## 2026-12-22
+A|E|Principado pirenaico entre España y Francia.|andorra
+B|E|Ciudad de la Sagrada Familia.|barcelona
+C|E|Comunidad autónoma cuya capital es Santander.|cantabria
+D|E|Capital de Sajonia, a orillas del Elba.|dresde
+E|E|Ciudad francesa sede del Parlamento Europeo.|estrasburgo
+F|E|Isla balear al sur de Ibiza, famosa por sus aguas turquesa.|formentera
+G|E|Desierto entre Mongolia y China.|gobi
+H|E|País que comparte isla con la República Dominicana.|haiti
+I|E|Nación británica cuya capital es Londres.|inglaterra
+J|E|Península que ocupa la mayor parte de Dinamarca.|jutlandia
+K|E|Capital de Jamaica.|kingston
+L|E|País báltico cuya capital es Riga.|letonia
+M|E|Ciudad natal de Picasso.|malaga
+N|E|País centroamericano de lagos y volcanes cuya capital es Managua.|nicaragua
+Ñ|C|El Gran ... del Colorado, en Arizona.|cañon;gran cañon
+O|E|Lago y provincia canadiense de Toronto.|ontario
+P|E|País cuya capital es Islamabad.|pakistan
+Q|C|Ciudad alemana donde está enterrado Carlomagno.|aquisgran
+R|E|País de Santo Domingo y Punta Cana.|republica dominicana
+S|E|Gran región fría del norte de Asia, en Rusia.|siberia
+T|E|Ciudad gaditana, punto más al sur de la Europa continental.|tarifa
+U|E|País de Europa del Este con bandera azul y amarilla.|ucrania
+V|E|Lago más grande de África.|victoria;lago victoria
+W|E|Capital de Namibia.|windhoek
+X|E|Zona de canales y trajineras de Ciudad de México.|xochimilco
+Y|C|País asiático antes llamado Birmania.|myanmar;birmania
+Z|C|Antigua capital del Imperio inca.|cuzco;cusco
+## 2026-12-23
+A|E|Archipiélago portugués en medio del Atlántico.|azores
+B|E|Ciudad italiana de la universidad más antigua de Europa.|bolonia
+C|E|Ciudad autónoma española en el norte de África, frente a Gibraltar.|ceuta
+D|E|Ciudad croata amurallada del Adriático.|dubrovnik
+E|E|Ciudad alicantina del Misteri y de un gran palmeral.|elche
+F|E|Ciudad de EE. UU. donde se firmó la Declaración de Independencia.|filadelfia
+G|E|Ciudad belga donde nació Carlos V.|gante
+H|E|País cuya capital es Budapest.|hungria
+I|E|Capital de Pakistán.|islamabad
+J|E|Estado mexicano de Guadalajara y el tequila.|jalisco
+K|E|Estado de EE. UU. famoso por sus caballos y su bourbon.|kentucky
+L|E|Ciudad catalana a orillas del Segre.|lleida;lerida
+M|E|Ciudad colombiana de la eterna primavera.|medellin
+N|E|Ciudad de la Costa Azul famosa por su Paseo de los Ingleses.|niza
+Ñ|C|Ciudad chilena junto a Valparaíso, famosa por su festival de la canción.|viña del mar
+O|E|Monte más alto de Grecia, hogar de los dioses.|olimpo
+P|E|Capital de Sicilia.|palermo
+Q|E|Estado australiano de la Gran Barrera de Coral.|queensland
+R|E|Gran puerto europeo de los Países Bajos.|rotterdam;roterdam
+S|E|Ciudad vasca de la playa de La Concha.|san sebastian;donostia
+T|E|Isla al sur de Australia.|tasmania
+U|E|Río que marca el límite entre Europa y Asia en Kazajistán.|ural
+V|E|Capital de Lituania.|vilna;vilnius
+W|C|Isla asiática conocida antiguamente como Formosa.|taiwan
+X|C|Estado de EE. UU. de El Álamo y Houston.|texas
+Y|C|Antiguo nombre de la ciudad india de Mumbai.|bombay
+Z|C|Estado de EE. UU. del Gran Cañón.|arizona
+## 2026-12-24
+A|E|Estado más grande de EE. UU.|alaska
+B|E|País centroamericano de habla inglesa.|belice
+C|E|Ciudad alemana de una gran catedral gótica a orillas del Rin.|colonia
+D|E|Gran ciudad india cuya parte nueva es la capital del país.|delhi;nueva delhi
+E|E|Península de Noruega y Suecia.|escandinavia
+F|E|Ciudad portuguesa de un gran santuario mariano.|fatima
+G|E|Islas ecuatorianas de las tortugas gigantes.|galapagos
+H|E|Capital del Alto Aragón.|huesca
+I|E|Ciudad austriaca capital del Tirol.|innsbruck
+J|E|Capital de Sudán, en la confluencia de los dos Nilos.|jartum
+K|E|Estado de EE. UU. donde vive Dorothy al principio de El mago de Oz.|kansas
+L|E|Ciudad inglesa de los Beatles.|liverpool
+M|E|Ciudad autónoma española junto al cabo de Tres Forcas.|melilla
+N|E|Ciudad francesa del Loira, cuna de Julio Verne.|nantes
+Ñ|C|Lago gerundense, el más grande de Cataluña.|bañolas;banyoles
+O|E|Estado de EE. UU. cuya capital es Columbus.|ohio
+P|E|Lugar donde, según la tradición, vive Papá Noel.|polo norte
+Q|C|Ciudad del norte de Chile, en el desierto de Atacama.|iquique
+R|E|Ciudad finlandesa de Laponia, «hogar oficial» de Papá Noel.|rovaniemi
+S|E|Isla del Índico antes llamada Ceilán.|sri lanka
+T|E|Ciudad más poblada de Canadá.|toronto
+U|E|País rioplatense de Punta del Este.|uruguay
+V|E|Capital de Polonia.|varsovia
+W|E|Localidad belga cercana a Bruselas, famosa por una batalla de 1815.|waterloo
+X|C|Estado más pequeño de México.|tlaxcala
+Y|C|Capital de la Guayana Francesa.|cayena
+Z|C|Provincia vasca de Bilbao.|vizcaya;bizkaia
+## 2026-12-25
+A|E|Océano que rodea el Polo Norte.|artico;oceano artico
+B|E|Reino del Himalaya que mide la Felicidad Nacional Bruta.|butan
+C|E|Isla mediterránea cuya capital es Nicosia.|chipre
+D|E|Capital de Catar.|doha
+E|E|País cuya capital es Bratislava.|eslovaquia
+F|E|Capital del Algarve portugués.|faro
+G|E|Río que pasa por Córdoba y Sevilla.|guadalquivir
+H|E|Capital de Hawái.|honolulu
+I|E|Archipiélago de Mallorca, Menorca, Ibiza y Formentera.|islas baleares;baleares
+J|E|Ciudad rosa de la India, en el Rajastán.|jaipur
+K|E|País africano de la reserva del Masái Mara.|kenia;kenya
+L|E|País asiático sin litoral cuya capital es Vientián.|laos
+M|E|País entre Rusia y China, de los menos densamente poblados del mundo.|mongolia
+N|E|Estado de EE. UU. de Las Vegas.|nevada
+Ñ|C|Pueblo leonés junto a un gran embalse, rodeado de picos.|riaño
+O|E|Río africano que forma un gran delta interior en Botsuana.|okavango
+P|E|Macizo montañoso entre Asturias, Cantabria y León.|picos de europa
+Q|E|Ciudad canadiense amurallada, fundada por los franceses en 1608.|quebec
+R|E|Capital de Arabia Saudí.|riad
+S|E|País de Ciudad del Cabo.|sudafrica
+T|E|Región china conocida como el techo del mundo.|tibet
+U|E|Ciudad neerlandesa de un famoso tratado de 1713.|utrecht
+V|E|Ciudad rusa del Pacífico, final del Transiberiano.|vladivostok
+W|E|Capital de país soberano más austral del mundo.|wellington
+X|C|Ciudad mexicana famosa por su plata.|taxco
+Y|C|Departamento francés de ultramar en Sudamérica.|guayana francesa;guayana
+Z|C|País del Cáucaso cuya capital es Bakú.|azerbaiyan
+## 2026-12-26
+A|E|Región turística del sur de Portugal.|algarve
+B|E|Ciudad alicantina famosa por sus rascacielos y playas.|benidorm
+C|E|País de los templos de Angkor.|camboya
+D|E|Capital de Irlanda.|dublin
+E|E|Mar entre Grecia y Turquía.|egeo;mar egeo
+F|E|Ciudad gerundense del museo de Dalí.|figueres;figueras
+G|E|Río que hace frontera entre España y Portugal en su tramo final.|guadiana
+H|E|Isla canaria más pequeña y occidental de las siete principales.|hierro;el hierro
+I|E|Río que da nombre a la India y atraviesa Pakistán.|indo
+J|E|País del monte Fuji.|japon
+K|E|Ciudad más poblada de Pakistán.|karachi
+L|E|Principado alpino entre Suiza y Austria.|liechtenstein
+M|E|Archipiélago del Índico formado por atolones.|maldivas
+N|E|Comunidad foral cuya capital es Pamplona.|navarra
+Ñ|C|Parque nacional de los Montes de Toledo.|cabañeros
+O|E|Parque nacional del Pirineo oscense con el Monte Perdido.|ordesa
+P|E|Ciudad nabatea excavada en la roca, en Jordania.|petra
+Q|C|Región del suroeste de Francia, la de Burdeos.|aquitania
+R|E|Isla griega del famoso Coloso.|rodas
+S|E|Ciudad castellana a orillas del Duero, la de los poemas de Antonio Machado.|soria
+T|E|Río de Londres.|tamesis
+U|E|Picos sorianos donde nace el Duero.|urbion;picos de urbion
+V|E|Capital del País Vasco.|vitoria;vitoria gasteiz
+W|C|Estado de EE. UU. formado por islas volcánicas en el Pacífico.|hawai;hawaii
+X|C|País cuya capital tiene el mismo nombre y es sede del Tribunal de Justicia de la UE.|luxemburgo
+Y|E|Parque nacional de California de grandes paredes de granito.|yosemite
+Z|E|Pueblo suizo a los pies del Cervino.|zermatt
+## 2026-12-27
+A|E|Comunidad autónoma cuya capital es Oviedo.|asturias
+B|E|Capital de Brasil, inaugurada en 1960.|brasilia
+C|E|Ciudad de las Casas Colgadas.|cuenca
+D|E|Ciudad texana donde fue asesinado Kennedy.|dallas
+E|E|País más pequeño de Centroamérica continental.|el salvador;salvador
+F|E|País nórdico conocido como el de los mil lagos.|finlandia
+G|E|Sierra de Ávila, en el sistema Central.|gredos
+H|E|Ciudad japonesa del Memorial de la Paz.|hiroshima
+I|E|Islas gallegas frente a Vigo, con la playa de Rodas.|islas cies;cies
+J|E|País árabe de Wadi Rum y el mar Muerto.|jordania
+K|E|Volcán indonesio de una famosa erupción en 1883.|krakatoa
+L|E|Capital de Eslovenia.|liubliana;ljubljana
+M|E|Región histórica entre el Tigris y el Éufrates.|mesopotamia
+N|E|Ciudad del jazz, en Luisiana.|nueva orleans
+Ñ|C|Nombre en euskera de Pamplona.|iruña
+O|E|Gran puerto ucraniano del mar Negro.|odesa;odessa
+P|E|Ciudad italiana de la torre inclinada.|pisa
+Q|C|Islas de la Polinesia Francesa donde murió Gauguin.|marquesas;islas marquesas
+R|E|Estado formado por Inglaterra, Escocia, Gales e Irlanda del Norte.|reino unido
+S|E|Cordillera granadina con la estación de esquí más al sur de Europa.|sierra nevada
+T|E|Capital de provincia aragonesa famosa por sus amantes y su jamón.|teruel
+U|E|País africano conocido como la perla de África.|uganda
+V|E|Río más largo de Europa.|volga
+W|C|País del golfo Pérsico invadido por Irak en 1990.|kuwait
+X|C|País de Acapulco y Guadalajara.|mexico
+Y|C|País sin litoral cuyo río principal comparte su nombre.|paraguay
+Z|C|País del Kilimanjaro.|tanzania
+## 2026-12-28
+A|E|Continente helado del Polo Sur.|antartida
+B|E|Archipiélago británico del Atlántico famoso por un supuesto triángulo misterioso.|bermudas
+C|E|Ciudad sudafricana a los pies de la Montaña de la Mesa.|ciudad del cabo
+D|E|Santuario griego del famoso oráculo.|delfos
+E|E|Río alemán que pasa por Hamburgo.|elba
+F|E|Entrada estrecha y profunda del mar entre montañas, típica de Noruega.|fiordo
+G|E|País africano de habla hispana.|guinea ecuatorial
+H|E|Río de Nueva York.|hudson
+I|E|Isla griega de Ulises.|itaca
+J|E|Localidad alicantina del cabo de San Antonio.|javea;xabia
+K|E|País montañoso de Asia central cuya capital es Biskek.|kirguistan
+L|E|Ciudad francesa de un santuario mariano en los Pirineos.|lourdes
+M|E|Lago salado entre Israel y Jordania, el punto más bajo de la tierra firme.|mar muerto
+N|E|Capital de Chipre, dividida por la Línea Verde.|nicosia
+Ñ|C|El ... de Gibraltar.|peñon;peñon de gibraltar
+O|E|Ciudad francesa del Loira liberada por Juana de Arco.|orleans
+P|E|Isla caribeña asociada a Estados Unidos.|puerto rico
+Q|E|Capital situada casi sobre la línea del ecuador, a unos 2.850 metros de altitud.|quito
+R|E|Isla francesa del océano Índico.|reunion
+S|E|Isla griega de casas blancas sobre una caldera volcánica.|santorini
+T|E|Ciudad de Malí, sinónimo de lugar remoto.|tombuctu
+U|E|Antigua ciudad maya de Yucatán.|uxmal
+V|E|Ciudad italiana de Romeo y Julieta.|verona
+W|E|Barrio londinense del famoso torneo de tenis.|wimbledon
+X|C|Comunidad del Parque Nacional de Monfragüe.|extremadura
+Y|E|Pequeño país del Cuerno de África a la entrada del mar Rojo.|yibuti;djibouti
+Z|C|Capital de la República del Congo.|brazzaville
+## 2026-12-29
+A|E|Capital de provincia más alta de España, famosa por su muralla.|avila
+B|E|Archipiélago caribeño al que llegó Colón en 1492.|bahamas
+C|E|Cordillera entre el mar Negro y el Caspio.|caucaso
+D|E|Ciudad francesa del canal de la Mancha, famosa por una evacuación en 1940.|dunkerque
+E|E|País de Dubái y Abu Dabi.|emiratos arabes unidos;emiratos
+F|E|Capital de Madeira.|funchal
+G|E|Segunda ciudad más poblada de Suecia.|gotemburgo
+H|E|Barrio de Los Ángeles de la industria del cine.|hollywood
+I|E|Archipiélago del Atlántico Sur administrado por Reino Unido y reclamado por Argentina.|islas malvinas;malvinas
+J|E|Isla caribeña de Bob Marley y Usain Bolt.|jamaica
+K|E|Región repartida entre Turquía, Irak, Irán y Siria.|kurdistan
+L|E|Región italiana cuya capital es Milán.|lombardia
+M|E|Ciudadela inca en los Andes peruanos.|machu picchu
+N|E|Río de África occidental que da nombre a dos países.|niger
+Ñ|C|Ciudad turolense del circuito de Motorland.|alcañiz
+O|E|Gran ciudad japonesa de un famoso castillo y de la Expo 2025.|osaka
+P|E|Región francesa de los campos de lavanda.|provenza
+Q|C|Pueblo de Jalisco que da nombre a una bebida famosa.|tequila
+R|E|Zona costera gallega de ensenadas famosa por su marisco y su albariño.|rias baixas;rias bajas
+S|E|País africano cuya capital es Freetown.|sierra leona
+T|E|Archipiélago del extremo sur de Sudamérica.|tierra del fuego
+U|E|Reserva de la biosfera vizcaína en torno a la ría de Gernika.|urdaibai
+V|E|Valle cacereño famoso por sus cerezos en flor.|valle del jerte;jerte
+W|E|Estado de EE. UU. bañado por los lagos Superior y Míchigan, famoso por su queso.|wisconsin
+X|C|Estado más extenso de EE. UU. después de Alaska.|texas
+Y|C|Isla griega de los molinos blancos.|mykonos;miconos
+Z|C|Franja palestina junto al Mediterráneo.|gaza
+## 2026-12-30
+A|E|Capital de los Emiratos Árabes Unidos.|abu dabi;abu dhabi
+B|E|Capital de Eslovaquia.|bratislava
+C|E|Montaña alpina de forma piramidal entre Suiza e Italia.|cervino;matterhorn
+D|E|Desembocadura en forma de triángulo, como la del Nilo.|delta
+E|E|Nombre en euskera del País Vasco.|euskadi
+F|E|Ciudad alemana de la Selva Negra.|friburgo
+G|E|Nación británica cuya capital es Cardiff.|gales
+H|E|Archipiélago del oeste de Escocia.|hebridas
+I|E|Península del Adriático repartida sobre todo entre Croacia y Eslovenia.|istria
+J|E|Localidad murciana famosa por su vino.|jumilla
+K|E|Estado del sur de la India de remansos y palmeras.|kerala
+L|E|Ciudad de los casinos en el desierto de Nevada.|las vegas
+M|E|Isla de Nueva York donde está Central Park.|manhattan
+N|E|Capital de Groenlandia.|nuuk
+Ñ|C|Gran llanura agrícola de Córdoba y Sevilla.|campiña
+O|E|Estado de EE. UU. cuya capital tiene su mismo nombre seguido de «City».|oklahoma
+P|E|Océano más grande del mundo.|pacifico;oceano pacifico
+Q|C|País africano de habla portuguesa bañado por el Índico.|mozambique
+R|E|País africano de las mil colinas.|ruanda
+S|E|Ciudad más poblada de China.|shanghai
+T|E|Región alpina repartida entre Austria e Italia.|tirol
+U|E|Ciudad de Tierra del Fuego conocida como el fin del mundo.|ushuaia
+V|E|Depresión desértica de California, de las más calurosas del planeta.|valle de la muerte
+W|C|Capital de Canadá, a orillas del río del mismo nombre.|ottawa
+X|C|Ciudad universitaria inglesa rival de Cambridge.|oxford
+Y|C|Cordillera del K2 y el Everest.|himalaya
+Z|C|Desierto peruano de unas misteriosas líneas gigantes.|nazca
+## 2026-12-31
+A|E|Ciudad neozelandesa de las primeras grandes en recibir el año nuevo.|auckland
+B|E|Capital de Suiza.|berna
+C|E|Brazo de mar entre Francia e Inglaterra.|canal de la mancha
+D|E|Región costera de Croacia.|dalmacia
+E|E|País africano del mar Rojo cuya capital es Asmara.|eritrea
+F|E|País del Pacífico de los primeros en recibir el año nuevo, con capital en Suva.|fiyi;fiji
+G|E|Barrio londinense del meridiano cero.|greenwich
+H|E|Cada una de las dos mitades de la Tierra separadas por el ecuador.|hemisferio
+I|E|Isla australiana del Índico, famosa por la migración de sus cangrejos rojos.|isla de navidad
+J|E|País conocido como el del sol naciente.|japon
+K|E|Capital de Nepal.|katmandu
+L|E|Distancia de un punto al ecuador, medida en grados.|latitud
+M|E|Línea imaginaria que va de polo a polo.|meridiano
+N|E|Ciudad de la bola de Times Square en Nochevieja.|nueva york
+Ñ|C|Elevación natural del terreno de gran altura.|montaña
+O|E|Continente donde se recibe antes el año nuevo.|oceania
+P|E|Región del Pacífico de Tahití y Hawái.|polinesia
+Q|C|Momento del año en que el día y la noche duran lo mismo.|equinoccio
+R|E|Ciudad brasileña con un famoso fin de año en la playa de Copacabana.|rio de janeiro;rio
+S|E|Ciudad australiana de los famosos fuegos artificiales sobre el puerto.|sidney;sydney
+T|E|Cada uno de los dos paralelos de Cáncer y Capricornio.|tropico
+U|E|Monolito australiano también llamado Ayers Rock.|uluru
+V|E|Montaña por la que sale el magma.|volcan
+W|C|Isla asiática del rascacielos Taipei 101, famoso por sus fuegos en Nochevieja.|taiwan
+X|C|País de la Riviera Maya y de Tulum.|mexico
+Y|C|País asiático antes llamado Birmania.|myanmar;birmania
+Z|E|Cada una de las franjas en que se divide la Tierra para fijar la hora.|zona horaria

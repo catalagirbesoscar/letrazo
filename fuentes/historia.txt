@@ -1,0 +1,588 @@
+## 2026-12-11
+A|E|Rey macedonio que conquistó el Imperio persa.|alejandro;alejandro magno
+B|E|Ciudad alemana dividida por un muro entre 1961 y 1989.|berlin
+C|E|Astrónomo polaco que situó el Sol en el centro del universo.|copernico
+D|E|Nombre del día del desembarco de Normandía, el 6 de junio de 1944.|dia d
+E|E|País de la Antigüedad cuyos faraones construyeron las pirámides de Guiza.|egipto
+F|E|Dictador que gobernó España desde 1939 hasta 1975.|franco
+G|E|Pueblo germánico que fundó en Hispania un reino con capital en Toledo.|godos;visigodos
+H|E|Período de expansión de la cultura griega tras Alejandro Magno.|helenismo
+I|E|Reina de Castilla que financió el viaje de Colón.|isabel;isabel la catolica
+J|E|Joven francesa que lideró tropas en la guerra de los Cien Años y murió en la hoguera.|juana de arco
+K|E|Presidente de EE. UU. asesinado en Dallas en 1963.|kennedy
+L|E|Revolucionario que lideró la revolución rusa de octubre de 1917.|lenin
+M|E|Líder que proclamó la República Popular China en 1949.|mao;mao zedong
+N|E|Emperador francés derrotado en Waterloo.|napoleon
+Ñ|C|Carabela más pequeña del primer viaje de Colón.|niña;la niña
+O|E|Juegos que nacieron en la antigua Grecia en honor a Zeus.|olimpicos;juegos olimpicos;olimpiadas
+P|E|Conquistador extremeño del Imperio inca.|pizarro
+Q|C|Proceso por el que los reinos cristianos recuperaron la península y que terminó en 1492.|reconquista
+R|E|Fundador legendario de Roma junto a su hermano Remo.|romulo
+S|E|Filósofo griego condenado a beber cicuta.|socrates
+T|E|Transatlántico que se hundió en 1912 tras chocar con un iceberg.|titanic
+U|E|Siglas del Estado comunista que se disolvió en 1991.|urss
+V|E|Pueblo nórdico de navegantes y saqueadores medievales.|vikingos
+W|E|Batalla de 1815 que puso fin al imperio de Napoleón.|waterloo
+X|C|Filósofo alemán autor de El capital.|marx;karl marx
+Y|C|Ciudad asediada por los griegos durante diez años según la Ilíada.|troya
+Z|E|Revolucionario mexicano de «Tierra y libertad».|zapata;emiliano zapata
+## 2026-12-12
+A|E|Ciudad griega donde nació la democracia.|atenas
+B|E|Militar venezolano llamado el Libertador.|bolivar;simon bolivar
+C|E|Rey franco coronado emperador en el año 800.|carlomagno
+D|E|General que lideró la Francia Libre durante la Segunda Guerra Mundial.|de gaulle
+E|E|Ciudad griega rival de Atenas, famosa por sus guerreros.|esparta
+F|E|Pueblo de navegantes que fundó Gadir, la actual Cádiz.|fenicios
+G|E|Inventor de la imprenta de tipos móviles.|gutenberg
+H|E|Dictador alemán del Tercer Reich.|hitler
+I|E|Lugar del último destierro de Napoleón.|isla de santa elena;santa elena
+J|E|Militar romano asesinado en los idus de marzo del 44 a. C.|julio cesar;cesar
+K|E|Gengis ..., fundador del Imperio mongol.|khan;kan
+L|E|Batalla naval de 1571 en la que combatió Cervantes.|lepanto
+M|E|Civilización de Chichén Itzá.|mayas;maya
+N|E|Emperador romano al que se culpa del incendio de Roma del año 64.|neron
+Ñ|C|Guerra entre Francia e Inglaterra que duró de 1337 a 1453.|cien años;guerra de los cien años
+O|E|Primer emperador romano, también llamado Augusto.|octavio;augusto
+P|E|Base estadounidense atacada por Japón en diciembre de 1941.|pearl harbor
+Q|C|Ministro de Carlos III que provocó un motín en 1766 por las capas y los sombreros.|esquilache
+R|E|Rey inglés de la tercera cruzada, llamado Corazón de León.|ricardo;ricardo corazon de leon
+S|E|Dirigente soviético que sucedió a Lenin.|stalin
+T|E|Batalla naval de 1805 en la que murió Nelson.|trafalgar
+U|E|Tratado de 1713 por el que España cedió Gibraltar.|utrecht
+V|E|Palacio del Rey Sol, donde se firmó el tratado de paz de 1919.|versalles
+W|E|Primer presidente de Estados Unidos.|washington
+X|C|Presidente de EE. UU. que dimitió por el escándalo Watergate.|nixon
+Y|C|Normas de la Corona española para gobernar América.|leyes de indias
+Z|C|Imperio con capital en Tenochtitlan.|azteca;aztecas
+## 2026-12-13
+A|E|General cartaginés que cruzó los Alpes con elefantes.|anibal
+B|E|Imperio romano de Oriente, con capital en Constantinopla.|bizancio;imperio bizantino
+C|E|Última reina del Egipto ptolemaico.|cleopatra
+D|E|Rey persa derrotado por Alejandro Magno.|dario
+E|E|Marino vasco que completó la primera vuelta al mundo.|elcano;juan sebastian elcano
+F|E|Rey de España en cuyo imperio «nunca se ponía el sol».|felipe;felipe ii;felipe segundo
+G|E|Villa vizcaína bombardeada en 1937.|guernica;gernika
+H|E|Conquistador del Imperio azteca.|hernan cortes;cortes
+I|E|Movimiento intelectual del siglo XVIII conocido como el Siglo de las Luces.|ilustracion
+J|E|Rey aragonés llamado el Conquistador, que tomó Mallorca y Valencia.|jaime;jaime i
+K|E|Martin Luther ..., líder de los derechos civiles en EE. UU.|king;martin luther king
+L|E|Rey francés llamado el Rey Sol.|luis;luis xiv
+M|E|Navegante portugués que inició la primera vuelta al mundo.|magallanes
+N|E|Almirante británico muerto en Trafalgar.|nelson
+Ñ|C|Guerra europea que duró de 1618 a 1648.|treinta años;guerra de los treinta años
+O|E|Imperio turco que conquistó Constantinopla en 1453.|otomano;imperio otomano
+P|E|Ciudad romana sepultada por el Vesubio en el año 79.|pompeya
+Q|C|Tribunal religioso establecido en Castilla por los Reyes Católicos.|inquisicion
+R|E|Revolucionario francés del período del Terror.|robespierre
+S|E|Sultán que recuperó Jerusalén para el islam en 1187.|saladino
+T|E|Faraón cuya tumba descubrió Howard Carter en 1922.|tutankamon
+U|E|Ciudad sumeria de Mesopotamia.|ur
+V|E|Reina británica que dio nombre a una época del siglo XIX.|victoria
+W|E|Calle neoyorquina del crac de 1929.|wall street
+X|C|Rey francés guillotinado en 1793.|luis xvi
+Y|C|Noble astur de la batalla de Covadonga.|pelayo;don pelayo
+Z|C|Expediciones militares cristianas a Tierra Santa.|cruzadas
+## 2026-12-14
+A|E|Flota de Felipe II derrotada en 1588.|armada invencible;armada
+B|E|Fortaleza parisina tomada el 14 de julio de 1789.|bastilla
+C|E|Sobrenombre de Rodrigo Díaz de Vivar.|cid;el cid
+D|E|Corsario inglés que dio la vuelta al mundo entre 1577 y 1580.|drake;francis drake
+E|E|Gladiador tracio que lideró una gran revuelta de esclavos contra Roma.|espartaco
+F|E|Rey de Aragón casado con Isabel de Castilla.|fernando;fernando el catolico
+G|E|Último reino musulmán de la península, conquistado en 1492.|granada
+H|E|Rey babilonio de un famoso código de leyes.|hammurabi
+I|E|Primer zar de Rusia, llamado el Terrible.|ivan;ivan el terrible
+J|E|Reina de Castilla, hija de los Reyes Católicos, llamada la Loca.|juana;juana la loca
+K|E|Pilotos suicidas japoneses de la Segunda Guerra Mundial.|kamikazes;kamikaze
+L|E|Monje alemán que inició la Reforma protestante.|lutero;martin lutero
+M|E|Mercader veneciano que viajó a la China de Kublai Kan.|marco polo
+N|E|Ciudad alemana de los juicios contra los jerarcas nazis.|nuremberg
+Ñ|C|Desastrosa campaña militar de Napoleón en 1812.|campaña de rusia;campaña
+O|E|Dinastía del califato de Córdoba.|omeyas;omeya
+P|E|Político ateniense del siglo de oro de Atenas.|pericles
+Q|C|Sabio de Siracusa que gritó «¡Eureka!».|arquimedes
+R|E|Gran faraón del templo de Abu Simbel.|ramses;ramses ii
+S|E|Pueblo de Mesopotamia al que se atribuye la escritura cuneiforme.|sumerios
+T|E|Desfiladero donde Leónidas resistió a los persas.|termopilas
+U|E|Papa que convocó la primera cruzada.|urbano;urbano ii
+V|E|Pastor lusitano que resistió a Roma.|viriato
+W|E|Hermanos que realizaron el primer vuelo a motor en 1903.|wright;hermanos wright
+X|C|Rosa ..., revolucionaria alemana asesinada en 1919.|luxemburgo;rosa luxemburgo
+Y|E|Conferencia de 1945 en Crimea entre Roosevelt, Churchill y Stalin.|yalta
+Z|E|Título de los emperadores rusos.|zar
+## 2026-12-15
+A|E|Rey de los hunos, llamado el azote de Dios.|atila
+B|E|Último rey nazarí de Granada.|boabdil
+C|E|Primer ministro británico durante la Segunda Guerra Mundial.|churchill
+D|E|Hermanastro de Felipe II, vencedor en Lepanto.|don juan de austria;juan de austria
+E|E|Período histórico entre la caída de Roma y el descubrimiento de América.|edad media
+F|E|Título de los reyes del antiguo Egipto.|faraon
+G|E|Fundador del Imperio mongol.|gengis kan;gengis khan
+H|E|Nombre romano de la península ibérica.|hispania
+I|E|Pueblo prerromano de la costa mediterránea de la península.|iberos
+J|E|Orden religiosa fundada por Ignacio de Loyola.|jesuitas
+K|E|Título de los emperadores alemanes.|kaiser
+L|E|Rey espartano de las Termópilas.|leonidas
+M|E|Emperador azteca cuando llegó Hernán Cortés.|moctezuma
+N|E|Período de la Prehistoria en el que surgieron la agricultura y la ganadería.|neolitico
+Ñ|C|Explorador que vio el océano Pacífico en 1513.|nuñez de balboa;balboa
+O|E|Líder puritano que gobernó Inglaterra tras la ejecución de Carlos I.|oliver cromwell;cromwell
+P|E|Tumbas de los faraones en Guiza.|piramides
+Q|C|Rey inglés de seis esposas que rompió con Roma.|enrique viii;enrique octavo
+R|E|Movimiento cultural de los siglos XV y XVI nacido en Italia.|renacimiento
+S|E|Régimen proclamado en España el 14 de abril de 1931.|segunda republica
+T|E|Capital azteca sobre la que se levantó Ciudad de México.|tenochtitlan
+U|E|Estado comunista que existió de 1922 a 1991.|union sovietica
+V|E|Pueblo germánico que saqueó Roma en el año 455.|vandalos
+W|E|Duque británico vencedor en Waterloo.|wellington
+X|C|Rey castellano llamado el Sabio.|alfonso x;alfonso decimo
+Y|C|Barco de los peregrinos ingleses que llegó a América en 1620.|mayflower
+Z|C|Ideología del partido de Hitler.|nazismo
+## 2026-12-16
+A|E|Territorio peninsular bajo dominio musulmán en la Edad Media.|al andalus
+B|E|Batalla de 1808, primera gran derrota de un ejército napoleónico en campo abierto.|bailen
+C|E|Batalla del año 722 que, según la tradición, inició la Reconquista.|covadonga
+D|E|Levantamiento madrileño contra los franceses en 1808.|dos de mayo
+E|E|Monasterio mandado construir por Felipe II.|escorial;el escorial
+F|E|Sistema medieval de señores y vasallos.|feudalismo
+G|E|Astrónomo italiano juzgado por la Inquisición.|galileo;galileo galilei
+H|E|Dinastía de Carlos I y Felipe II, también llamada Casa de Austria.|habsburgo;austrias
+I|E|Perdones vendidos por la Iglesia que criticó Lutero.|indulgencias
+J|E|Principal redactor de la Declaración de Independencia de EE. UU.|jefferson
+K|E|Fortaleza de Moscú, sede del poder ruso.|kremlin
+L|E|Presidente de EE. UU. durante la guerra de Secesión que abolió la esclavitud.|lincoln
+M|E|Presidente sudafricano tras pasar 27 años en prisión.|mandela
+N|E|Reina egipcia, esposa de Akenatón, famosa por su busto.|nefertiti
+Ñ|C|Guerra de 1756 a 1763 entre las grandes potencias.|siete años;guerra de los siete años
+O|E|Mes de la revolución bolchevique según el calendario juliano.|octubre
+P|E|Período más antiguo de la Prehistoria, el de la piedra tallada.|paleolitico
+Q|C|Gran templo de Córdoba construido por los omeyas.|mezquita
+R|E|Isabel y Fernando.|reyes catolicos
+S|E|Ciudad donde fue asesinado el archiduque Francisco Fernando en 1914.|sarajevo
+T|E|Tratado de 1494 que repartió el Nuevo Mundo entre Castilla y Portugal.|tordesillas
+U|E|Obra de Tomás Moro sobre una isla de sociedad ideal.|utopia
+V|E|Pueblo germánico del rey Recaredo.|visigodos
+W|E|Inventor escocés que perfeccionó la máquina de vapor.|watt;james watt
+X|C|Emperador de México fusilado en 1867.|maximiliano
+Y|E|Primer presidente de la Rusia postsoviética.|yeltsin
+Z|C|Canal inaugurado en 1869 entre el Mediterráneo y el mar Rojo.|suez
+## 2026-12-17
+A|E|Victoria de Napoleón en 1805, la batalla de los Tres Emperadores.|austerlitz
+B|E|Ciudad mesopotámica de los jardines colgantes.|babilonia
+C|E|Rey de España y emperador, primero en España y quinto en Alemania.|carlos;carlos i;carlos v
+D|E|Filósofo francés que dirigió la Enciclopedia.|diderot
+E|E|Humanista de Róterdam autor del Elogio de la locura.|erasmo
+F|E|Líder de la revolución cubana de 1959.|fidel;fidel castro
+G|E|Máquina de ejecución de la Revolución francesa.|guillotina
+H|E|Poeta griego al que se atribuyen la Ilíada y la Odisea.|homero
+I|E|Reina inglesa que derrotó a la Armada Invencible.|isabel;isabel i
+J|E|Rey persa que venció en las Termópilas.|jerjes
+K|E|Dirigente del Gobierno provisional ruso derrocado por los bolcheviques.|kerenski
+L|E|Batalla de 1212 decisiva en la Reconquista.|las navas de tolosa;navas de tolosa
+M|E|Dictador fascista italiano.|mussolini
+N|E|Dinastía que construyó la Alhambra.|nazaries;nazari
+Ñ|C|Primer rey de Pamplona según la tradición.|iñigo arista
+O|E|Santuario griego donde se celebraban los Juegos en honor a Zeus.|olimpia
+P|E|Filósofo discípulo de Sócrates y autor de La República.|platon
+Q|C|Último rey de Roma, llamado el Soberbio.|tarquinio
+R|E|Red de rutas comerciales entre China y el Mediterráneo.|ruta de la seda
+S|E|Época de esplendor de las letras españolas en los siglos XVI y XVII.|siglo de oro
+T|E|Revolucionario ruso asesinado en México en 1940.|trotski;trotsky
+U|E|Soldados españoles que resistieron en Baler hasta 1899.|ultimos de filipinas
+V|E|Navegante florentino que dio nombre a América.|vespucio;americo vespucio
+W|E|Paz de 1648 que puso fin a la guerra de los Treinta Años.|westfalia
+X|C|Destierro que sufrieron muchos republicanos tras la Guerra Civil.|exilio
+Y|E|País de Tito que se desintegró en los años noventa.|yugoslavia
+Z|C|Presidente de la Segunda República española.|azaña;manuel azaña
+## 2026-12-18
+A|E|Colina de Atenas donde está el Partenón.|acropolis
+B|E|Senador que participó en el asesinato de Julio César.|bruto
+C|E|Ciudad rival de Roma en las guerras púnicas.|cartago
+D|E|Hecho del 12 de octubre de 1492.|descubrimiento de america;descubrimiento
+E|E|Primera dama argentina conocida como Evita.|eva peron;evita
+F|E|Descubridor de la penicilina.|fleming;alexander fleming
+G|E|Enfrentamiento entre EE. UU. y la URSS sin choque militar directo.|guerra fria
+H|E|Genocidio de los judíos durante el nazismo.|holocausto
+I|E|Ciudad romana junto a Sevilla, cuna del emperador Trajano.|italica
+J|E|Emperador bizantino que recopiló el derecho romano.|justiniano
+K|E|Emperador mongol de China visitado por Marco Polo.|kublai kan;kublai khan
+L|E|Satélite al que llegó la misión Apolo 11 en 1969.|luna
+M|E|Científica polaca de dos premios Nobel.|marie curie;curie
+N|E|Especie humana extinguida que convivió con el Homo sapiens.|neandertal
+Ñ|C|Nombre oficial de la orden de los jesuitas.|compañia de jesus;compañia
+O|E|Civilización mesoamericana de las cabezas colosales.|olmecas;olmeca
+P|E|Dictador chileno desde 1973.|pinochet
+Q|C|Forma de gobierno restaurada en España en 1975.|monarquia
+R|E|Místico ruso de la corte del zar Nicolás II.|rasputin
+S|E|Primer satélite artificial, lanzado por la URSS en 1957.|sputnik
+T|E|Líder de la Yugoslavia comunista.|tito
+U|E|Organización nacida con el Tratado de Maastricht de 1992.|union europea
+V|E|Guerra de la que Estados Unidos retiró sus tropas en 1973.|vietnam
+W|E|Escándalo que hizo dimitir a Nixon.|watergate
+X|C|Activista afroamericano asesinado en 1965.|malcolm x
+Y|C|Prohibición del alcohol en EE. UU. entre 1920 y 1933.|ley seca
+Z|C|Primer presidente del Gobierno de la democracia española tras Franco.|suarez;adolfo suarez
+## 2026-12-19
+A|E|Primer hombre en pisar la Luna.|armstrong;neil armstrong
+B|E|Canciller que unificó Alemania en 1871.|bismarck
+C|E|Ciudad conquistada por los otomanos en 1453.|constantinopla
+D|E|Capitán francés acusado injustamente de traición en 1894.|dreyfus
+E|E|General del desembarco de Normandía que luego presidió EE. UU.|eisenhower
+F|E|Archiduque cuyo asesinato desencadenó la Primera Guerra Mundial.|francisco fernando
+G|E|Militar de la unificación italiana, el de los camisas rojas.|garibaldi
+H|E|Huida de Mahoma de La Meca a Medina en el año 622.|hegira
+I|E|Reina británica con el reinado más largo de su país.|isabel ii;isabel segunda
+J|E|Club radical de la Revolución francesa.|jacobinos
+K|E|Siglas del servicio secreto soviético.|kgb
+L|E|Transatlántico hundido por un submarino alemán en 1915.|lusitania
+M|E|Profeta del islam.|mahoma
+N|E|Región francesa del desembarco aliado de 1944.|normandia
+Ñ|C|General español vencedor en Bailén.|castaños
+O|E|Físico que dirigió el proyecto Manhattan.|oppenheimer
+P|E|Revolucionario mexicano del norte, cuyo verdadero nombre era Doroteo Arango.|pancho villa;villa
+Q|C|País invadido por Estados Unidos en 2003.|iraq;irak
+R|E|Transformación económica iniciada en Gran Bretaña en el siglo XVIII.|revolucion industrial
+S|E|Libertador de Argentina, Chile y Perú.|san martin
+T|E|Emperador romano nacido en Hispania.|trajano
+U|E|País campeón del primer Mundial de fútbol, en 1930.|uruguay
+V|E|Ciudad asediada por los otomanos en 1529 y 1683.|viena
+W|E|Presidente de EE. UU. de los Catorce Puntos.|wilson
+X|C|Doctrina de Marx y Engels.|marxismo
+Y|C|País sudamericano de la guerra de la Triple Alianza (1864-1870).|paraguay
+Z|C|Mes de los idus en que fue asesinado Julio César.|marzo
+## 2026-12-20
+A|E|Palacio nazarí de Granada.|alhambra
+B|E|Dinastía de Felipe V.|borbon;borbones
+C|E|Gran anfiteatro de Roma.|coliseo
+D|E|Ciudad francesa de la evacuación aliada de 1940.|dunkerque
+E|E|Gran estatua con cuerpo de león junto a las pirámides de Guiza.|esfinge
+F|E|Benjamin ..., inventor del pararrayos y padre fundador de EE. UU.|franklin
+G|E|Luchadores del circo romano.|gladiadores
+H|E|Dirigible alemán que ardió en 1937 en Nueva Jersey.|hindenburg
+I|E|Poema de Homero sobre la guerra de Troya.|iliada
+J|E|Ilustrado asturiano del reinado de Carlos III.|jovellanos
+K|E|Mayor batalla de tanques de la historia, en 1943.|kursk
+L|E|Famoso fósil de australopiteco hallado en Etiopía en 1974.|lucy
+M|E|Familia de banqueros que gobernó Florencia.|medici;medicis
+N|E|Último zar de Rusia.|nicolas;nicolas ii
+Ñ|C|Ciudad gallega defendida por María Pita en 1589.|coruña;a coruña;la coruña
+O|E|Poema de Homero sobre el regreso de Ulises.|odisea
+P|E|Lema de Carlos V que aparece en el escudo de España.|plus ultra
+Q|C|Militar de Felipe II que gobernó Flandes con mano dura.|duque de alba
+R|E|Premio Nobel de Medicina en 1906.|ramon y cajal;cajal
+S|E|Monumento megalítico de Inglaterra.|stonehenge
+T|E|Orden militar medieval disuelta en 1312.|templarios
+U|E|Ciudad sumeria del rey Gilgamesh.|uruk
+V|E|Navegante portugués que llegó a la India por mar en 1498.|vasco da gama
+W|E|Fuerzas armadas de la Alemania nazi.|wehrmacht
+X|C|Capilla vaticana pintada por Miguel Ángel.|sixtina;capilla sixtina
+Y|E|Batalla de 1781 que decidió la independencia de EE. UU.|yorktown
+Z|C|Organización humanitaria fundada por Henry Dunant.|cruz roja
+## 2026-12-21
+A|E|Último emperador inca, capturado por Pizarro.|atahualpa
+B|E|Salida del Reino Unido de la Unión Europea, efectiva en 2020.|brexit
+C|E|Manco de Lepanto, autor del Quijote.|cervantes
+D|E|Sistema político nacido en la Atenas de Clístenes.|democracia
+E|E|Inventor estadounidense de la bombilla incandescente práctica.|edison
+F|E|Villa cordobesa sublevada contra su comendador en 1476.|fuenteovejuna
+G|E|Último líder de la Unión Soviética.|gorbachov
+H|E|Pueblo de Atila.|hunos
+I|E|Fundador de los jesuitas.|ignacio;ignacio de loyola
+J|E|Rey de España que abdicó en 2014.|juan carlos;juan carlos i
+K|E|Mustafá ..., fundador de la Turquía moderna.|kemal;kemal ataturk
+L|E|Genio del Renacimiento autor de La Gioconda.|leonardo;leonardo da vinci
+M|E|General romano amante de Cleopatra.|marco antonio
+N|E|Nombre que los europeos dieron a América.|nuevo mundo
+Ñ|C|País que resistió en solitario a Alemania en 1940 tras la caída de Francia.|gran bretaña
+O|E|Destierro votado por los atenienses escribiendo un nombre en trozos de cerámica.|ostracismo
+P|E|Científico francés de la vacuna contra la rabia.|pasteur
+Q|C|Asalto de las tropas de Carlos V a la ciudad de Roma en 1527.|saqueo de roma;saco de roma
+R|E|Piedra que permitió descifrar los jeroglíficos.|rosetta;roseta
+S|E|Asamblea de la antigua Roma.|senado
+T|E|Emperador hispano que hizo del cristianismo la religión oficial.|teodosio
+U|E|Institución medieval, como las de Bolonia o Salamanca.|universidad
+V|E|Caudillo galo vencido por César en Alesia.|vercingetorix
+W|E|Festival de música de 1969.|woodstock
+X|C|La ... de los judíos de 1492.|expulsion
+Y|C|Emperador inca, padre de Atahualpa.|huayna capac
+Z|C|Pintor de Las meninas.|velazquez
+## 2026-12-22
+A|E|Primer califa de Córdoba.|abderraman;abderraman iii
+B|E|Partido de Lenin.|bolcheviques
+C|E|Emperador romano que, según se cuenta, quiso nombrar cónsul a su caballo.|caligula
+D|E|Barco vikingo con cabeza de dragón.|drakkar
+E|E|Decreto de 1598 que concedió libertad de culto a los hugonotes.|edicto de nantes
+F|E|Esposo de Juana la Loca.|felipe;felipe el hermoso
+G|E|Conflicto español de 1936 a 1939.|guerra civil
+H|E|Reina de Esparta cuyo rapto provocó la guerra de Troya, según la mitología.|helena
+I|E|Isla japonesa de la famosa foto de la bandera de 1945.|iwo jima
+J|E|Ciudad conquistada por los cruzados en 1099.|jerusalen
+K|E|Filósofo de Königsberg, autor de la Crítica de la razón pura.|kant
+L|E|Explorador escocés de África buscado por Stanley.|livingstone
+M|E|Documento de 1215 que limitó el poder del rey inglés.|magna carta
+N|E|Inventor de la dinamita que creó unos famosos premios.|nobel;alfred nobel
+Ñ|C|Noble feudal al que el vasallo juraba fidelidad.|señor;señor feudal
+O|E|Playa de Normandía del desembarco estadounidense más sangriento.|omaha;omaha beach
+P|E|Reforma económica de Gorbachov.|perestroika
+Q|E|Novela de Cervantes cuya primera parte se publicó en 1605.|quijote;el quijote
+R|E|Golpe de 1974 que trajo la democracia a Portugal.|revolucion de los claveles;claveles
+S|E|Batalla naval del 480 a. C. entre griegos y persas.|salamina
+T|E|Plaza de Pekín de las protestas de 1989.|tiananmen
+U|E|Proceso del siglo XIX liderado por Cavour y Garibaldi.|unificacion italiana;unificacion
+V|E|Filósofo ilustrado francés, autor de Cándido.|voltaire
+W|E|República alemana de 1919 a 1933.|weimar
+X|C|Exposición universal de Sevilla de 1992.|expo;expo 92
+Y|C|Visión negativa de la España imperial difundida por sus rivales.|leyenda negra
+Z|C|Presidente mexicano de origen zapoteco.|juarez;benito juarez
+## 2026-12-23
+A|E|Faraón que impuso el culto al dios Atón.|akenaton
+B|E|Operación alemana de invasión de la URSS en 1941.|barbarroja
+C|E|Asamblea que aprobó la Constitución de 1812.|cortes de cadiz
+D|E|Emperador romano que dividió el poder en la tetrarquía.|diocleciano
+E|E|Regalo de Francia a Estados Unidos inaugurado en 1886.|estatua de la libertad
+F|E|Plaza pública de las ciudades romanas.|foro
+G|E|Barco de la flota de Indias.|galeon
+H|E|Protestantes franceses de la matanza de San Bartolomé.|hugonotes
+I|E|Hecho del 1 de septiembre de 1939 que inició la Segunda Guerra Mundial.|invasion de polonia
+J|E|Papa polaco.|juan pablo ii;juan pablo segundo
+K|E|País invadido por Irak en 1990.|kuwait
+L|E|Unidades militares del ejército romano.|legiones;legion
+M|E|Revueltas estudiantiles de París de 1968.|mayo del 68;mayo
+N|E|Ciudad celtíbera que resistió el asedio romano hasta el 133 a. C.|numancia
+Ñ|C|Isla mediterránea que perteneció a la Corona de Aragón.|cerdeña
+O|E|Acusado del asesinato de Kennedy.|oswald
+P|E|Alianza militar de los países comunistas.|pacto de varsovia
+Q|C|Vehículo blindado que debutó en la Primera Guerra Mundial.|tanque
+R|E|Río que cruzó César diciendo «la suerte está echada».|rubicon
+S|E|Nao capitana de Colón en 1492.|santa maria
+T|E|Capital del reino visigodo.|toledo
+U|E|Estado que lanzó el Sputnik.|urss;union sovietica
+V|E|Necrópolis egipcia donde está la tumba de Tutankamón.|valle de los reyes
+W|E|Nombre que adoptó la dinastía británica en 1917.|windsor
+X|C|Así eran Pizarro, Hernán Cortés y Valdivia por su tierra de origen.|extremeños
+Y|C|Batalla de 1824 que selló la independencia de Sudamérica.|ayacucho
+Z|E|Ciudad de los Sitios de 1808 y 1809.|zaragoza
+## 2026-12-24
+A|E|Emperador romano en cuyo reinado nació Jesús según los Evangelios.|augusto
+B|E|Ciudad del nacimiento de Jesús según los Evangelios.|belen
+C|E|Emperador que legalizó el cristianismo en el año 313.|constantino
+D|E|Monje que calculó el año del nacimiento de Cristo para nuestro calendario.|dionisio;dionisio el exiguo
+E|E|País al que huyó la Sagrada Familia según el Evangelio.|egipto
+F|E|Santo al que se atribuye el primer belén, en 1223.|francisco;francisco de asis
+G|E|Región de Nazaret.|galilea
+H|E|Pueblo de Abraham y Moisés.|hebreos
+I|E|Estado que gobernaba Judea en tiempos de Jesús.|imperio romano
+J|E|Región de Belén y Jerusalén.|judea
+K|E|Territorio balcánico que declaró su independencia de Serbia en 2008.|kosovo
+L|E|Evangelista que relata el nacimiento en el pesebre.|lucas
+M|E|Sabios de Oriente que adoraron al niño.|magos;reyes magos
+N|E|Tregua de ... de 1914 entre soldados en el frente occidental.|navidad
+Ñ|C|Territorio cedido a Gran Bretaña en 1713.|peñon;peñon de gibraltar;gibraltar
+O|E|Regalo que, según la tradición, llevó Melchor.|oro
+P|E|Gobernador romano de Judea que juzgó a Jesús.|poncio pilato;pilato
+Q|E|Gobernador de Siria del censo, según el Evangelio de Lucas.|quirino
+R|E|Rey visigodo que se convirtió al catolicismo en el 589.|recaredo
+S|E|Fiestas romanas de diciembre que influyeron en la Navidad.|saturnales
+T|E|Emperador romano en tiempos de la crucifixión.|tiberio
+U|E|Ciudad natal de Abraham, según la Biblia.|ur
+V|E|Estado del papa desde los Pactos de Letrán de 1929.|vaticano
+W|E|Santo duque de Bohemia protagonista de un famoso villancico inglés.|wenceslao
+X|C|Papa que renunció en 2013.|benedicto xvi
+Y|C|General romano que tomó Jerusalén en el 63 a. C.|pompeyo
+Z|C|Ciudad donde se crió Jesús.|nazaret
+## 2026-12-25
+A|E|Filósofo griego maestro de Alejandro Magno.|aristoteles
+B|E|Apellido de Napoleón.|bonaparte
+C|E|Guerrillero argentino de la revolución cubana.|che;che guevara;guevara
+D|E|Filósofo cínico que, según la tradición, vivía en una tinaja.|diogenes
+E|E|Máquina de cifrado alemana descifrada en Bletchley Park.|enigma
+F|E|País de la Revolución de 1789.|francia
+G|E|Policía secreta nazi.|gestapo
+H|E|Médico griego considerado el padre de la medicina.|hipocrates
+I|E|Estado de los Habsburgo que desapareció en 1918.|imperio austrohungaro
+J|E|Rey inglés que firmó la Carta Magna.|juan sin tierra
+K|E|Presidente de EE. UU. durante la crisis de los misiles de Cuba.|kennedy
+L|E|Apodo de la Constitución de 1812.|la pepa;pepa
+M|E|Reina francesa guillotinada en 1793.|maria antonieta
+N|E|Segunda ciudad japonesa atacada con una bomba atómica.|nagasaki
+Ñ|C|País que perdió Cuba y Filipinas en 1898.|españa
+O|E|Ciudad francesa liberada por Juana de Arco en 1429.|orleans
+P|E|Templo de Atenea en la Acrópolis.|partenon
+Q|C|País que se dividió pacíficamente en dos en 1993.|checoslovaquia
+R|E|Presidente de EE. UU. del New Deal.|roosevelt
+S|E|Imperio romano germánico, que duró hasta 1806.|sacro imperio
+T|E|Caudillo musulmán que cruzó el estrecho en el 711 y dio nombre a Gibraltar.|tarik;tariq
+U|E|Héroe griego del caballo de Troya, protagonista de la Odisea.|ulises
+V|E|Larga batalla de 1916 en Francia.|verdun
+W|E|Líder del sindicato polaco Solidaridad.|walesa
+X|C|Papa que convocó el Concilio Vaticano II.|juan xxiii
+Y|C|Ciudad de las Torres Gemelas atacadas el 11 de septiembre de 2001.|nueva york
+Z|C|Mecenas florentino de la familia Médici, llamado el Magnífico.|lorenzo;lorenzo el magnifico
+## 2026-12-26
+A|E|Monumento parisino mandado construir por Napoleón.|arco de triunfo
+B|E|Siddharta Gautama, fundador de una religión oriental.|buda
+C|E|Cardenal regente que fundó la Universidad de Alcalá.|cisneros
+D|E|Rey de Israel que venció a Goliat según la Biblia.|david
+E|E|Moneda que entró en circulación en 2002.|euro
+F|E|Escultor del Partenón.|fidias
+G|E|Valido de Carlos IV.|godoy
+H|E|Faraona del Imperio Nuevo egipcio.|hatshepsut
+I|E|Religión fundada por Mahoma.|islam
+J|E|Cartógrafo del primer mapa conservado que incluye América.|juan de la cosa
+K|E|Fortaleza de Moscú desde la que gobernaron zares y soviéticos.|kremlin
+L|E|Ciudad bombardeada durante el Blitz.|londres
+M|E|Fortificación romana en el norte de Britania.|muro de adriano
+N|E|Plan económico de Roosevelt contra la Gran Depresión.|new deal
+Ñ|C|Reina de León y Castilla del siglo XII.|doña urraca;urraca
+O|E|Primer presidente afroamericano de EE. UU.|obama
+P|E|Epidemia que mató a gran parte de Europa en el siglo XIV.|peste negra;peste
+Q|C|Ciudad alemana donde Carlomagno tuvo su residencia principal.|aquisgran
+R|E|Período que empezó en 1874 con el regreso de los Borbones con Alfonso XII.|restauracion
+S|E|Batalla de 1942 y 1943 decisiva en el frente oriental.|stalingrado
+T|E|Concilio de la Contrarreforma.|trento
+U|E|Período de 1580 a 1640 en que Portugal y España compartieron rey.|union iberica
+V|E|Conquistador que fundó Santiago de Chile.|valdivia;pedro de valdivia
+W|E|William ..., héroe escocés que luchó contra Inglaterra a finales del siglo XIII.|wallace;william wallace
+X|C|Rey de España que se exilió en 1931.|alfonso xiii
+Y|C|Título religioso de Jomeini, líder de la revolución iraní de 1979.|ayatola
+Z|C|Capital del Imperio inca.|cuzco;cusco
+## 2026-12-27
+A|E|Acuerdo del 11 de noviembre de 1918 que puso fin a la Primera Guerra Mundial.|armisticio
+B|E|Familia valenciana de papas renacentistas.|borgia;borja
+C|E|Reformador protestante de Ginebra.|calvino
+D|E|Ciudad alemana arrasada por los bombardeos en febrero de 1945.|dresde
+E|E|Coautor del Manifiesto comunista junto a Marx.|engels
+F|E|Territorio donde combatieron los tercios españoles en el siglo XVI.|flandes
+G|E|Peñón cedido en el tratado de Utrecht.|gibraltar
+H|E|Símbolo comunista formado por dos herramientas.|hoz y martillo
+I|E|País que se independizó del Reino Unido tras la guerra de 1919 a 1921.|irlanda
+J|E|Batalla de la Guerra Civil de 1937 junto a un río madrileño.|jarama
+K|E|Organización racista fundada en EE. UU. tras la guerra de Secesión.|ku klux klan;kkk
+L|E|Aviador que cruzó el Atlántico en solitario en 1927.|lindbergh
+M|E|Emperador filósofo autor de las Meditaciones.|marco aurelio
+N|E|Vikingos asentados en el norte de Francia que conquistaron Inglaterra en 1066.|normandos
+Ñ|C|Arma de artillería que transformó la guerra desde el siglo XV.|cañon
+O|E|Alianza militar fundada en 1949.|otan
+P|E|Hermanos de Palos capitanes de la Pinta y la Niña.|pinzon;hermanos pinzon
+Q|C|Arma de fuego de los tercios.|mosquete
+R|E|Movimiento religioso iniciado por Lutero en 1517.|reforma
+S|E|Sultán otomano llamado el Magnífico.|suleiman;soliman
+T|E|Primera ministra británica apodada la Dama de Hierro.|thatcher
+U|E|Proceso culminado en 1871 y repetido en 1990 en Alemania.|unificacion alemana;unificacion;reunificacion
+V|E|República marinera gobernada por un dux.|venecia
+W|E|Calle de la Bolsa de Nueva York.|wall street
+X|C|Territorio mexicano que se independizó en 1836.|texas
+Y|C|Lord ..., poeta que murió en la guerra de independencia griega.|byron
+Z|C|Emperador mexica hecho prisionero por Cortés.|moctezuma
+## 2026-12-28
+A|E|Mujeres guerreras de la mitología que dieron nombre a un río.|amazonas
+B|E|Gran centro del saber de la Antigüedad en Egipto.|biblioteca de alejandria
+C|E|Engaño con el que los griegos entraron en Troya.|caballo de troya;caballo
+D|E|Líder espiritual tibetano exiliado desde 1959.|dalai lama
+E|E|General romano que venció a Aníbal en Zama.|escipion
+F|E|Arma incendiaria de los bizantinos.|fuego griego
+G|E|Duque normando que conquistó Inglaterra en 1066.|guillermo;guillermo el conquistador
+H|E|Emperador japonés durante la Segunda Guerra Mundial.|hirohito
+I|E|Cuerpo de élite del ejército persa.|inmortales
+J|E|Primera esposa de Napoleón.|josefina
+K|E|Fundador de Corea del Norte.|kim il sung;kim
+L|E|Unidad aérea alemana que bombardeó Guernica.|legion condor
+M|E|Gran fortificación del norte de China.|muralla china;gran muralla
+N|E|Médico y astrólogo francés famoso por sus profecías.|nostradamus
+Ñ|C|Monigote de papel que se cuelga en la espalda el día de los Inocentes.|muñeco
+O|E|Director cuya emisión de radio de 1938 sobre una invasión marciana causó alarma.|orson welles;welles
+P|E|Saqueadores del mar como Barbanegra.|piratas;pirata
+Q|E|Expresión de la Guerra Civil para los partidarios ocultos del enemigo.|quinta columna
+R|E|Arquero legendario del bosque de Sherwood.|robin hood
+S|E|Cáliz de la Última Cena buscado por los caballeros.|santo grial;grial
+T|E|Fortaleza londinense de las joyas de la Corona.|torre de londres
+U|E|Animal mítico de un solo cuerno.|unicornio
+V|E|Príncipe de Valaquia que inspiró a Drácula.|vlad;vlad el empalador
+W|E|Masacre de indios sioux en 1890.|wounded knee
+X|C|Ave mitológica que renace de sus cenizas.|fenix
+Y|C|Relato tradicional, como el del rey Arturo.|leyenda
+Z|C|Persecución de supuestas hechiceras, como la de Salem en 1692.|caza de brujas
+## 2026-12-29
+A|E|Yacimiento burgalés de restos humanos muy antiguos.|atapuerca
+B|E|Puerta berlinesa símbolo de la reunificación.|brandeburgo;puerta de brandeburgo
+C|E|Nombre de los primeros humanos modernos de Europa.|cromañon;cromagnon
+D|E|Socio de Pizarro en la conquista del Perú.|diego de almagro;almagro
+E|E|Rey británico que abdicó en 1936 para casarse.|eduardo;eduardo viii
+F|E|Ley o privilegio de un territorio medieval.|fuero;fueros
+G|E|Líder de la independencia de la India y de la no violencia.|gandhi
+H|E|Historiador griego considerado el padre de la Historia.|herodoto
+I|E|Nombre que Colón dio a las tierras que encontró.|indias
+J|E|Juegos que Barcelona organizó en 1992.|juegos olimpicos;olimpiadas
+K|E|Título de Guillermo II de Alemania.|kaiser
+L|E|Cueva francesa de pinturas prehistóricas.|lascaux
+M|E|Gran animal lanudo cazado en la Prehistoria.|mamut
+N|E|Pueblos sin asentamiento fijo, como los primeros humanos.|nomadas
+Ñ|C|Vía pastoril por la que los rebaños de la Mesta trashumaban.|cañada
+O|E|Monolito egipcio como el de la plaza de la Concordia de París.|obelisco
+P|E|General que gobernó España como dictador entre 1923 y 1930.|primo de rivera
+Q|E|Sistema de cuerdas con nudos que usaban los incas para registrar datos.|quipu
+R|E|Invento mesopotámico clave para el transporte.|rueda
+S|E|Jefe sioux de la batalla de Little Bighorn.|sitting bull
+T|E|Unidades de infantería del Imperio español.|tercios
+U|E|Organismo de la ONU que declara el Patrimonio de la Humanidad.|unesco
+V|E|Emperador que inició la construcción del Coliseo.|vespasiano
+W|E|Ciudad donde Martin Luther King pronunció «Tengo un sueño».|washington
+X|C|Expedición de 1803 que llevó la vacuna de la viruela a América.|expedicion balmis;balmis
+Y|C|Ciudad romana conservada bajo las cenizas del año 79.|pompeya
+Z|C|Arma de fuego portátil anterior al mosquete.|arcabuz
+## 2026-12-30
+A|E|Rey legendario de Camelot.|arturo;rey arturo
+B|E|Voluntarios extranjeros que lucharon por la República en la Guerra Civil.|brigadas internacionales
+C|E|Ley fundamental de la democracia española, de 1978.|constitucion
+D|E|Gobernante de la República de Venecia.|dux
+E|E|Espada del rey Arturo.|excalibur
+F|E|Padre del psicoanálisis.|freud
+G|E|Guerra civil de EE. UU. de 1861 a 1865.|guerra de secesion;secesion
+H|E|Batalla de 1066 en la que los normandos vencieron a los sajones.|hastings
+I|E|Refugio de piratas del Caribe en el siglo XVII.|isla tortuga;tortuga
+J|E|Primera colonia inglesa permanente en América, de 1607.|jamestown
+K|E|Pastor que pronunció el discurso «Tengo un sueño».|king;martin luther king
+L|E|Caballero de la Mesa Redonda enamorado de Ginebra.|lancelot;lanzarote
+M|E|La de los caballeros del rey Arturo.|mesa redonda
+N|E|Virreinato con capital en México.|nueva españa
+Ñ|C|Región francesa de leyendas artúricas como la de Merlín.|bretaña
+O|E|Conde-duque valido de Felipe IV.|olivares
+P|E|Rey cuyas costosas victorias dieron nombre a una expresión.|pirro
+Q|C|El ... de Berlín, impuesto por la URSS en 1948.|bloqueo;bloqueo de berlin
+R|E|Dinastía de los zares derrocada en 1917.|romanov
+S|E|Ciudad ibera cuyo asedio por Aníbal desencadenó la segunda guerra púnica.|sagunto
+T|E|Primer inquisidor general de Castilla.|torquemada
+U|E|Exigencia final antes de declarar una guerra.|ultimatum
+V|E|Representante del rey en territorios como Nueva España o Perú.|virrey
+W|E|Abadía londinense donde se coronan los reyes británicos.|westminster
+X|C|Papa que mandó construir la Capilla Sixtina.|sixto iv
+Y|C|Puerto inglés del que zarpó el Mayflower.|plymouth
+Z|C|Cristiano que vivía en Al-Ándalus.|mozarabe
+## 2026-12-31
+A|E|Campo de exterminio nazi liberado en enero de 1945.|auschwitz
+B|E|Grupo de Liverpool de los años sesenta.|beatles
+C|E|Militar romano que creó el calendario juliano.|cesar;julio cesar
+D|E|Último mes del año, que en el calendario romano era el décimo.|diciembre
+E|E|Acontecimiento notable que se recuerda en su aniversario.|efemeride
+F|E|Invento chino que hoy ilumina la Nochevieja.|fuegos artificiales
+G|E|Papa que creó el calendario actual en 1582.|gregorio;gregorio xiii
+H|E|Ciencia que estudia el pasado.|historia
+I|E|Red mundial que se popularizó en los años noventa.|internet
+J|E|Año santo que la Iglesia católica celebra cada 25 años.|jubileo
+K|E|Presidente que prometió llegar a la Luna antes de 1970.|kennedy
+L|E|Hermanos que hicieron la primera proyección pública de cine en 1895.|lumiere;hermanos lumiere
+M|E|Período de mil años.|milenio
+N|E|Río cuyas crecidas marcaban el calendario egipcio.|nilo
+Ñ|C|Año de 366 días, que añade el 29 de febrero.|año bisiesto;bisiesto
+O|E|Período de cuatro años entre dos Juegos, que los griegos usaban para medir el tiempo.|olimpiada;olimpiadas
+P|E|La Gran Guerra de 1914 a 1918.|primera guerra mundial
+Q|C|Invento clave de la Revolución industrial.|maquina de vapor;maquina
+R|E|Proceso iniciado en 1789 que llegó a crear su propio calendario.|revolucion francesa
+S|E|Conflicto mundial de 1939 a 1945.|segunda guerra mundial
+T|E|Paso de la dictadura a la democracia en España.|transicion
+U|E|Las doce de la suerte de Nochevieja.|uvas
+V|E|Hazaña de Magallanes y Elcano completada en 1522.|vuelta al mundo
+W|E|Hermanos del primer vuelo a motor, en Kitty Hawk.|wright;hermanos wright
+X|C|Siglo que empezó el 1 de enero de 2001.|siglo xxi
+Y|C|Civilización mesoamericana famosa por su calendario.|mayas;maya
+Z|C|Días que desaparecieron del calendario en octubre de 1582.|diez

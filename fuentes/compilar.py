@@ -9,7 +9,10 @@ def norm(s):
 base=os.path.dirname(os.path.abspath(__file__));out=os.path.join(base,'..','roscos.json')
 data=json.load(open(out)) if os.path.exists(out) else {}
 errs=[]
-for cat in ['general','deporte','futbol']:
+CATS=['general','geografia','historia','futbol']
+for d in data.values():
+    for k in [k for k in d if k not in CATS]:del d[k]
+for cat in CATS:
     f=os.path.join(base,cat+'.txt')
     if not os.path.exists(f):continue
     day=None;cur={}
@@ -35,4 +38,4 @@ for cat in ['general','deporte','futbol']:
         data.setdefault(day,{})[cat]=items
 if errs:print('\n'.join(errs));sys.exit(1)
 json.dump(dict(sorted(data.items())),open(out,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
-print('OK',len(data),'días;',{c:sum(1 for d in data.values() if c in d) for c in ['general','deporte','futbol']})
+print('OK',len(data),'días;',{c:sum(1 for d in data.values() if c in d) for c in CATS})
